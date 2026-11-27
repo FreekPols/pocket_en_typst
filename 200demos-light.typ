@@ -19,7 +19,7 @@ The nicest start of lessons on optics is in a totally dark room with at most a l
 #figure(
   image("files/04-1-1StraightLinePr-cf2b8120ef88e21f9cce094f6118c3ed.png", width: 40%),
   caption: [
-Figuren overgenomen uit #cite(<stead1980exploring>), met toestemming.
+Figures from #cite(<stead1980exploring>), with permission.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -42,11 +42,11 @@ D. moves away from the candle until obstructed.
 )
 
 #set enum(start: 2)
-+ Nu is er 's avonds een stroomstoring en je gebruikt een kaars. Het licht van de kaars: \
-A. Blijft bij de kaars \
-B. Verspreidt tot ongeveer halverwege jou  \
-C. Verspreidt tot jou  \
-D. Verspreidt tot het ergens tegenaan komt
++ Now there is a power outage in the evening, and you are using a candle. The light from the candle \
+A. Stays on the candle \
+B. Spreads until about halfway to you \
+C. Spreads to you \
+D. Spreads until it hits something
 #set enum(start: 1)
 
 #pagebreak()
@@ -61,25 +61,22 @@ D. Verspreidt tot het ergens tegenaan komt
 )
 
 #set enum(start: 3)
-+ Nu is er een lamp. Het licht van de lamp: \
-A. Blijft bij de lamp \
-B. Verspreidt tot ongeveer halverwege jou  \
-C. Verspreidt tot jou  \
-D. Verspreidt tot het ergens tegenaan komt
++ There is a lamp. Now there is a lamp. The light from the lamp: \
+A. Stays on the lamp \
+B. Spreads until about halfway to you \
+C. Spreads to you \
+D. Spreads until it hits something
 #v(1em)
 #set enum(start: 4)
-+ Vervolgens is het avond. Het licht van de lamp: \
-A. Blijft bij de lamp \
-B. Verspreidt tot ongeveer halverwege jou  \
-C. Verspreidt tot jou  \
-D. Verspreidt tot het ergens tegenaan komt
++ Next, it is evening. Light from the lamp: \
+A. Stays on the lamp \
+B. Spreads until about halfway to you \
+C. Spreads to you \
+D. Spreads until it hits something
 
-Een lichtbron (kaars of lamp) zendt licht uit in alle richtingen. Licht is niet iets dat zweeft of stil staat boven een kaars of rond een lamp. Er wordt voortdurend nieuw licht uitgezonden en dat beweegt voort met grote snelheid totdat het ergens tegenaan komt, bijvoorbeeld ons oog. Als je een brandende kaars buiten zet, dan plant het licht zich voort over grote afstanden. Met een verrekijker die licht verzameld op een lens die veel groter is dan de pupil van het oog kun je de kaars van grote afstand zien. Vanuit een ruimteschip kun je de kaars in principe ook zien als de lens of spiegel van de telescoop maar groot genoeg is om voldoende licht op te vangen.
-
+A light source (such as a candle or a lamp) emits light in all directions. Light is not something that simply hovers or remains stationary above a candle or around a lamp; rather, new light is constantly being emitted and travels outward at great speed until it strikes something—for instance, our eye. If you place a lit candle outdoors, its light propagates over vast distances. By using binoculars—which collect light via a lens much larger than the human pupil—you can see the candle from a great distance. In theory, you could even see the candle from a spacecraft, provided that the telescope’s lens or mirror is large enough to capture a sufficient amount of light.
 
 #set enum(start: 1)
-
-
 
 #pagebreak()
 #box(
@@ -88,25 +85,24 @@ Een lichtbron (kaars of lamp) zendt licht uit in alle richtingen. Licht is niet 
   inset: 5pt,
   radius: 1pt,
 )[
-== Kleuren <kleuren>
+== Colors <kleuren>
 ]
-=== Transparant versus ondoorzichtig <transparant-versus-ondoorzichtig>
+=== Transparant versus opaque <transparant-versus-ondoorzichtig>
+Subject jargon can often easily be illustrated through a visual image. For example, "transparant", take a glass of water, we can look through it, or better light can pass through it. What else is transparent in the classroom? The windows, glass objects, liquids like water. Now put some drops of milk in a glass of water. Now the water is not transparent anymore, it has become "opaque". This way the jargon in the brains of students get linked to images in the brain.
 
-Vaktaal kan soms heel gemakkelijk geïllustreerd worden door er een beeld bij te plaatsen in de hersens van leerlingen. Bijvoorbeeld "transparant", neem een glas water, je kunt er doorheen kijken, de lichtstralen gaan er dwars doorheen. Wat is er nog meer transparant in een klaslokaal? De ramen, voorwerpen van glas, vloeistoffen als water. Druppel nu wat melk in het glas water, bijvoorbeeld melk meegebracht door een leerling, of een cupje koffiemelk van de personeelskamer. Nu wordt het glas water "ondoorzichtig", je kunt er niet meer doorheen kijken. De vaktaal is nu in de hersens gekoppeld aan beelden.
+=== White light and spectra with everyday objects <wit-licht-en-kleuren-met-alledaagse-voorwerpen>
 
-=== Wit licht en kleuren met alledaagse voorwerpen <wit-licht-en-kleuren-met-alledaagse-voorwerpen>
+Let students use transparent ballpoint pens or other transparent glass or plastic objects to produce a spectrum. Does anybody have a pocketknife with a lens? Then recombine the colors into white. With an OHP in the room there would be many more possibilities.
 
-Er is altijd wel iets dat werkt als een prisma, bijvoorbeeld het plastic van die goedkoopste doorzichtige Bic pennen. Dan heb je een spectrum. Wie weet is er ook nog iemand met een zakmes met een lens. Gebruik die om de kleuren weer bij elkaar te brengen en zie, wit licht! Als er een beamer in het lokaal is, zijn er meer mogelijkheden.
+=== Producing colors <kleuren-maken>
 
-=== Kleuren maken <kleuren-maken>
+From the previous experiment we might have learned that anything with a wedge shape, like those cheap ballpoints with a hexagonal profile, can produce colors from white light. We can recognize such shapes everywhere, like the edge of a bathroom mirror and a prism. Look around, does anybody have clothing or shoes with glitter and colors? Any wedge shapes involved?
 
-Van het vorige experiment hebben we misschien geleerd dat iets met een wig vorm, bijvoorbeeld goedkope balpennen met een hexagon erin, kleuren kunnen "maken" van wit licht. Je herkent die vormen overal, zoals de rand van een badkamerspiegel of een prisma. Kijk om je heen, heeft er iemand kleding of schoenen met glitter en kleuren? Zijn daar wig vormen aanwezig?
-
-=== Kleuren aftrekken door een filter <kleuren-aftrekken-door-een-filter>
+=== Color subtraction with filters <kleuren-aftrekken-door-een-filter>
 
 #let fig = [#figure(
   image("files/20250513_121309-1d508998761f8bd3c7ca954df4e1232e.jpg", width: 8cm),
-  caption: [Leg verschillende soorten doorzichtig \ papier op elkaar.],
+  caption: [Put various colored transparent papers \ on top of each other.],
   kind: "figure",
   supplement: [Figure],
 )<fig_stapel>
@@ -114,40 +110,40 @@ Van het vorige experiment hebben we misschien geleerd dat iets met een wig vorm,
     
 #let body = [
 
-Is er iemand die transparante, gekleurde snoeppapiertjes heeft? Gebruik een zaklamp of het licht van een telefoon en schijn door het gekleurde papier richting de leerlingen. Het oorspronkelijke licht is wit, dat is een combinatie van de kleuren van de regenboog. Het snoeppapiertje absorbeert enkele kleuren en "trekt die af"   van wit. Een rood papiertje absorbeert blauw en groen (trekt deze af van wit), en laat rood door. Een blauw filter absorbeert groen en rood, en laat blauw door. Als je meerdere papiertjes en meerdere lampen hebt kun je de kleuren ook weer mengen en dus optellen.]
+Anybody with transparent, colored candy wrappers? Use a flashlight or the light of a telephone and shine it through the colored paper towards the students. The original light is white, the paper wrappers subtract colors from white. A red paper wrapper subtracts blue and green and lets red go through. A blue paper wrapper subtracts green and red and lets blue go through. If you have more candy wrappers and more lamps you can add colors together again.]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-#pagebreak()
+=== Mixing paints, color subtraction <mengen-van-kleurstoffen-of-verf-in-water>
 
-=== Kleuren optellen <kleuren-optellen>
+You probably did not bring different color paints to class unless you remembered to bring the paint box of your daughter or son. Never mind, all your students have experienced the water of their water color paintbrush getting darker and darker every time the paintbrush is cleaned after using yet another color. The teacher can show this in a demonstration or recall this common experience. Why does the water get darker and darker? If you first use red paint and rins your brush, the water will color red. It will absorb green and blue and reflect red. If next you use blue paint and rinse the brush, also red will be absorbed. With every new color rinse, absorption will increase and the water solution will turn more black.
+
+=== Color addition <kleuren-optellen>
 
 #let fig = [#figure(
   image("files/04-5ColorAdditionLR-10e6ac868f6a0603cee90d1ffefc3565.jpg", width: 7cm),
-  caption: [Verschillende Newtonschijven.],
+  caption: [Various Newton color disks.],
   kind: "figure",
   supplement: [Figure],
 )<fig_stapel>
 ]
     
-#let body = [Misschien heb je wel een Newtonschijf op een ronddraaiend plateau. Door kleuren rond te draaien kan je ze mengen en dus optellen tot wit. Je kan ook een touwtje door het midden gebruiken om de schijf rond te laten draaien. Uiteraard heeft #link("https://phet.colorado.edu/en/simulations/color-vision")[PhET een goede simulatie]#footnote[#link("https://phet.colorado.edu/en/simulations/color-vision")[https://phet.colorado.edu/en/simulations/color-vision]] voor het optellen van kleuren, die laat zien hoe je met de primaire kleuren alle andere kleuren kan maken.]
+#let body = [Perhaps you have a Newton color disk on a spinning top. By spinning colors you can add them up to a white appearance. Or use a string through one hole in the center and one off center to make the disk spin. Of course #link("https://phet.colorado.edu/en/simulations/color-vision")[PhET has a very nice simulation]#footnote[#link("https://phet.colorado.edu/en/simulations/color-vision")[https://phet.colorado.edu/en/simulations/color-vision]] vfor color addition which shows how with primary colors all other colors can be produced.]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
 
-=== Mengen van kleurstoffen of verf in water <mengen-van-kleurstoffen-of-verf-in-water>
 
-Je hebt vast niet allerlei kleuren verf meegenomen, tenzij je gedacht hebt aan de verfdoos van zoon of dochter. Maar je kunt wel gebruik maken van de ervaring van leerlingen hiermee. Telkens bij het uitspoelen van de verfkwast, wordt het water donkerder. Hoezo? Als je eerst rode verf gebruikt, kleurt het water rood bij het uitspoelen. Het rode pigment absorbeert groen en blauw en reflecteert rood, vandaar de kleur. Als je vervolgens blauwe verf gebruikt en de kwast uitspoelt, dan wordt ook het rood geabsorbeerd. En zo wordt het glas donkerder bij elke nieuwe kleur die je uitspoelt.
 
-=== Felle versus donkere achtergrond <felle-versus-donkere-achtergrond>
+=== Bright versus dark background <felle-versus-donkere-achtergrond>
 
-Doe het licht van het lokaal uit. De leraar of een leerling staat tegen de muur aan de kant van de gang tegenover de ramen. Het gezicht is duidelijk zichtbaar omdat er meer licht wordt gereflecteerd door het gezicht dan door de achtergrond. Vervolgens gaat de leraar of leerling voor de ramen staan met het gezicht naar de klas. Nu is het gezicht donker en onduidelijk, omdat er veel minder licht gereflecteerd wordt door het gezicht dan er door de ramen komt. Als je het licht in het lokaal aan doet is het gezicht weer beter zichtbaar. @fig_tulip laat hetzelfde effect zien. Hetzelfde effect zie je ook vaak met videobellen wanneer het gezicht onvoldoende verlicht wordt.
+Switch off the classroom lights. The teacher or a student stands against the wall opposite of the windows. The face is clearly visible as more light is reflected from the face than from the background. Then the teacher or student stands in front of the windows with the face towards the class. Now the face looks dark and unclear as the reflected light from the face is very little compared to the light coming through the windows. Then turn on the lights in the classroom and the face is better visible again. The same effect is visible in @fig_tulip.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
-  image("files/tulip-aa68282f7671ced7dff84b1a1e58566d.jpg", width: 80%),
+  image("files/tulip-aa68282f7671ced7dff84b1a1e58566d.jpg", width: 100%),
   caption: [
-Heeft de tulp een andere kleur gekregen?
+Has the tulip changed color?
 ],
   kind: "figure",
   supplement: [Figure],
@@ -160,35 +156,35 @@ Heeft de tulp een andere kleur gekregen?
   inset: 5pt,
   radius: 1pt,
 )[
-== Reflectie <reflectie>
+== Reflection <reflectie>
 ]
-=== Snellius <snellius>
+=== Seeing your body in a mirror <snellius>
+There must be students in class with a mirror in their bag. Other reflecting objects might be windows, metals, spoons, etc. One can easily imagine many demonstrations. 
 
-Er zijn vast leerlingen met spiegeltjes in hun tas. Daarmee kun je 's spiegelwet demonstreren. Stel dat je de spiegel op de muur plakt (laat een leerling die vasthouden), waar moet de spiegel gepositioneerd worden opdat je je schoen erin kan zien? 
-
-Als je toch een iets grotere spiegel hebt, laat een leerling die dan tegen de muur houden en zet er een andere leerling voor. Zorg dat de spiegel net iets te hoog is voor die leerling om zijn/haar eigen schoenen te zien. Vraag de klas _Wat moet hij/zij doen om de schoenen te zien?_ Velen zullen zeggen achteruitlopen. Probeer maar, het lukt niet. Een simpel stralendiagram laat zien dat je alleen je voeten kunt zien als er een spiegelend oppervlak is precies halverwege ooghoogte en tenen. Kijk uit voor holle en bolle spiegels bij deze demo, je hebt een vlakke spiegel nodig. Let ook op dat de spiegel niet stiekem wat uit het verticale vlak gedraaid wordt.
+A spectacular demo is to tell your class that your whole body will be visible in any mirror as long as you increase your distance to the mirror. Then you *disprove*, using a mirror taken from outside the classroom, or borrowing a mirror from one of the girls. Beware of convex and concave mirrors for this particular demo, the mirror should be flat.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/mirror-4c6df3683de3356bff886a63bc252027.png", width: 60%),
   caption: [
-Kun je meer zien van je lichaam als je wegloopt van de spiegel?
+Does more of the body become visible when moving away from the mirror?
 ],
   kind: "figure",
   supplement: [Figure],
 )
 
-=== Visualisatie van Snell's terugkaatsingswet in drie dimensies <visualisatie-van-snells-terugkaatsingswet-in-drie-dimensies>
+=== Visualization of Snell’s Reflection in three dimensions <visualisatie-van-snells-terugkaatsingswet-in-drie-dimensies>
 
-We laten zelden zien wat het betekent dat de inkomende en gereflecteerde (of gebroken) lichtstralen in één vlak liggen. Neem 3 meetlatten, of bezemstelen, of stukken plastic pijp, of pennen/potloden van leerlingen. Eén daarvan wordt de normaal op de spiegel (of op het grensvlak van twee media). De andere twee worden respectievelijk de inkomende en de teruggekaatste (of gebroken) lichtstraal. Die moeten dus in één vlak liggen. Laat zien hoe het eruit ziet als die niet in een vlak zouden liggen.
+We rarely demonstrate what it means that incident and reflected (or refracted) light rays should be in one plane. Take three meter-sticks, or rulers, or pieces of pipe, or broom sticks, or pencils (too small). One meter-stick becomes the normal, the other two become incident and reflected or refracted rays respectively. Emphasize their orientation in one plane and show examples of orientations, which are not possible (not in one plane). Alternatively, you could ask students in their seats to demonstrate Snell's law to you using ballpoints and pencils. You can easily check 10 students in 1 minute. If you have a laser pointer and a mirror, you could also easily add a demonstration to this visualization (next demo).
 
-=== Snell's terugkaatsingswet met een laserpointer <snells-terugkaatsingswet-met-een-laserpointer>
+=== Snell's reflection Law with a laser pointer <snells-terugkaatsingswet-met-een-laserpointer>
 
-Als er een laserpointer in het lokaal is, dan kun je natuurlijk ook een spiegeltje op de tafel leggen en daarmee laten zien dat invallende en uitgaande lichtstraal in een vlak liggen met de normaal. 
+If there is a laser pointer in the room, then get a mirror from one of the girls, put it on the table, and show that the incoming and reflected rays are in one plane with the normal. Watch out that you get a flat mirror and not a concave or convex one. Some smoke or dust from chalk will help to make the light rays visible.
 
-=== Snell's terugkaatsingswet met spelden <snells-terugkaatsingswet-met-spelden>
 
-Als je spelden hebt, dan kun je een rechtopstaand potlood of pen als voorwerp gebruiken voor een rechtopstaande spiegel op een blad papier. Je kunt vanuit verschillende gezichtspunten heengaande en teruggekaatste lichtstralen vastprikken en door verlenging de locatie van het virtuele voorwerp vinden. Zie een hele serie simpele en nuttige experimenten in #cite(<McDermott1996>, form: "prose").
+=== Snell's reflection Law: constructing light rays with pins <snells-terugkaatsingswet-met-spelden>
+
+If you do have pins, then you can use a pencil standing straight up and construct light rays going towards and reflected away from a small vertical mirror standing up from several viewpoints and by extension find the location of the virtual image. See a nice series of simple and useful experiments in #cite(<McDermott1996>, form: "prose").
 
 #pagebreak()
 #box(
@@ -197,13 +193,13 @@ Als je spelden hebt, dan kun je een rechtopstaand potlood of pen als voorwerp ge
   inset: 5pt,
   radius: 1pt,
 )[
-== Breking <breking>
+== Refraction <breking>
 ]
 
 
-=== Natuurkunde is leuk in het zwembad <natuurkunde-is-leuk-in-het-zwembad>
+=== Physics is Fun in the swimming pool <natuurkunde-is-leuk-in-het-zwembad>
 
-Vraag de leerlingen om het stralendiagram uit @fig_pool  te tekenen. Loop rond om te kijken wat veelvoorkomende fouten zijn. Bespreek ze en vraag vervolgens aan de leerlingen hoe ze een model kunnen maken met een lego-poppetje of een potlood en doe hun suggesties voor.
+Ask students to draw the light ray diagram requested in @fig_pool. Walk around to identify frequent errors. Discuss, and then ask students how they could create an analog situation with a Lego mini-doll or a pencil and follow their instructions to demonstrate.
 
 #figure(
 subpar.grid(
@@ -217,26 +213,26 @@ subpar.grid(
     kind: "grid",
     supplement: [Grid],
   ),  
-  caption: [Natuurkundeplezier in het zwembad, (b) geplaatst met toestemming van The Physics Teacher.],
+  caption: [Fun physics in the pool, with permission from The Physics Teacher.],
   kind: "figure",
   supplement: [Figure],
 )<fig_pool>
 
-=== Totale interne reflectie <totale-interne-reflectie>
+=== Total internal refraction <totale-interne-reflectie>
 
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   align: top,
 
-  [Zet een vol glas water op de rand van een tafel en kijk van onderaf naar de waterspiegel. Bij een invalshoek groter dan de kritische hoek werkt het wateroppervlak als een spiegel. Leg wat voorwerpen of een foto aan de andere kant van het glas en je ziet die via de waterspiegel. Het kost ietsje meer tijd om ook glazen water op leerling tafels te zetten, maar het is wel zo effectief. Laat ze het zelf ervaren. Neem dan een laser pointer, schijn eerst steil van onder en de laserstraal is zichtbaar op het plafond. Houd de laser dan steeds meer horizontaal (dus grotere hoek van inval) en bij een hoek groter dan de kritische hoek klapt de lichtstraal om en zien we een stip op de tafel. Met een beetje krijtstof in het water is de hele lichtstraal te zien!
+  [Put a glass of water on the edge of a table and look from below at the water surface. At an incident angle greater than the critical angle, the water surface seen from below acts as a mirror. Put some objects or a photo on the other side of the glass and you will see them in the reflection. It takes more time to also put glasses of water on the student tables, but it is very instructive. Also take a laser pointer and shine from below. Slowly increasing the angle of incidence. When shining steep from below, there is a lighted dot on the ceiling. Past the critical angle, the dot is on the table. With a drop of milk in the water, the light ray can be made visible.
   ],
 
   [
     #align(right)[
       #figure(
-        image("files/laser.jpeg", width: 6cm),
-        caption: [Totale interne reflectie in een glas \ water met krijtstof om de laserstraal zichtbaar \ te maken. ],
+        image("files/laser.jpeg", width: 6.5cm),
+        caption: [Total internal reflection in a glass \ of water with chalk to make the laser beam visible. ],
         kind: "figure",
         supplement: [Figure],
       ) <laserreflectie>
@@ -252,17 +248,20 @@ subpar.grid(
   gutter: 1em,
   align: top,
 
-  [ === Potlood schuin in een glas water <potlood-schuin-in-een-glas-water>
+  [ === Pencil slanted in glass of water <potlood-schuin-in-een-glas-water>
 
-Wandel rond met een potlood schuin in een glas water, of in een vierkante container. Laat leerlingen beschrijven wat ze zien. Zeker weten dat ze het in de volgende zomervakantie na doen met een rietje om aan de ouders (of broertje of zusje) te laten zien.
+Walk around the classroom with a pencil slanted in a glass of water, or better, in rectangular transparent container. 
 
+=== Pencil straight up in glass of water <potlood-rechtop-in-een-glas-water>
+
+Stick your finger or a pencil straight up in a (round) glass of water. Move through the classroom while moving your finger forward and backward. No need for talking, many students seem surprised at this everyday observation of a "swollen" finger. Explaining can be quick by stating that the water in a glass acts  
   ],
 
   [
     #align(right)[
       #figure(
         image("files/20250513_110031-265ff32c49b4d9dc599516f2f3554098.jpg", width: 5.5cm),
-        caption: [Een gebroken potlood of rietje?],
+        caption: [A broken stick or straw?],
         kind: "figure",
         supplement: [Figure],
       ) <potloodinwater>
@@ -270,39 +269,34 @@ Wandel rond met een potlood schuin in een glas water, of in een vierkante contai
   ],
 )
 
-
-
-
-=== Potlood rechtop in een glas water <potlood-rechtop-in-een-glas-water>
-
-Steek je vinger of een potlood in een rond glas water. Loop zwijgend de klas rond terwijl je de vinger van voor naar achter en terug beweegt. Leerlingen zullen verbaasd zijn met die gezwollen vinger. Een snelle uitleg is dat het water als lens fungeert. Een betere uitleg met stralendiagrammen kan meer dan 10 minuten in beslag nemen, of een goede opdracht voor leerlingen zijn.
+as a lens. A better explanation with refraction of light rays and diagrams might take 10 minutes or could be given as a task for seat or home work.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/pencil-816d600b118656c1c0de6e2c80047b5a.jpg", width: 60%),
   caption: [
-Beweeg de viltstift van voor naar achter en beschrijf wat je ziet.
+Move the pencil back and forth and describe what you see.
 ],
   kind: "figure",
   supplement: [Figure],
 )
 
 // #pagebreak()
-
+ === Arrows seen through air and through a glass of water <pijlen-gezien-door-lucht-en-door-een-glas-water>
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   align: top,
 
-  [ === Pijlen gezien door lucht en door een glas water <pijlen-gezien-door-lucht-en-door-een-glas-water>
-  Teken enkele parallelle pijlen op een kaartje of stukje papier. Houd dit object achter een glas water dat half gevuld is, zo dat enkele pijlen alleen gezien worden door het water en andere pijlen alleen door de lucht in het glas. Als het object verder van het centrum van het glas is dan de brandpuntsafstand, dan zijn de pijlen gezien door het water omgekeerd, @fig_arrow. Let op, wat leerlingen zien hangt sterk af van hun positie t.o.v. het glas. Dit kun je corrigeren door een webcam te gebruiken, of even met glas en pijlen rond te lopen door het lokaal.
+  [
+Draw parallel arrows on a piece of paper (the object), hold that behind a glass of water half-filled such that some arrows are seen through the air and other arrows through the water. If the object distance is farther than the focal length, then the image of the arrows is inverted @fig_arrow.
   ],
 
   [
     #align(right)[
       #figure(
         image("files/20250513_103744-bcf3d33e6fe4ee02331cc77a44683e04.jpg", width: 5.5cm),
-        caption: [Wijzen de pijlen dezelfde kant op? \ Tsjechische bijdrage voor Physics on Stage, \ #cite(<Nugent2010>, form: "prose").],
+        caption: [Do the arrows point in the \ same direction? Czech contribution \ to Physics on Stage, #cite(<Nugent2010>, form: "prose").],
         kind: "figure",
         supplement: [Figure],
       ) <fig_arrow>
@@ -318,15 +312,15 @@ Beweeg de viltstift van voor naar achter en beschrijf wat je ziet.
   inset: 5pt,
   radius: 1pt,
 )[
-== Transmissie <reflectie-en-transmissie>
+== Transmission <reflectie-en-transmissie>
 ]
-=== Met nat paper <met-nat-paper>
+=== Wet paper <met-nat-paper>
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   align: top,
 
-  [ Neem een stukje papier, maak het een beetje nat in het midden met water, olie, of wat spuug. Houd het dan voor het raam of voor een lamp. Het natte deel ziet er lichter uit dan het droge (donkere) deel. Het natte deel heeft een hogere transmissie. Leg het nu op tafel waar het papier licht reflecteert. Nu ziet de natte plek er juist donker uit. Die natte plek heeft dus een betere transmissie maar daardoor minder reflectie. Leerlingen kunnen dit zelf proberen, even aan de vinger likken, op papier drukken, op tafel leggen (reflectie) en omhooghouden richting raam (transmissie), zie @fig_trans.
+  [ Take a piece of paper, wet it a bit in the middle with water, oil, or saliva, then hold it in front of the window (or a lamp). The wet part appears light, it transmits. Then put the paper on the table where it reflects light. Now the wet spot looks dark, because of the transmission, it reflects less than dry paper. Students can do this in their seats using their saliva or whatever wet stuff is available @fig_trans.
   ],
 
   [
@@ -342,9 +336,9 @@ Beweeg de viltstift van voor naar achter en beschrijf wat je ziet.
 )
 
 
-=== Met LED's <met-leds>
+=== With LEDs <met-leds>
 
-Hebben leerlingen fiets ledjes bij zich? Verduister het lokaal. Neem twee ledjes, houd het papier met de olie of watervlek ertussenin, beweeg het papier van de ene naar de andere LED en zoek een punt waar reflectie en transmissie gelijk zijn. Je kunt er zelfs een fotometer van maken. Zie verder #link("https://www.exploratorium.edu/snacks/oil-spot-photometer")[exploratorium]#footnote[#link("https://www.exploratorium.edu/snacks/oil-spot-photometer")[https://www.exploratorium.edu/snacks/oil-spot-photometer]]. Je kunt lampen met verschillende lichtsterkte vergelijken.
+(in winter) Do students have bicycle LEDs in their pockets or bags? Darken the room. Take two LEDs. Hold a paper with a spot of oil in between the LEDs and look for a point where the reflection and transmission are the same. You can even make this into a light intensity meter. You can compare the intensity of lamps with different power. See also #link("https://www.exploratorium.edu/snacks/oil-spot-photometer")[exploratorium]#footnote[#link("https://www.exploratorium.edu/snacks/oil-spot-photometer")[https://www.exploratorium.edu/snacks/oil-spot-photometer]].
 
 #pagebreak()
 #box(
@@ -353,68 +347,72 @@ Hebben leerlingen fiets ledjes bij zich? Verduister het lokaal. Neem twee ledjes
   inset: 5pt,
   radius: 1pt,
 )[
-== Zien <zien>
+== Seeing <zien>
 ]
 
-=== Lichtstralen moeten worden afgebogen om iets zichtbaar te maken <lichtstralen-afbuigen>
-Een bron zoals een lamp, een vlam, of de zon zendt lichtstralen uit die rechtstreeks aankomen in ons oog en deze bronnen zichtbaar maken. Andere voorwerpen worden zichtbaar doordat ze lichtstralen van de zon of van een lamp diffuus (dat is in alle richtingen) weerkaatsen of van richting veranderen. Een voorwerp is onzichtbaar als het niets met lichtstralen doet, als het niet absorbeert en niet reflecteert. Dit is een heel essentieel inzicht in licht dat meestal niet expliciet in het onderwijsprogramma staat. 
+=== To see an object it has to absorb light rays or change their direction through reflection or refraction <lichtstralen-afbuigen>
 
-Doe gel balletjes ’s nachts in het water en laat ze lekker opzwellen. Neem de balletjes dan in een flesje mee naar school. Doe ze in een glas en loop er even mee de klas rond. Wat zien de leerlingen (@fig_gelballetjes)? Voeg dan water toe, wat zien de leerlingen dan (@fig_gelballetjes rechter glas)? Let op, er is rechts een gekleurd bolletje, dat is wel zichtbaar want dat absorbeert/reflecteert. De andere bolletjes zijn onzichtbaar want ze hebben dezelfde brekingsindex als water en doen dus niets anders met het licht dan water. Lichtstralen uit het water gaan gewoon rechtdoor in de bolletjes. Oefen dan met leerlingen over hoe ze verschillende voorwerpen in het lokaal zien. Een vinger …. Licht van buiten, of van de lampen in het plafond wordt gereflecteerd naar alle richtingen (alle leerlingen kunnen mijn vinger zien). Hoe komt het dan dat je kleuren ziet? Een rood gekleurd voorwerp absorbeert alle kleuren behalve rood dat gereflecteerd wordt. De mix van gereflecteerde kleuren bepaalt welke kleur je ziet. 
+A source such as a lamp or a flame or the Sun emits light rays which arrive directly in our eyes and make these sources visible. Other objects become visible because of diffuse reflection (that is reflection in all directions) of the light rays of the Sun or another source, or because of a change of direction.  An object is invisible if it does nothing to the light rays, no absorption or reflection or refraction. This is a very essential idea in light and seeing which usually does not get attention in teaching.
+
+Put gel grains in the water the evening before teaching and let them swell nicely. Take the resulting gel balls in a bottle to school. Put them in a glass and walk around the classroom. What do students see (@fig_gelballetjes left)? Then add water, what do students see now (@fig_gelballetjes right)? On the right only one ball is visible, that is a colored one that absorbs and reflects certain colors. The other gel balls are invisible as they have the same refraction index as the surrounding water. Exercise with students how they "see" objects in the classroom. The finger of the teacher: light from outside or from the ceiling lamps is reflected by the finger to all directions (diffuse reflection) and therefore visible by all students. And a red pencil? Light from the surroundings hit the pencil, only red light is reflected, other colors are absorbed, reflection is in all directions so all students can see. Etc.
+
 
 #figure(
 image("files/hfdst5GelBalletjes.JPG", width: 10cm) ,
-caption: [Gel balletjes in beide glazen, maar rechts zijn ze onzichtbaar doordat er water bijgedaan is. Alleen het blauw gekleurde balletje is zichtbaar.],
+caption: [There are gel beads in both glasses, but in the one on the right, they are invisible because water has been added. Only the blue-colored bead is visible.],
 kind: "figure",
 supplement: [Figure],
 ) <fig_gelballetjes>
 
-=== Pupil, diafragma <pupil-diafragma>
+=== Pupil, diaphragm <pupil-diafragma>
 
-Verdeel de leerlingen in groepjes van twee. Ze moeten het samentrekken van elkaars pupil bekijken. Maak het lokaal donker of laat de leerlingen hun ogen bedekken. Doe vervolgens het licht aan. Kunnen de leerlingen zien dat de pupillen van de ander samentrekken? Herhaal dit een keer om het nog beter te kunnen zien.
+Arrange students in pairs. They are to observe each other's pupil contraction. Make the classroom dark or let students cover their eyes. Then put on the lights. Can students see each other's pupils getting smaller? Repeat one time for a better view the second time around.
 
-=== Accomodatie van het oog <accomodatie-van-het-oog>
+=== Accommodation of the eye <accomodatie-van-het-oog>
 
-Laat leerlingen een ballpoint, of potlood, of vinger voor het oog houden. Steeds dichterbij … de achtergrond wordt wazig. Of focuseer op de achtergrond en de vinger of pen wordt wazig. De ooglens past zich aan: die aanpassing noemen we accommodatie.
+Let your students hold a pen or pencil or finger near the eye. Nearer and nearer \.... the background will become unclear/unfocussed. When our eyes focus on the background, then the pen/pencil will appear unfocussed. The lens of the eye adjusts to the distance (up to a point). This is clear evidence that the lens of the eye can focus and it has to change shape and thus focal length to do so. We call this accommodation.
 
-=== Scherpte-diepte <scherpte-diepte>
 
-Bovenstaande demonstratie illustreert ook het camera begrip scherpte-diepte. Leerlingen kunnen dit ook proberen met de camera van hun mobiele telefoon. Laat ze de camera focussen op iets dat ver weg is (een boek of een computerscherm) en laat ze vervolgens hun vinger heen en weer bewegen voor de lens. Je kan zien dat de achtergrond scherp is en de vinger niet, of andersom, en hoe ze allebei scherp zijn als de vinger en de tekst op dezelfde plek zijn. Probeer dit ook met geschreven tekst op de voor- en achtergrond. Cameras hebben tegenwoordig een verbazingwekkende scherpte-diepte. Je kan zelfs wat voorbeeldfoto's klaar hebben staan op de beamer. 
+=== Depth of field <scherpte-diepte>
+
+The previous experiment also shows the camera concept of depth of field. But students can also try with their own camera's. Let them focus on something farther away and then let them move their index finger back-and-forth in front of the lens. See how the background is sharp and the finger in the foreground is not. Also try with written words in the foreground and background. The camera's nowadays have a surprising depth of field. Perhaps have some example photographs ready on the beamer in your classroom. This also works well with telephone cameras, focus on written text and then move your hand back and forth in between text and telephone. 
+
 
 #let fig = [#figure(
-image("files/plusglas.jpeg", width: 6cm) ,
-caption: [Heeft iemand een bril met \ plusglas? Beeld de TL buis op tafel af.],
+image("files/plusglas.jpeg", width: 6.6cm) ,
+caption: [Has someone a pair of glasses with \ plus lenses? Project the TL tube on the table.],
 kind: "figure",
 supplement: [Figure],
 ) <fig_brilg>
 ]
 
 
-#let body = [Met een mobieltje kun je dit ook goed laten zien door tegen een geschikte achtergrond (poster met letters) je volle hand naar de camera toe te bewegen en er vanaf. Wanneer de hand dichtbij de camera is, wordt de achtergrond wazig.
+#let body = [When the hand is near the telephone, the letters in the background become unclear on the telephone screen.
 
-=== Lenzen: Brillenglazen onderzoeken <lenzen-brillenglazen-onderzoeken>
+=== Lenses <lenzen-brillenglazen-onderzoeken>
 
-Gebruik bijvoorbeeld een fietslampje als lichtbron of gebruik het raam als object. Holle en bolle lenzen, brandpunt, omgekeerd beeld, etc. Je kunt de TL buis aan het plafond goed gebruiken om te bepalen wat de sterkte is van de bril, maak maar een afbeelding ervan op tafel! En hoe zit dat dan eigenlijk met een brandgaatje maken in de zomer? Je maakt dan eigenlijk een afbeelding van de zon.]
+Did any student bring a lens, perhaps with a pocket knife? Or bring some lenses of your own. Use the window as object (or a bicycle LED) and a piece of paper or the wall opposite the windows as screen. See whether the image is upright or upside down, etc. Projecting the ceiling lights through your glasses onto the table allows you to determine the strength of the lenses.]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
 #pagebreak()
 
-=== Diffractie van een kleine spleet, of toch gewoon breking? <diffractie-van-een-kleine-spleet-of-toch-gewoon-breking>
+=== Narrow slit diffraction or refraction? <diffractie-van-een-kleine-spleet-of-toch-gewoon-breking>
 
-Sluit je ogen tot een klein spleetje en kijk naar een lamp. Het licht verlengt tot een streep loodrecht op de oogspleet. Led-fietslampjes doen het goed als je ze op een paar meter afstand legt. Draai je hoofd heen en weer en de hoek van die verticale strepen licht verandert iets want je oogleden zijn wat gebogen. Zou Huygens in de 17de eeuw op die manier diffractie hebben kunnen zien? Probeer vanavond thuis even met een kaars. #cite(<Minnaert1954>, form: "prose") verklaart de strepen licht uit breking door ribbeltjes opgestuwd oogvocht langs de rand van het ooglid en inderdaad kun je dat per ooglid afzonderlijk waarnemen. Dus toch geen diffractie.
+Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous  #cite(<Minnaert1954>, form: "prose") explained the stripes of light through differential *refraction* by little dykes of liquid along the edge of the eyelid (part 1, p122 of the original Dutch edition). So no refraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
 
 === Mouche volante <mouche-volante>
 
-Er is nog meer te zien in het oog zelf zoals draadjes die zweven in de oogvloeistof en het best te zien zijn tegen een egale achtergrond zoals de blauwe lucht of het plafond van de klas. Zie #link("https://en.wikipedia.org/wiki/Entoptic\_phenomenon")[Entoptic phenomenon]#footnote[#link("https://en.wikipedia.org/wiki/Entoptic\_phenomenon")[Entoptic phenomenon]] voor een betere beschrijving en andere waarnemingen in onze ogen. Wanneer je ouder wordt, zit er meer troep in het oogvocht.
+There is more to see in the eye itself. Look into the beautiful blue sky or another even background like a white classroom ceiling and you may see wiry structures floating in your eye. See #link("https://en.wikipedia.org/wiki/Entoptic\_phenomenon")[Entoptic phenomenon]#footnote[#link("https://en.wikipedia.org/wiki/Entoptic\_phenomenon")[Entoptic phenomenon]] for a better description and some other phenomena in our eyes. While turning your head, these wiry structures tend to stay behind: inertia and this proves that these are structures floating in the liquid inside the eyes!
 
 === Parallax <parallax>
 
-Laat de leerlingen hun rechteroog sluiten en dan een pen op armslengte omhoog houden, zó dat die op één lijn ligt met oog en een verticale streep op het bord. Laat ze nu het rechteroog openen en het linkeroog sluiten. De pen is niet langer precies voor die streep want we kijken ernaar vanuit een net iets andere hoek. Dat is parallax. Hoe verder de verticale streep op het bord, hoe kleiner het verschil. Met parallax kun je dus afstand bepalen. Zie @fig_paral voor de schijnbare verschuiving van pen tegen de achtergrond.
+Have students close their right eye and stick up their pen at arm's length such that it is in line with a mark on the black board. Have them then close the right eye and open the left one. The pen is no longer in line with the mark on the board as we look at it from just a different angle. That is parallax. The farther the distance from pen to the mark on the board, the smaller the difference. So parallax can be used for distance measurement. See @fig_paral for the apparent shift of the pen against a background.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/Parallax-6e90d92068e9c551cdc4ed11de1fff41.jpg", width: 100%),
   caption: [
-De pen, op armsafstand van de camera (het oog), staat precies op de rand van het batik schilderij. Wanneer de camera zo'n 6 cm naar links wordt verschoven (= afstand tussen de ogen), is de pen niet verschoven maar lijkt verschoven. Hoe verder de muur met batik, des te groter de verschuiving.
+The pen at arms’ length from the camera (the eye), is exactly aligned with the edge of the batik. When the camera has been shifted 5 cm to the left which is the distance between the eyes. The pen did not shift. The closer the pen to the batik, the smaller the apparent shift in position.
 ],
   kind: "figure",
   supplement: [Figure],

@@ -22,15 +22,13 @@ There are of course a lot of large demonstrations and practicals that you can do
   == Linear Inertia <traagheid>
 ]
 
-=== Newton's First Law with a glass of water <met-een-glas-water>
-
 #let body = [
+=== Newton's First Law with a glass of water <met-een-glas-water>
 Take a glass of water (or another object, breakable objects are preferred) and put it on top of a dry A4 sheet of paper. Pull the paper slowly with a constant velocity to the edge of the table. Then suddenly give a yank. The glass stops. What students feared, does not happen, unless the teacher is clumsy or the bottom of the glass was wet. The glass of water resists the sudden acceleration .... *inertia*! Inertia in essence is resistance to acceleration! One could continue by showing a YouTube video of the famous table cloth demo. Even better, try that yourself. It does need practice and is  beyond a simple pocket demo.
-
 
 #image("files/qrcode_fjGiXL4z_MY-425b74f55bccbc4ffc5c0d8dfe250d10.svg", width: 55%)]
 
-#let fig = [#figure(image("files/0c8d874cd9a586748a48f2f08791ad74.jpeg", width: 100%),
+#let fig = [#figure(image("files/0c8d874cd9a586748a48f2f08791ad74.jpeg", width: 90%),
   caption: [Make the demo spectacular by pulling hard only when the cup is near the end of the table.],
   kind: "figure",
   supplement: [Figure],
@@ -56,13 +54,12 @@ Now take a half full glass of water and pull it across the table with constant v
   gutter: 1em,
   align: top,
 
-  [ === with clothes pegs <met-wasknijpers>
+  [ === With clothes pegs <met-wasknijpers>
 
-Tear a piece of paper as in @fig_tearpiece. Can I tear both sides of the middle part in one jerk? No, does not work. What should I change in order to be able to tear the two sides off in one jerk? It turns out that if you make the middle part just a bit heavier by putting on a few big paper clips or, better, cloth pegs, it will work (source: my former student Ruud Brouwer).
+Tear a piece of paper as in @fig_tearpiece. Can I tear both sides of the middle part in one jerk? No, does not work. What should I change in order to be able to tear the two sides off in one jerk? It turns out that if you make the middle part just a bit heavier by putting on a few big paper clips or, better, cloth pegs, it will work (source: Ed's former student Ruud Brouwer).
 
 #figure(
-  image("files/qrcode_enduuPXLM9g-c0453e3fd251a621c1a98da46839a345.svg", width: 4cm),
-  
+  image("files/qrcode_enduuPXLM9g-c0453e3fd251a621c1a98da46839a345.svg", width: 4cm),  
 ) 
 
   ],
@@ -71,7 +68,7 @@ Tear a piece of paper as in @fig_tearpiece. Can I tear both sides of the middle 
     #align(right)[
       #figure(
         image("files/20250513_093759-220f9e785ba6c9705fa81f85836509bc.jpg", width: 9cm),
-        caption: [Some additional mass in the middle makes sure the paper rips at both ends.],
+        caption: [Some additional mass in the middle \ makes sure the paper rips at both ends.],
         kind: "figure",
         supplement: [Figure],
       ) <fig_tearpiece>
@@ -144,7 +141,7 @@ image("files/qrcode_RYFsPy8mUbI-a47014a080d52dd06e777b7a106e080e.svg", width: 3c
 ===  Let your students feel the center of mass! <laat-je-leerlingen-het-voelen>
 
 - First show with a stick or a ruler or a meter stick or even a broom stick what is the center of mass. Put the stick on the table, pull it slowly outwards over the edge. At a certain point it will start to tip over. If you support the stick at that point with your finger, the two sides will balance. That is the center of mass, it is as if all the mass is concentrated there. Human bodies also have a center of mass.  
-- *Stand up all of you. Lean forward. What do you feel? Cramp in your toes? Lean more forward yet, eventually you will have to take a step forward in order not to fall. The center of mass of our body is somewhere in the belly. If that center of mass goes over the toes, then we have to take this step forward to prevent tipping over. Could you lean forward more if you were standing on skies? Yes, your skies are longer toes! Stand up again, lift your leg up (forward), your shoulders will go backward to balance, so that the center of mass is still above your feet. Lift your right leg sideways, now your shoulders will move in opposite direction. Sink through your knees, your brain already knows how to compensate, some parts of the body go forward, some parts go backward*.  
+- Stand up all of you. Lean forward. What do you feel? Cramp in your toes? Lean more forward yet, eventually you will have to take a step forward in order not to fall. The center of mass of our body is somewhere in the belly. If that center of mass goes over the toes, then we have to take this step forward to prevent tipping over. Could you lean forward more if you were standing on skies? Yes, your skies are longer toes! Stand up again, lift your leg up (forward), your shoulders will go backward to balance, so that the center of mass is still above your feet. Lift your right leg sideways, now your shoulders will move in opposite direction. Sink through your knees, your brain already knows how to compensate, some parts of the body go forward, some parts go backward.  
 - Every time your brain knows automatically how to compensate, that is built-in physics! A longer series of demo's on center of mass along with some spectacular powerpoint pictures is available from the author. See also #cite(<Berg2007>, form: "prose") and #cite(<showdefysica2>, form: "prose", supplement: [p.200]).
 
 === Can students pick up money from their toes without falling? <leerlingen-geld-op-laten-pakken-van-hun-tenen-zonder-te-vallen>
@@ -314,9 +311,10 @@ Students rub their hands and feel the heat. Work converted into heat, or in a pe
 
 === Action versus reaction visualization exercise <actie-reactie-visualisatie-oefening>
 
-To point out the relevant forces and show what is meant by action = - reaction, not to proof it: a rubber band or piece of elastic band can always be found even in a bare classroom. A student may have a rubber band around a lunch box. Stretch it with your finger. The force of the finger on the elastic band equals the force of the elastic band on the finger. Point out that action and reaction always work on different objects. That's why we want students to properly name forces as $F_("finger on elastic band")$ and $F_("elastic band on finger")$. The teacher can also put two students in front of the class, each with one hand pushing the hand of the other student but not moving. Then one student will push so hard that the other has to move back. Is now still $"action" = - "reaction"$ or $F _("student_A on student_B") = -F_("student_B on student_A")$? Yes it is, but to understand why student **B** is moving backwards, one has to add the forces **on student B only**: > $F_("student_A on student_B") + F_("friction floor on student_B")$  Remember that $F_("friction floor on student_B")$ has a direction opposite to $F_("student_B on student_A")$. But if student A cannot hold on and is displaced, it is often a matter of being pushed over, thus of moments of force (torque).
+To point out the relevant forces and show what is meant by action = - reaction, not to proof it: a rubber band or piece of elastic band can always be found even in a bare classroom. A student may have a rubber band around a lunch box. Stretch it with your finger. The force of the finger on the elastic band equals the force of the elastic band on the finger. Point out that action and reaction always work on different objects. That's why we want students to properly name forces as $F_("finger on elastic band")$ and $F_("elastic band on finger")$. The teacher can also put two students in front of the class, each with one hand pushing the hand of the other student but not moving. Then one student will push so hard that the other has to move back. Is now still $"action" = - "reaction"$ or $F _("student_A on student_B") = -F_("student_B on student_A")$? Yes it is, but to understand why student B is moving backwards, one has to add the forces on student B only: $F_("student_A on student_B") + F_("friction floor on student_B")$  Remember that $F_("friction floor on student_B")$ has a direction opposite to $F_("student_B on student_A")$. But if student A cannot hold on and is displaced, it is often a matter of being pushed over, thus of moments of force (torque).
 
 As a 14 year-old Ed once won a tug of war from boys who were stronger and heavier. By keeping his center of mass close to the ground he could not be pulled over easily and could use both hands and feet to increase friction. 
+\
 
 #grid(
   columns: (1fr, auto),
@@ -414,7 +412,7 @@ Take a pencil or ballpoint, press the tip (small surface area) on the inside of 
 
 2. the decelerating force is spread in time as the towel or curtain moves along with the egg.
 
-These two principles spread the braking force in space and time thus reducing the force. This is easy to see i $p = m v = F t$. The momentum goes from $m v$ to zero. If the braking time $t$ is greater, the $F$ will be smaller. Same with $E_("kin") = 1 / 2 m v^2 = F s$.  The kinetic energy goes from $1 / 2 m v^2$ to zero. If braking takes place over a longer distance $s$, then the braking force $F$ will be smaller.
+These two principles spread the braking force in space and time thus reducing the force. This is easy to see in $p = m v = F t$. The momentum goes from $m v$ to zero. If the braking time $t$ is greater, the $F$ will be smaller. Same with $E_("kin") = 1 / 2 m v^2 = F s$.  The kinetic energy goes from $1 / 2 m v^2$ to zero. If braking takes place over a longer distance $s$, then the braking force $F$ will be smaller.
 
 === Breaking or not? Protecting delicate objects<breken-of-niet-beschermen-van-fragiele-dingen>
 
@@ -525,18 +523,17 @@ Now let a sheet of paper drop. It swirls and drops slowly. Then crumple it, it d
 
 In air small and big pebbles usually fall with the same acceleration g. Over short distances air friction can be neglected. Would that also be the case when stones fall in water? Could you investigate that in an aquarium or a pale of water? Take stones with a different surface to mass ratio.
 
-=== Onderzoek naar val met wrijving  <papieren-bakjes>
+=== Investigating fall with friction with paper baskets   <papieren-bakjes>
 
 #let fig = [#figure(
 image("files/qrcode_ELDJPqVrRZQ-50103670c9253f03265bc2fb0f890cf4.svg", width: 3cm) ,
 
 ) <vid_2>
 ]
-#let body = [Van een half A4 is het gemakkelijk een rechthoekig bakje te vouwen en vast te nieten. Voeg de ongebruikte stukje papier toe in het bakje om precies de massa van een 1/2 A4 te hebben. Een vel papier dwarrelt naar beneden. Een bakje valt al snel met constante snelheid. Het is mogelijk hier een onderzoek van te maken: wat is de invloed van massa en doorsnede van het bakje op de valtijd?]
+#let body = [From one half A4, it is easy to fold a rectangular basket and staple it and add unused parts of the half A4 into the basket. A sheet of paper swirls down. However, the basket falls with an almost constant velocity. It is possible to convert this demonstration into a laboratory investigation in which students could investigate the influence of area and mass of the paper basket on the time it needs to fall from a certain height.]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-
-Een eerste benadering kan zijn met de formule $t = frac(h dot.op A, m)$. Deze voorspelt dat verdubbeling van hoogte $h$ of doorsnede $A$ resulteert in een verdubbeling van de valtijd $t$. De massa kun je gemakkelijk verdubbelen door twee bakjes in elkaar te vouwen. Ook de doorsnede van het bakje (het oppervlak dwars op de valrichting) is gemakkelijk te variëren.  Als je denkt dat de dwarsdoorsnede evenredig is met de tijd, laat dan het bakje met $A$ van twee keer zo hoog vallen, tegelijk met het bakje met $2 A$ (maar zorg voor gelijke massa). Dan zouden ze tegelijk aan moeten komen. Is dat ook zo? Voor massa blijkt te gelden dat $t$ evenredig is met $sqrt(m)$ in plaats van met $m^(-1)$. Zie ShowdeFysica 1 #cite(<showdefysica1>, supplement: [p32-33]) voor een volledige beschrijving. Een vroege versie van dit experiment is te vinden in Eric Roger's beroemde boek _Physics for the Inquiring Mind_ #cite(<rogers2011physics>, supplement: [pg.167]).
+A first approximation could be the formula $t = frac(h dot.op A, m)$. , so one would predict that doubling height $h$ or doubling area $A$ would result in doubling the fall time $t$. These predictions can be checked by holding an area $2A$ basket at half the height of the area $A$ basket, release them and they should reach the floor at about the same time if the model is correct. For area it appears to fit, or would the air friction scale with $v^2$ rather than $v$? However, for mass $t$ scales with $m^(-frac(1,2))$. No stopwatch needed. An early version of this experiment can be found in #cite(<rogers2011physics>, supplement: [pg.167]).
 
 #show figure: set block(breakable: false)
 #figure([
@@ -550,16 +547,17 @@ supplement: [Grid],
 )
 ],
   caption: [
-Zou luchtweerstand evenredig zijn met $v^2$ in plaats van $v$? Als dat zo zou zijn, dan komen de bakjes in de figuur niet tegelijk op de grond.
+Would the air friction scale with $v^2$ rather than $v$? If so, then the baskets in the figure would not reach the ground at the same time.
 ],
   kind: "figure",
   supplement: [Figure],
 )<bakjesval>
 
 
-=== Luchtwrijving onderzoeken met vallende ballon <luchtwrijving-onderzoeken-met-vallende-ballon>
+=== Investigating air friction with falling balloons <luchtwrijving-onderzoeken-met-vallende-ballon>
 
-Een vallende ballon biedt veel mogelijkheden om luchtwrijving te onderzoeken. Je kunt er gewichtjes onder hangen en zien hoe dat de valtijd beïnvloedt. Je kunt ook diverse vormen ballon vergelijken. Dit kan natuurlijk ook als leerlingpracticum of zelfs leerlingonderzoek.
+A falling balloon offers many possibilities to investigate air friction. You can hang weights under the balloon and see how that affects the time needed for falling a certain distance. You can also compare different shapes of balloons. Of course this could also become a student laboratory activity or even a student investigation.
+
 
 #v(1em)
 
@@ -569,15 +567,15 @@ Een vallende ballon biedt veel mogelijkheden om luchtwrijving te onderzoeken. Je
   align: top,
 
   [
-=== Vliegen is spelen met luchtweerstand <vliegen-is-spelen-met-luchtweerstand>
-    Er is altijd papier in je eigen tas of in tassen van leerlingen. Vliegtuigjes vouwen en uitproberen. Er zijn veel suggesties op internet. Lang-kort, wijd-smal, gebruik van staartvleugel of niet, uiteinden van de vleugels omvouwen, etc. Er zijn zelfs wereldwijde competities.
+=== Flying is playing with air resistance  <vliegen-is-spelen-met-luchtweerstand>
+    There is always paper in the room or in the notebooks of students. Fold paper airplanes, there are all kinds of variations, for example, a vertical tail piece sticking out above the wings can greatly improve the range when thrown. There are many suggestions for paper airplane activities on internet and even world-wide competitions.
   ],
 
   [
     #align(right)[
       #figure(
         image("files/20250513_092443-92f87c74414e23d66ea83b9f12aa9bf0.jpg", width: 6cm),
-        caption: [Vliegen is spelen met luchtweerstand.],
+        caption: [Flying is playing with air resistance ],
         kind: "figure",
         supplement: [Figure],
       ) <fig_443>
@@ -593,33 +591,31 @@ Een vallende ballon biedt veel mogelijkheden om luchtwrijving te onderzoeken. Je
   inset: 5pt,
   radius: 1pt,
 )[
-  == Horizontale worp <horizontale-worp>
+  == Projectile motion <horizontale-worp>
 ]
 
 
-=== Met water <met-water>
+=== With water <met-water>
 
-Gooi een willekeurig voorwerp horizontaal weg, de baan ziet er parabolisch uit. Eventueel herhalen. Neem dan een willekeurige plastic fles, geleend van leerlingen of van jezelf. Maak aan de zijkant onderin een gaatje, welke baan beschrijft de vloeistof die eruit spuit? Gebruik ice tea of een andere gekleurde vloeistof, dat vergroot de zichtbaarheid.
+Throw anything away from you, its path looks like a parabola. Now display it all at the same time, ask a plastic water bottle from one of the students, make a hole near the bottom on the side and squeeze it, nice parabola. Better visible if you use ice tea or other colored drinks instead of plain water. Compensate the student for the loss of the bottle and clean up if you forgot to bring a basin.
 
-=== Onafhankelijkheid van verticale en horizontale beweging <onafhankelijkheid-van-verticale-en-horizontale-beweging>
+=== Independence of horizontal and vertical motion <onafhankelijkheid-van-verticale-en-horizontale-beweging>
 
-Ed's vrouw Daday, ook natuurkunde docente, maakte een slim apparaatje om te laten zien dat de verticale versnellingen van een vallende en een weggeschoten muntstuk hetzelfde zijn. Leg een munt boven op een liniaal en eentje er naast, zie @fig_1462. Druk nu met je vinger op de liniaal en tik met de andere hand tegen de liniaal. De munt op de liniaal valt recht naar beneden (traagheid) en de ander wordt horizontaal weggeschoten.
-
-Een vrij vallende munt en een op hetzelfde moment horizontaal weggeschoten munt bereiken de vloer op hetzelfde moment. Gewoon luisteren naar gelijktijdige aankomst.
+Ed's wife Daday, also a physics teacher, made a clever device ( @fig_1462) to show that the vertical motion and the parabolic motion of a projectile experience the same vertical acceleration. A free-falling coin and a simultaneously horizontally launched coin from the same height, will reach the floor at the same time. Just listen. To construct the launcher, just fold a piece of thin metal from a can over the end of a ruler.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/shooter-73e57a5be3346d9a3bb564d7adc1b527.png", width: 80%),
   caption: [
-Buigen van de liniaal en laten gaan lanceert de ene munt horizontaal en laat de andere verticaal vallen.
+Bending the ruler and letting it go launches one coin horizontally and causes the other to fall vertically.
 ],
   kind: "figure",
   supplement: [Figure],
 ) <fig_1462>
 
-=== En relatieve beweging <en-relatieve-beweging>
+=== Relative motion <en-relatieve-beweging>
 
-Loop met constante snelheid terwijl je een krijtje of ander voorwerp loodrecht omhoog gooit. Het landt op je hand, niet erachter. Dus had het in de lucht dezelfde horizontale snelheid als de docent. Er was al een horizontale startsnelheid. Bij balsporten spelen richting en grootte van de beginsnelheid een grote rol, bijvoorbeeld bij een voetballer die probeert een corner tussen de palen te krijgen zonder de bal eerst te stoppen.
+Walk with constant velocity while throwing a piece of chalk or a coin or a tennis ball straight up. It lands in your hand, *not* behind you. So it had the same horizontal velocity as you when launched! In sports with balls the magnitude of the starting velocity plays a big role, for example, with a soccer player who tries to kick the ball into the goal directly without stopping the ball first.
 
 #pagebreak()
 
@@ -629,17 +625,16 @@ Loop met constante snelheid terwijl je een krijtje of ander voorwerp loodrecht o
   inset: 5pt,
   radius: 1pt,
 )[
-  == Rotatietraagheid <rotatietraagheid>
+  == Rotational inertia <rotatietraagheid>
 ]
 
-=== Met stokken, een bezem, en een hamer <met-stokken-een-bezem-en-een-hamer>
+=== With sticks, brooms, or a hammer <met-stokken-een-bezem-en-een-hamer>
 
 #let fig = figure(
 image("files/qrcode_Ft9UD_xbqxQ-a35efe5066cbbd6bcff954bbc6d41724.svg", width: 3cm),
 
 )
-#let body = [Doe eerst #link(<met-een-glas-water>)[demo 4.1.1. over lineaire traagheid met een glas water]. Traagheid is weerstand tegen versnelling. Ga dan over op een rotatiebeweging. Zet een balpen rechtop op je hand en probeer die rechtop te houden. Lukt niet. Vind nu ergens in het lokaal een bezemsteel of bezem of meetlat of aanwijsstok. Zet die rechtop op je hand en probeer die rechtop te houden . Dat lukt heel goed. Hoe langer het voorwerp, des te gemakkelijker het gaat. Het voorwerp verzet zich tegen een rotatieversnelling, er is _rotatie traagheid_.]
-
+#let body = [Start with #link(<met-een-glas-water>)[demo 4.1.1 about linear inertia with a glass of water]. Inertia is resistance against acceleration. Then put a ballpoint straight up on your hand and try to balance it. You may invite the students to do the same. It is impossible, it will tip over immediately. Now find somewhere in the classroom a meter stick, or a broom, or any stick longer than the ballpoint. Put it straight up on the hand and try to balance it. That works quite well. The object resists rotational acceleration ..... _rotational inertia!_]
 
 
 #grid(
@@ -649,14 +644,15 @@ image("files/qrcode_Ft9UD_xbqxQ-a35efe5066cbbd6bcff954bbc6d41724.svg", width: 3c
 
   [#wrap-content(fig, body, align: left, column-gutter: 1em)
        
-Als er dan ook bovenaan nog een gewicht zit (bv. bezem op zijn kop of hamer), dan is het nog makkelijker te balanceren. Hoe langer het voorwerp, hoe verder het zwaartepunt van het contactpunt met de hand, des te groter de rotatietraagheid. Als je een hamer hebt, steel onder en hij is gemakkelijk te balanceren. Steel boven en metalen kop onder, dan is het moeilijk. Rotatietraagheid staat niet in het curriculum, dat is geen reden om het niet te demonstreren! \ Bron: Ed's vroegere student Alfredo Guirit, nu docent in Tagbilaran, Bohol, Philippines.
+The longer the object, the greater the rotational inertia, the easier it is to balance it. If then on top of the object there is an extra weight, like with a broom upside down, then it becomes easier yet. If you can find a hammer, you can show that it is easy to balance if the weight is up and difficult if the weight is down (metal top part on your finger). The taller the object and the farther the center of mass is from the pivot point on the hand, the greater the rotational inertia. Rotational inertia is rarely included in high school physics, but that is no reason not to demonstrate it! \ Source: my late former student Alfredo Guirit, from Tagbilaran, Bohol, Philippines.
+
   ],
 
   [
     #align(right)[
       #figure(
-        image("files/20250513_094959-f3512a8196bceea51dd58a4a2aef9b42.jpg", width: 5cm),
-        caption: [Zo balanceren gaat goed, \ maar wat nu als je de hamer omdraait?],
+        image("files/20250513_094959-f3512a8196bceea51dd58a4a2aef9b42.jpg", width: 5.3cm),
+        caption: [Can you balance a hammer \ using your finger? And with the hammer \ upside down?],
         kind: "figure",
         supplement: [Figure],
       ) <fig_959>
@@ -673,12 +669,12 @@ Als er dan ook bovenaan nog een gewicht zit (bv. bezem op zijn kop of hamer), da
   gutter: 1em,
   align: top,
 
-  [ === Met rollen toiletpapier <met-rollen-toiletpapier>
-  Gebruik een nieuw rol toiletpapier, rol de lengte af die je nodig hebt, geef een ruk en het is los. Doe dit met een bijna lege rol en je krijgt een veel te lang stuk want de rol rolt door. De volle rol heeft een grotere weerstand tegen versnelling, een grotere rotatietraagheid. Waarschijnlijk kun je het toiletpapier voor demonstratie even lenen van de school, rol op een stokje, en klaar voor de demo. Nu heb je met rollen los op een stokje niet de wrijving tegen de muur die bij de volle rol wat extra meehelpt. Dus oefen in het heel snel een ruk geven.
+  [ === With toilet rolls  <met-rollen-toiletpapier>
+With a full roll just prepare the length you need then a jerk will suffice to get your piece of paper. If you do that with an almost empty roll, then the remaining part will unwind and give you much more than you need. The full roll has a higher resistance to acceleration, thus a greater rotational inertia. For a demo in the classroom, just borrow the rolls from the school, put them on a rod or stick and return them later.
   
-=== Rollen langs een helling <rollen-langs-een-helling>
+=== Rolling along an incline <rollen-langs-een-helling>
 
-Nu je toch twee wc rollen hebt... leg ze op een hellinkje. Welke is het snelst beneden? Wat gebeurt er met de snelheid naarmate de volle wc-rol verder afrolt?
+Now that you have two rolls of toilet paper .... put them on a slope, for example, on a table lifted on one side. Which one is down first? What happens with the speed comparing a full roll with a half used one? And what if you add weights in the central opening?
 
   ],
 
@@ -686,7 +682,7 @@ Nu je toch twee wc rollen hebt... leg ze op een hellinkje. Welke is het snelst b
     #align(right)[
       #figure(
         image("files/02-13RotationalInert-3e58c718d1431e3cd242eb7bb48b041b.jpeg", width: 6cm),
-        caption: [Wat gebeurt er als je een ruk \ geeft aan elk van de toiletrollen ?],
+        caption: [What happens if you jerk \ either of the toilet rolls?],
         kind: "figure",
         supplement: [Figure],
       ) <fig_ri2>
@@ -694,29 +690,28 @@ Nu je toch twee wc rollen hebt... leg ze op een hellinkje. Welke is het snelst b
   ],
 )
 
-=== Met een draadje en een kopje of ander breekbaar object <met-een-draadje-en-een-kopje-of-ander-breekbaar-object>
+=== With string and a breakable object <met-een-draadje-en-een-kopje-of-ander-breekbaar-object>
 
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   align: top,
 
-  [ Maak nu de opstelling van @fig_ri3, een simpel bosje sleutels of beter een breekbaar kopje, een touwtje (bv. schoenveter), en een vinger of pen/potlood als as. Aan de andere kant van het touwtje een minder zwaar object (een schroef, een losse sleutel, wat dan ook). Vraag een voorspelling, als ik dit loslaat, wat gebeurt er dan? De docent acteert onzekerheid en vrees. Zou dit wel goed gaan? Dan, loslaten! Het tegengewicht wordt versneld en windt zich om het potlood. Dat doet de wrijving van touw /draad en potlood zozeer toenemen dat het kopje of de sleutels niet meer vallen. Voor 
+  [ Make the set-up of @fig_ri3, preferably with a breakable object on one side of the string such as a porcelain cup, but any object will do. At the other end of the string put another object such as a bolt or a screw or a set of keys, whatever. There is a pen or pencil in the left hand as a kind of pulley. Then let students predict, _If I let go of the string, what will happen?_ The teacher feigns some uncertainty or even fear, would this go alright? Let go! The weight will be greatly accelerated and wind itself very quickly around the pencil. 
   ],
 
   [
     #align(left)[
       #figure(
         image("files/02-14-3RotationalIne-57f2bfd5465712acd650013652d4bc27.JPG", width: 6cm),
-        caption: [Daday klaar om haar beker \ veilig te laten vallen.],
+        caption: [Daday ready to drop her cup],
         kind: "figure",
         supplement: [Figure],
       ) <fig_ri3>
     ]
   ],
 )
-
-een breed publiek gewoon vertellen wat je ziet. Een discussie staat op de #link("https://sciencedemonstrations.fas.harvard.edu/presentations/coffee-mug-string")[volgende site]#footnote[#link("https://tinyurl.com/59yxwhbd")[https://tinyurl.com/59yxwhbd]] met ook verwijzing naar een American Journal of Physics artikel voor een complete wiskundige behandeling.
+That will increase the friction so much that the cup  will stop falling. A nice discussion of this experiment is on #link("https://sciencedemonstrations.fas.harvard.edu/presentations/coffee-mug-string")[this Harvard site]#footnote[#link("https://tinyurl.com/59yxwhbd")[https://tinyurl.com/59yxwhbd]] and this includes references to the American Journal of Physics.
 
 
 #show figure: set block(breakable: breakableDefault)
@@ -733,7 +728,7 @@ columns: 2,
 )
 ],
   caption: [
-Voor veiligheid een jas of kussen op de vloer. 
+For safety measures, cover the floor.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -745,61 +740,55 @@ Voor veiligheid een jas of kussen op de vloer.
   inset: 5pt,
   radius: 1pt,
 )[
-== Cirkelbeweging <cirkelbeweging>
+== Circular motion <cirkelbeweging>
 ]
 
-=== Met draadje en rubberen dop <met-draadje-en-rubber-dop>
+=== With string and stopper <met-draadje-en-rubber-dop>
 
 #let fig = [#figure(
   image("files/02-15CircularMotionE-47c1efb68bf14a96578a9bf2af94ef8c.jpg", width: 5cm),
-  caption: [Demonstratie van cirkelbeweging met \ een draad, een pvc buis, een rubberen dop, \ en gewichtjes.],
+  caption: [Demonstrating circular motion using \ a rope, pvc tube and some small weights.],
   kind: "figure",
   supplement: [Figure],
 )<fig_cmen>
 ]
     
-#let body = [Met de opstelling van @fig_cmen, kunnen we de eigenschappen van cirkelbeweging onderzoeken. Terwijl de rubberen dop in cirkels ronddraait, knippen we de draad door vlak boven het gewichtje. Teken een cirkel op het bord en laat leerlingen zelf de cirkel tekenen en hoe de dop weg zal vliegen na het doorknippen. Dan uitvoeren en doorknippen op het moment dat de rubberen dop van de leerlingen weg beweegt. De dop beweegt langs de raaklijn aan de cirkel, NIET loodrecht op die raaklijn! Zodra het touwtje is doorgeknipt, werken er in het horizontale vlak geen externe krachten meer op de dop en beweegt de rubberen dop dus in een rechte lijn, langs die raaklijn dus. Verticaal is er wel de zwaartekracht. De beweging wordt dus een parabool in een vlak verticaal door de raaklijn.]
+#let body = [Now that we have the nice set-up of  @fig_cmen, we better also use it to investigate properties of circular motion. While the stopper is moving, you will cut the string with scissors just above the weight. Draw a circle on the board and let students predict whether the stopper will fly off radially or tangentially (draw the two possibilities). Let students write a prediction with a reason. Then cut the string when the stopper is moving away from the students.]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-
 #v(1em)
-
-
 
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   align: top,
 
-  [=== Met draadje en rubberen dop <met-draadje-en-rubberen-dop>
+  [=== With string and stopper 2 <met-draadje-en-rubberen-dop>
 
-Gebruik de set-up weergegeven in @fig_cmen, laat zien wat er gebeurt met de snelheid van de stopper wanneer de straal van de cirkel vergroot of verkleind wordt (trekken onderaan de draad). Laat ook zien wat er gebeurt met de snelheid wanneer er gewichtjes worden toegevoegd terwijl je probeert de straal constant te houden.
-
+Just like in the earlier rotational inertia experiment, show what happens to the velocity of the stopper when reducing or increasing the radius by pulling or releasing the string in the set-up of @fig_cmen. Show also what happens to the velocity when you add weights while trying to keep the radius constant. You may want to link this to a video of a spinning figure skater with arms wide or next to the body.
     
-=== Kwantitatief <kwantitatief>
+=== Quantitative <kwantitatief>
 
-Het is mogelijk de cirkelbewegingdemo kwantitatief te maken en de formule  $F = frac(m v^2, r)$ te demonstreren door de snelheid van de rubber dop te berekenen door meting van de periode $T$ met een stopwatch of videometen met een mobieltje. Zorg ervoor de variabelen $F$ en $r$ onafhankelijk van elkaar te variëren door respectievelijk $r$ en $F$ constant te houden.
+It is possible to make this into a quantitative demonstration supporting the formula  $F = frac(m v^2, r)$by computing the velocity from measurement of the period $T$ with a stopwatch or video from a mobile phone. Make sure to independently vary $F$ and $r$ while controlling for respectively $r$ and $F$.
 
-=== Cirkelbeweging
+=== With water
 
-Vul een glas half met water, beweeg het glas in een
+Fill a glass half with water. Move the glass in a circle. 
   ],
 
   [
     #align(right)[
       #figure(
         image("files/20250602_114146-ca0a7cea6beb0e8da550754fa8bc5c2b.jpg", width: 7cm),
-        caption: [Freek Pols voert de demo uit.],
+        caption: [Freek Pols performing the demonstration.],
         kind: "figure",
         supplement: [Figure],
       ) <fig_146>
     ]
   ],
 )
-cirkel. Het water komt omhoog tegen de rand van het glas. Het water heeft de neiging rechtdoor te gaan, de wand van het glas oefent een centripetale kracht uit op het water om de waterdeeltjes in een cirkel te laten gaan.
-
-
+The water rises against the side of the glass. The water has the tendency to go straight, the side of the glass exerts a centripetal force on the water to force the water particles into circular motion.
 
 
 
@@ -811,33 +800,35 @@ cirkel. Het water komt omhoog tegen de rand van het glas. Het water heeft de nei
   inset: 5pt,
   radius: 1pt,
 )[
-== Hefbomen <hefbomen>
+== Levers <hefbomen>
 ]
-=== Koevoet <koevoet>
+=== Crowbars <koevoet>
+Usually there is a meter stick or something similar in the room. Use it as a crowbar and stick the end under a table leg or under a pile of books and pull the other end up. At a much reduced force, but increased distance, the weight can be lifted. Students can feel it themselves using their own rulers or even ballpoints and their usually heavy physics book which they _should_ take to all class sessions anyway. Let them feel the difference by pulling on the middle part of the ballpoint and pulling at the end (much lighter).
 
-Meestal is er wel een meetlat in de buurt. Steek een uiteinde onder een stapeltje boeken en trek het andere uiteinde omhoog. Met veel kleinere kracht maar over grotere afstand kun je de boeken optillen. Leerlingen kunnen dit zelf ook voelen met hun liniaal of zelfs een balpen onder een stapeltje boeken uit hun tas.
+=== Torque of doors and door handles <torsie-van-deuren-en-deurkrukken>
 
-=== Torsie van deuren en deurkrukken <torsie-van-deuren-en-deurkrukken>
-
-Illustreer torsie met het openen van een deur (verticale as) of het roteren van een stoel of tafel om een horizontale as. Met torsie kunnen we de dingen laten roteren om een as, zie @fig_deurkruk.
+Illustrate torque opening the door, turning a doorknob, or tilting a chair. With torque we make things turn around an axis, see @fig_deurkruk.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/deurkruk-a449399d42d4624a15a381412276891c.jpg", width: 60%),
   caption: [
-Kun je een deur openen als je duwt vlak bij het draaipunt van de deurklink?
+    Can you open a door if you push very close to the pivot point of the door handle?
 ],
   kind: "figure",
   supplement: [Figure],
 ) <fig_deurkruk>
 
-=== Torsie en afstand van as <torsie-en-afstand-van-as>
+=== Torque and distance from axis <torsie-en-afstand-van-as>
+Again, use the door. Push with your finger at the end, the door moves easily but the finger has to move a great distance to turn the door through 90°. Now push close to the hinges. The force needed to move the door is much greater, but the finger only has to move a short distance to move the door 90°.
 
-Gebruik de deur. Duw met je vinger tegen het eind van de deur, de deur komt gemakkelijk in beweging. Duw nu dichtbij de scharnieren van de deur, nu is het veel moeilijker om de deur in beweging te krijgen. Aan de andere kant, als je bij het uiteinde van de deur duwt, dan moet je vinger een grote boog afleggen om 90° te draaien. Maar als je vinger vlak bij de scharnieren is, dan hoeft die maar een klein boogje af te leggen om 90° te draaien.
+=== Lifting bend and stretched legs while sitting <zittend-optillen-van-gebogen-en-gestrekt-been>
 
-=== Gestrekte arm en tas met boeken <gestrekte-arm-en-tas-met-boeken>
+All students sit on their chair. Lift one knee a bit up from the chair. No problem. Now stretch the leg and again try to lift the knee from the chair. It is a lot more difficult this time. The moment of force (force times distance from hip to center of mass of the leg) is much greater now.
 
-Neem een tas met boeken van een leerling. Houd de tas op armslengte en houd de tas vervolgens naast je lichaam. Welke positie is het gemakkelijkst? Het krachtmoment, het vectorproduct van kracht en arm ($F times r$), is het grootst op armslengte.  Laat de leerlingen dit zelf ook even doen.
+#pagebreak()
+=== Stretched arm and bag of books <gestrekte-arm-en-tas-met-boeken>
+Take a student's bag with books, hold it at arm's length and then hold it next to your body. Which one is easier? The moment of force, the product of force times arm ($F times r$), is greatest at arm's length and we can feel that very well. Let the students do this themselves with their bags.
 
 #figure([
 #subpar.grid(
@@ -849,14 +840,11 @@ Neem een tas met boeken van een leerling. Houd de tas op armslengte en houd de t
   supplement: [Grid],
 )
 ],
-  caption: [Maak het krachtmoment voelbaar.],
+  caption: [Feel the torque.],
   kind: "figure",
   supplement: [Figure],
 ) <fig_gesterkt_arm>
 
-=== Zittend optillen van gebogen en gestrekt been <zittend-optillen-van-gebogen-en-gestrekt-been>
-
-Alle leerlingen zitten op hun stoel. Til de knie van een been iets omhoog, los van de stoel. Dat kost niet veel moeite. Strek nu het been en beweeg het gestrekte been omhoog. Dat kost wel moeite. Het krachtmoment (kracht x arm, kracht maal afstand van heup tot het zwaartepunt van het been) is nu veel groter. Bij gestrekt been ligt het zwaartepunt van het been verder van de heup (het draaipunt) dan bij het gebogen been.
 
 
 
@@ -867,33 +855,34 @@ Alle leerlingen zitten op hun stoel. Til de knie van een been iets omhoog, los v
   inset: 5pt,
   radius: 1pt,
 )[
-== Energie conversies <energie-conversies>
+== Energy conversions <energie-conversies>
 ]
-Laat iets vallen en er is conversie van potentiele naar kinetische energie, wrijf in je handen (kinetische naar thermische energie), klap in je handen (mechanisch naar geluid) wijs naar de lampen in het lokaal (elektrisch naar licht en warmte), etc.
+=== Illustrate energy conversions <energie-conversies>
+Drop anything and you get conversion from potential into kinetic energy, rub your hands (mechanical into thermal energy), clap your hands (mechanical into sound), point to the lights in the room (electrical energy into light and heat), etc.
 
-=== Arbeid en kinetische energie <arbeid-en-kinetische-energie>
+=== Work and kinetic energy <arbeid-en-kinetische-energie>
 
-Er zijn linialen met mooie gootjes, laat een knikker rollen en onderzoek het verband tussen beginhoogte van de knikker en de afgelegde afstand van het bekertje of gevouwen stukje karton of dik papier (@fig_ruler_marb) dat geplaatst wordt op grafiek papier voor precies meten. Dit kan ook gemakkelijk een goedkoop maar nuttig practicum worden in een gewoon lokaal. Kwalitatief is dit een mooie demonstratie van de relatie tussen kinetische energie en arbeid. Kwantitatief zit er nog een addertje onder het gras in de rotatie van de knikker, heeft dat wel of niet invloed? #cite(<Kruit2018>, form: "prose") gebruikte dit experiment om onderzoeksvaardigheden te meten van basisschool leerlingen. Zie ook #cite(<Farmer2012>, form: "prose").
+There are rulers with a gutter. Let a marble roll down and investigate the relationship between initial height of the marble and the displacement of a cup (@fig_ruler_marb) or wedge of carton that is placed on a piece of graph paper. The demo can also be executed as a cheap but very useful lab activity in a bare classroom. Qualitatively this is a nice example of the relationship between potential energy, kinetic energy, and work. Qualitatively there is still a little problem, does the rotation of the marble have influence on the results? #cite(<Kruit2018>, form: "prose") used this experiment to measure investigation skills of students in grades 5 and 6. See also #cite(<Farmer2012>, form: "prose").
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/02-51WorkKineticEner-97e0b8609251a6e332e8f12f8e7b3d31.png", width: 80%),
   caption: [
-Laat een knikker van een liniaal afrollen in een gaatje in een papieren beker. Hoe ver schuift de beker?
+Let a marble roll down a gutter and investigate the relationship between initial height of the marble and the displacement of a cup or wedge of carton that is placed on a piece of graph paper.
 ],
   kind: "figure",
   supplement: [Figure],
 ) <fig_ruler_marb>
 
-=== Ballonraket en impulsbehoud <ballonraket-en-impulsbehoud>
+=== Balloon rocket and momentum <ballonraket-en-impulsbehoud>
 
-Laat een opgeblazen ballon los, het wordt een raket, maar wel een die alle kanten opgaat. Mooier is een langwerpige ballon te nemen en er een rietje langs te plakken. Trek een vislijn van een paar meter door het rietje en laat twee leerlingen de uiteinden vasthouden. Dat is dan een lanceerbaan voor de ballon. Nu de ballon aan het ene uiteinde van de lijn loslaten en de ballon gaat als een raket naar het andere uiteinde van de vislijn. Op een ouderavond kun je een lijn door de zaal spannen. Dit is natuurlijk precies het raket principe, een gas gaat onder hoge druk de ene kant op, de raket versnelt de andere kant op, impulsbehoud. (Tip: ballon pas vlak van te voren opblazen opdat elasticiteit nog maximaal is.)
+Let a blown balloon go, it becomes a rocket but one that moves uncontrollable in all directions. It is nicer to use an elongated balloon with a straw taped on lengthwise. Pull a fish string of a few meters long through the straw and let two students hold it up. That is then a launching path for the balloon. Now shift the balloon to the start of the line and let go. The balloon moves as a rocket to the other end of the line. The rocket principle: air (or rocket exhaust) is expelled with high speed to the left, the rocket is accelerated to the right, required by conservation of momentum. This is a nice experiment for an evening with parents or another event audience. Make sure to use a fresh balloon and blow it up only seconds before the demonstration. Ed once had a balloon blown some 20 minutes before the demo and it had already lost much of its elasticity at the start of the demo.
 
-Freek heeft eens een klein vuurpijltje vast gemaakt met een rietje aan een visdraad die door de klas gespannen was. Aan het uiteinde van het vuurpijltje zat een draadje verbonden met een sensor. Zo kon de kracht en beweging van het vuurpijltje gemeten worden.
+Freek once attached a small skyrocket (fire works) with a straw to a fish line strung up across the classroom. At the end of the rocket was a sensor with a wire connected with a laptop. That way the motion and force of the rocket could be measured.
 
-=== Botsende munten <botsende-munten>
+=== Colliding coins <botsende-munten>
 
-Twee munten _A_ en _B_ (bv Euro's) raken elkaar. Een andere munt _C_ wordt eropaf geschoten terwijl _B_ door de vinger wordt vastgedrukt tegen de tafel (@vid_132). De impuls wordt toch feilloos doorgegeven van _C_ naar _A_ ondanks het stevig vastdrukken van _B_. Verrassend. Je kunt _A_ zelfs zo verschuiven dat _A_ onder een hoek wegschiet. Het transmissie mechanisme voor de impuls moet wel een golf zijn #cite(<Subagyo1992>). De experimenten zijn ook kwantitatief te maken, zie een recent artikel van Barbara Rovsek in The Physics Teacher #cite(<Rov_ek_2021>).
+Two coins A and B (could be Euro's) are touching. Another coin C is launched towards B while B is pressed firmly against the table (@vid_132). Yet the momentum is passed perfectly from C to A in spite of pressing B very hard against the table.  Surprising. Coin A can even be put under an angle with the line CB. The transmission mechanism for the momentum transfer must be a wave #cite(<Subagyo1992>). The experiments can also be made quantitative, see a recent article of Barbara Rovšek in The Physics Teacher #cite(<Rov_ek_2021>).
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -909,7 +898,7 @@ columns: 2,
 )
 ],
   caption: [
-Botsende munten met een kleine hoek. 
+Colliding coins with a small angle. 
 ],
   kind: "figure",
   supplement: [Figure],
@@ -922,21 +911,22 @@ Botsende munten met een kleine hoek.
   inset: 5pt,
   radius: 1pt,
 )[
-== Anders
+== Miscellaneous <diverse>
 ]
-=== Veren parallel en in serie <veren-parallel-en-in-serie>
+=== Springs parallel and in series <veren-parallel-en-in-serie>
 
-Er zijn vast wel leerlingen die elastiekjes bij zich hebben. Maak ze in parallel of serie aan elkaar vast, hang er objecten aan en vergelijk. Eventueel een paperclip ombuigen en als haak gebruiken. Breng dit in verband met de wet van Hooke:  $F = C u$ met $C$ als veerconstante (voor veren parallel geldt: $C_(p a r a l l e l) = C_1 + C_2 +...$ voor veren in serie geldt: $frac(1, C_(s e r i e)) = frac(1, C_1) + frac(1, C_2) +...$).
+Collect some rubber bands from your students and arrange them parallel and in series and let students feel. This is just like springs parallel and in series. This can also be done with the springs from several ballpoints. In which situation, parallel or series, can one add up the spring constants? Just use logic first using Hooke's Law:  $F = C u$ with $C$  as the spring constant. For parallel springs the constants can be added $C_(p a r a l l e l) = C_1 + C_2 +...$, for parallel the reciprocals have to be added $frac(1, C_(s e r i e)) = frac(1, C_1) + frac(1, C_2) +...$).
 
-=== Trek- en schuifspanning met een krijtje <trek-en-schuifspanning-met-een-krijtje>
 
-Neem een krijtje (@fig_stress). Trek aan beide kanten, dat geeft Trekspanning (tensile stress). Het krijtje breekt netjes met een redelijk plat breukoppervlak. Neem een nieuw krijtje. Draai nu aan beide uiteinden in tegengestelde richting: schuifspanning (shear stress). Nu breekt het krijtje met een scherp en onregelmatig breukvlak #cite(<Culaba2009>). Toch wel jammer dat krijtjes en krijtborden langzamerhand verdwijnen. Dacht ik iets nieuws gevonden te hebben en blijkt dit al te staan in de Feynman Lectures of Physics, p39-9, 1964!
+=== Tensile and shear stress with a piece of chalk <trek-en-schuifspanning-met-een-krijtje>
+
+Take a piece of chalk (@fig_stress). Pull on the two sides, that creates tensile stress. The chalk breaks with a very nice flat break surface perpendicular to the length of the chalk. Now take another piece of chalk and twist the ends in opposite directions. We now have shear stress. The chalk breaks with a very different break surface #cite(<Culaba2009>). Try it, the effect is crystal clear and can be found Feynman's Lectures of Physics II p39-9.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/02-44TensileShearStr-38f945786a6f3ef99b19680707e44e84.png", width: 60%),
   caption: [
-Het verschil tussen trek- en schuifspanning.
+The difference between tensile and shear stress
 ],
   kind: "figure",
   supplement: [Figure],

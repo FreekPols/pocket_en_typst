@@ -9,11 +9,11 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Licht
+= Light
 ]]
-In een theorielokaal heb je verstrooid licht van buiten en soms zelfs direct zonlicht. Er zijn lampen aan het plafond, zaklampen in de telefoons van leerlingen, en licht van telefoonschermen. De leraar heeft misschien zelfs een laserpointer in zijn of haar zak. Je kunt met al deze verschillende lichtbronnen veel natuurkundeverschijnselen laten zien.
+In the bare classroom there is scattered light from outside, sometimes direct sunlight. There are lamps in the ceiling and there are the little flashlights on the mobile telephones of students as well as light from the telephone screens. The teacher may even have a laser pointer in his/her pocket. It should be possible to show many optics phenomena with those different sources of light.
 
-Een goede manier om een les over optica te beginnen is met een volledige donker lokaal met hooguit wat kaarslicht. Een leeg klaslokaal heeft waarschijnlijk geen verduisterende gordijnen, dus er moet geïmproviseerd worden. Je kunt enkele fundamentele aspecten (zie onder) die normaal niet behandeld worden expliciet te bespreken  #cite(<van1990student>). Dat kan o.a. door leerlingen individueel de volgende  keuzevragen te laten beantwoorden:
+The nicest start of lessons on optics is in a totally dark room with at most a lighted candle. But a bare classroom is unlikely to have the necessary thick black curtains. Well, improvise with a candle, _let there be light!_ I strongly suggest you go through some very basics that rarely make it into an optics lesson and try to assess some preconceptions of your students. Why not use some multiple-choice questions like the following #cite(<van1990student> ):
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -25,11 +25,11 @@ Figuren overgenomen uit #cite(<stead1980exploring>), met toestemming.
   supplement: [Figure],
 )
 
-+ Een kaars brandt overdag. Het licht van de kaars: \
-A. Blijft bij de kaars  \
-B. Verspreidt tot ongeveer halverwege jou  \
-C. Verspreidt tot jou  \
-D. Verspreidt tot het ergens tegenaan komt
++ A candle is burning in day light. The light of the candle: 
+A. stays on the candle, \
+B. comes out halfway towards you, \
+C. comes out until you,\
+D. moves away from the candle until obstructed.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(

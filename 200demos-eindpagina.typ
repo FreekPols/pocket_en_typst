@@ -37,3 +37,4 @@ NVON members can purchase books from the NVON series at a discount via the websh
 19. Showdefysica3: natuurkunde laat je zien
 20. Water: gewoon bijzonder
 21. Handboek natuurkundedidactiek
+22. Pocketdemo's (NL)

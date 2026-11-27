@@ -55,7 +55,7 @@ Generally, we can say that in the natural sciences there are two worlds, a World
 
 #figure(
   image("files/tweewerelden.png", width: 100%),
-  caption: [Thinking back-and-forth between the World of Phenomena and the World of Ideas is the World of the Scientist. Here is an example of placing as many water droplets as possible on a coin: why wouldn't the water slide off immediately?],
+  caption: [Thinking back-and-forth between the World of Phenomena and the World of ideas is the World of the Scientist. Here is an example of placing as many water droplets as possible on a coin: why wouldn't the water slide off immediately?],
   kind: "figure",
   supplement: [Figure],
 ) <tweewerelden>
@@ -123,28 +123,38 @@ Steps in the PEOE approach are illustrated in #link(<tabel_PEOE>)[the table belo
 [1], [Show how you will conduct the experiment or ask “how can I investigate or …?” and then work with the students to develop a plan for the demonstration and ensure that the situation is clear to all students when they are about to make predictions.],[	I (teacher) have two stones, a large and a small. How can I investigate which one falls the fastest?],
 [2], [Predict – Explain: Ket pupils write down their expectation (predict what will happen) and the reason for it. This can be done in their notebook or on a special worksheet. It can also be done with multiple-choice questions in www.Socrative.com or www.plickers.com.], [I let the stones fall simultaneously by pulling my hand down (@vallende_steen). Write down which stone will hit the ground first. Explain why you think that.],
 [3], [A short inventory of predictions. Most important is that students realize there are different predictions and usually with a "reasonable" argumentation. Because each student has written down a prediction with a reason (or has voted on Socrative), any student can be asked to contribute to the discussion instead of only volunteers.], [Inventory of reasons for the three predictions (larger, or smaller stone, or equal). Write the results of the inventory and, perhaps, the arguments on the blackboard.], 
-[4], [Observe: Experiment, laat iedere leerling de eigen observatie opschrijven voordat er discussie is. Wanneer dit niet gebeurt, zullen leerlingen hun observaties “aanpassen” zodra discussie start en worden verschillen in observatie niet duidelijk. Meestal is het mogelijk het experiment te herhalen totdat er overeenstemming is over de observatie of meting.], [De docent gaat op de tafel staan met de twee stenen en laat ze vallen op het tafeloppervlak, of op een plankje op de grond dat goed herrie maakt. Iedereen luistert naar het resultaat. Eventueel 1 of 2 leerlingen er vlak blij om ook de ogen te gebruiken. Herhalen tot allen het eens zijn over het resultaat.],
-[5], [Explain: Leerlingen vragen onderling te overleggen (denken-delen-uitwisselen) over een verklaring van de observatie of meting. In de dan volgende klassikale discussie (stap 6) kan opnieuw elke leerling gevraagd worden bij te dragen.], [Denken-delen-uitwisselen over de vraag of grootte iets te maken heeft met valsnelheid.],
-[6], [Klassikale discussie.], [Klassikale discussie en conclusie dat grootte blijkbaar niets uitmaakt. Zijn er voorbeelden van voorwerpen die niet gelijk vallen?],
-[7], [Noteren van complete uitleg op bord of verwij-zing naar leerboek of andere bron.],	[],
-[8], [Zijn er andere gerelateerde verschijnselen die we nu ook kunnen verklaren?], [Experiment voortzetten met voorwerpen waar luchtwrijving een rol speelt, bv eerst een blad A4 papier, dan een prop, dan dubbelgevouwen blad A4 bovenop boek leggen en samen laten vallen.]
+)
+#show table.cell: set text(size: 10pt)
+#show table.cell: set par(leading: 0.6em)
+
+#table(
+  columns: (1.3cm,auto, auto),
+  inset: 5pt,
+  align: top,
+  table.header(
+    [*Step*],[*Steps in PEOE*], [*Example*],
+  ),
+		
+[4], [Observation: During an experiment, have each student write down their own observations before any discussion takes place. If this step is skipped, students may “adjust” their observations once the discussion begins, meaning that differences in what was observed will not become apparent. In most cases, it is possible to repeat the experiment until a consensus is reached regarding the observation or measurement.], [The teacher stands on the table holding the two stones and drops them onto the tabletop—or onto a board placed on the floor that makes a loud noise. Everyone listens to the outcome. Optionally, one or two students can stand nearby to observe as well. Repeat the process until everyone agrees on the result.],
+[5], [Explain: Ask students to consult with one another (think-pair-share) regarding an explanation for the observation or measurement. In the subsequent whole-class discussion (step 6), every student can once again be invited to contribute.], [Think-pair-share on the question of whether size has anything to do with falling speed.],
+[6], [Central discussion.], [Class discussion and the conclusion that size apparently makes no difference. Are there any examples of objects that do not fall at the same rate?],
+[7], [Writing out a complete explanation on the board, or providing a reference to a textbook or other source.],	[],
+[8], [Are there other related phenomena that we can now also explain?], [Continue the experiment using objects where air resistance plays a role—for example, first using a sheet of A4 paper, then a crumpled ball of paper, and finally placing a folded sheet of A4 paper on top of a book and letting them fall together.]
 ) <tabel_PEOE>
 
 
+For most PEOEs, you are finished by step 7, but in the case of many falling objects, you must also examine the role of friction, as indicated in step 8.
 
+Only when students are truly aware of their own expectations or predictions will they pay closer attention to the experiment itself—driven by an intrinsic motivation to discover whether their answer or idea is correct. Writing down a prediction, along with the reasoning behind it, fosters greater engagement than simply asking a question to the class and receiving an answer from one bright student. Furthermore, this process provides insight into students' existing conceptions and reveals that there are differing perspectives on a given phenomenon; it highlights conflicting predictions and a variety of ideas about how that phenomenon works. 
 
-Bij de meeste PEOEs ben je met stap 7 klaar, maar bij veel vallende voorwerpen moet je ook de rol van wrijving onderzoeken zoals aangegeven in stap 8.
-
-Alleen als leerlingen zich echt bewust zijn van hun eigen verwachtingen/voorspellingen, zal er extra aandacht zijn voor het experiment zelf (intrinsieke motivatie om te weten of hun antwoord / idee goed is). Het opschrijven van de voorspelling en bijbehorende onderbouwing zorgt voor meer betrokkenheid dan alleen klassikaal een vraag stellen en antwoord krijgen van een slimme leerling; geeft inzicht in leerling denkbeelden; en maakt leerlingen dat er verschillend over het verschijnsel gedacht wordt, er zijn botsende voorspellingen en verschillende ideeën over het verschijnsel. 
-
-Mitchell geeft in #cite(<Baird1992LearningFT>, form: "prose", supplement: [p231]) het volgende advies op grond van zijn ruime P(E)OE praktijkervaring:
+Mitchell provides in #cite(<Baird1992LearningFT>, form: "prose", supplement: [p231]) the following advice on the basis of his extensive P(E)OE practical experience:
 // #set enum(numbering: "a)")
-+	Het is cruciaal dat leerlingen zich realiseren dat ze niet alleen staan in hun voorspellingen. Daarom is het belangrijk de denkbeelden van de klas samen te vatten en terug te rapporteren aan de klas. Een effectieve manier om dit te doen is voorspellingen op te laten schrijven in een handig format zodat de docent door even rond te lopen snel kan inventariseren. 
-+	Leerlingen moeten zich veilig voelen hun mening te geven. Dus nooit beoordeling koppelen aan een PEOE, zelfs geen lof voor een correct antwoord. Benadruk naar leerlingen dat je geïnteresseerd bent in hun denkbeelden en dat zowel foute als correcte voorspellingen belangrijk zijn voor het klassikale redeneerproces en voor het eigen leerproces. 
-+	Een korte interpretatieve discussie na de voorspelling en voor de observatie waarin de verschillende voorspellingen worden toegelicht en bediscussieerd werkt vaak goed.
-+	Aan het eind van de PEOE benadruk dat incorrecte voorspellingen vaak heel begrijpelijk of zelfs “logisch” zijn en dat ze heel nuttig zijn in het leerproces.
++	It is crucial for students to realize that they are not alone in their predictions. Therefore, it is important to summarize the ideas expressed by the class and report them back to the students. An effective way to do this is to have students write down their predictions in a convenient format, allowing the teacher to quickly take stock by simply walking around the room. 
++ Students must feel safe to express their opinions. Therefore, never attach any form of assessment to a PEOE—not even praise for a correct answer. Emphasize to students that you are interested in their ideas, and that both incorrect and correct predictions are valuable for the reasoning process within the class, as well as for the students' own individual learning.
++	A brief interpretive discussion following the prediction and preceding the observation—in which the various predictions are explained and discussed—often works well..
++	At the end of the PEOE, emphasize that incorrect predictions are often quite understandable—or even “logical”—and that they are very useful in the learning process.
  
-Zie #cite(<White1992>, form: "prose") voor een zeer volledige beschrijving van de didactiek en google met “POE physics demonstrations” om voorbeelden te vinden. #cite(<Liem1987>, form: "prose") _Invitations to Science Inquiry_ bevat ruim 400 demonstraties met voor leerlingen verrassende uitkomsten.
+Seee #cite(<White1992>, form: "prose") for a full description of the pedagogical approach, or search on “POE physics demonstrations” to find more examples. #cite(<Liem1987>, form: "prose") _Invitations to Science Inquiry_ includes over 400 demonstrations with results that may come as a surprise to students.
 
 #box(
   width: 100%,
@@ -154,11 +164,11 @@ Zie #cite(<White1992>, form: "prose") voor een zeer volledige beschrijving van d
 )[
 == Concept cartoons <concept-cartoons>
 ]
-De drempel naar voorspellen en redeneren kan sterk verlaagd worden door het gebruik van concept cartoons. Een concept cartoon bevat prikkelende en tegenstrijdige uitspraken over natuurverschijnselen die kinderen kennen uit hun omgeving. De uitspraken zouden zo door kinderen zelf gedaan kunnen zijn en dat is ook vaak het geval en ze worden neutraal gepresenteerd (@conceptcartoon). Concept cartoons worden gevonden in #cite(<Naylor2000>, form: "prose"), op internet, of kunnen zelf gemaakt worden met of zonder AI. @conceptcartoon toont een concept cartoon die gebruikt kan worden in een discussie over vallen met luchtweerstand. Lees ook #cite(<bergkruit2015>, form: "prose").
+The threshold for engaging in prediction and reasoning can be significantly lowered through the use of concept cartoons. A concept cartoon features thought-provoking and conflicting statements about natural phenomena that children encounter in their everyday environment. These statements—which are presented neutrally—could easily have been made by the children themselves, and, in fact, often are (@conceptcartoon). Concept cartoons can be found in #cite(<Naylor2000>, form: "prose"), on the internet, or can be made by oneself with or without AI. @conceptcartoon shows a concept cartoon which can be used in a discussion about falling with air resistance. See also #cite(<bergkruit2015>, form: "prose").
 
 #figure(
   image("files/conceptcartoon.png", width: 60%),
-  caption: [Een voorbeeld van een conceptcartoon, uit #cite(<Naylor2000>, form: "prose") met permissie.],
+  caption: [An example of a concept cartoon, from #cite(<Naylor2000>, form: "prose") with permission.],
   kind: "figure",
   supplement: [Figure],
 ) <conceptcartoon>
@@ -166,5 +176,5 @@ De drempel naar voorspellen en redeneren kan sterk verlaagd worden door het gebr
 #v(2em)
 
 #tipBlock[
-Er zijn nog veel meer opties voor experimenten zonder apparatuur. Google naar #link("https://www.experimentis.de/experimente-index/")[freihandversuche] voor Duitse literatuur (gebruik Google translate), kijk in #cite(<Minnaert1968>) of zie de 400+ demonstraties in #cite(<Liem1987>) die grotendeels zonder speciale apparatuur kunnen worden uitgevoerd. Freihandversuche heeft simpele apparatuur nodig, maar daarmee is het soms meer dan je gewoon in je zak kan meenemen.
+There are many more options to do experiments without equipment. Search for #link("https://www.experimentis.de/experimente-index/")[freihandversuche] for German literature, look in #cite(<Minnaert1968>) or see the 400+ demonstrations in #cite(<Liem1987>) which are largely carried out without special equipment. Freihandversuche requires some simple equipment, but that can sometimes amount to more than what you can just carry around in your pocket.
 ] 

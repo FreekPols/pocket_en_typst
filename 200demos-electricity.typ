@@ -7,7 +7,7 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Elektriciteit
+= Electricity
 ]]
 
 Rather than mainly describing 2-minute demonstrations, we start this chapter with some more suggestions for teaching. We propose two series of diagnostic questions and demonstrations: series 1 with diagnostic questions 1 – 5 and demo 1 and series 2 with diagnostic questions 6 – 8 and demo 2. Series 1 is suitable for a first lesson on circuits. Series 2 can be inserted in the 2nd or 3rd lesson on circuits.

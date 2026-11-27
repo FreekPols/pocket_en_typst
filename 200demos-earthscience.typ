@@ -67,9 +67,8 @@ The head of the teacher becomes the Sun. A balloon becomes the Earth. With a mar
 
 
 
-=== Siderische versus synodische maand <siderische-versus-synodische-maand>
-
-Met dezelfde ballon kun je het verschil uitleggen tussen een siderische (t.o.v. de sterren) en synodische (t.o.v. de zon) maand. Schrijf een M op de kant van de Maan die op Aarde gericht is en Z op de kant die naar de zon is gericht wanneer de Maan tussen Aarde en Zon in staat. De docent (Aarde) loopt om de tafel (Zon) met de ballon en net als in de vorige demo blijft de letter M op Aarde gericht. Een leerling in de verre hoek van het lokaal is Ster. Om 360 graden te draaien heeft de Maan 27 dagen en bijna 8 uur nodig, dat is t.o.v. de Ster (of sterren). Maar dan staat de M nog niet precies tegenover de Zon want de Aarde heeft ondertussen een stukje van een cirkel (of beter ellips) afgelegd. De Maan moet nog wat extra weg afleggen en heeft totaal 29 dagen en bijna 13 uur nodig om weer dezelfde oriëntatie t.o.v. de Zon te bereiken, d.w.z. Z precies tegenover Zon. Laat dit ook zien in een bovenaanzicht van de baan in een tekening op het bord. Heen-en-weer denken tussen verschillende representaties versterkt het begrip.
+=== Siderial versus synodical month <siderische-versus-synodische-maand>
+With the same balloon you can explain the difference between a sidereal (with respect to the stars) and synodic (with respect to the sun) month. Write an M on the side of the Moon that is facing Earth and Z on the side that is facing the sun when the Moon is between Earth and Sun. The teacher (Earth) walks around the table (Sun) with the balloon and just like in the previous demo, the letter M remains facing Earth. A student in the far corner of the classroom is Star. To rotate 360 degrees, the Moon needs 27 days and almost 8 hours, that is with respect to Star (or stars). But then M is not yet exactly opposite the Sun because Earth has meanwhile traveled a bit along a circle (or better ellipse). The Moon still has to travel a bit more and needs a total of 29 days and almost 13 hours to reach the same orientation with respect to the Sun again, i.e. Z exactly opposite Sun. Show this also in a top view of the orbit in a drawing on the board. Thinking back and forth between different representations strengthens understanding.
 
 #pagebreak()
 #box(
@@ -78,7 +77,7 @@ Met dezelfde ballon kun je het verschil uitleggen tussen een siderische (t.o.v. 
   inset: 5pt,
   radius: 1pt,
 )[
-== En verder..
+== And more..
 ]
 === Visualizing parallax for distance measurement <parallax-als-afstandmeting>
 
@@ -103,9 +102,9 @@ The same arrangement can be used to show the apparent motion of the stars throug
 The Sun is a lamp on the table or take a student to play the Sun. A comet (played by another student) comes from some random direction towards the Sun. What will happen with the velocity and the direction as the comet approaches the Sun? Let the other students give directions to the student who plays the comet about accelerating/decelerating and changing direction #cite(<showdefysica1>). Let them also explain why. Any possibility that the comet would pass in front of the Sun and turn rather than turn behind the sun as seen from the comet? Why not?
 
 
-=== Komeetinslag <komeetinslag>
+=== Comet impact <komeetinslag>
 
-Leg een hoopje zand, of bloem op een tafel. Laat een kogel, stuiterbal, of pingpongbal van een bepaalde hoogte op het hoopje vallen. Wat gebeurt er? Hoe ziet de krater eruit? Wat gebeurt er als je de kogel van een grotere hoogte laat vallen? Wat gebeurt er als je een grotere kogel gebruikt? Vergelijk die kraters eens met de kraters op de maan? Er zijn genoeg foto's van zulke kraters te vinden!
+Put a pile of sand or flour on a table. Let a ball, bouncy ball, or ping pong ball fall from a certain height onto the pile. What happens? How does the crater look? What happens if you drop the ball from a greater height? What happens if you use a larger ball? Compare those craters with the craters on the moon? There are plenty of photos of such craters to be found!
 
 #pagebreak()
 #box(

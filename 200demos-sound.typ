@@ -9,7 +9,7 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Geluid
+= Sound
 ]]
 
 #box(
@@ -18,44 +18,43 @@
   inset: 5pt,
   radius: 1pt,
 )[
-  == Toonhoogte
+  == Pitch
 ]
 
 
-=== Klank <klank>
+=== timbre <klank>
 
-Neem een glas en een muntje. Tik tegen het glas dat op de tafel staat, niet vasthouden. Doe er dan steeds een beetje water bij en tik tegen het deel met water en het deel met lucht. Het klinkt duidelijk verschillend. Dat is natuurlijk ook zo met alle voorwerpen in het lokaal, tik maar met het muntje tegen tafels en stoelen en stoelpoten, de ramen,  en …. Uit die klank kun je vaak ook horen wat het materiaal is.
+Take a glass and a coin. Tap against a free standing glass with the coin. Then add a bit of water and tap against the part with water and the part above the water (air). It clearly sounds different.  Add some more water and repeat. Etc. Also tap the coin against all kinds of objects in the room, the tables, the chairs, legs of chairs, the windows. All have their own sounds and by the sound one can often guess the material. Get students to predict whether the pitch of a next object will be higher or lower. Does pitch have anything to do with size? There is more than just pitch, sounds from tapping wood and tapping glass are clearly different even if pitch is more or less the same. Voices of people (but also of dogs) are clearly distinguishable, we call this property timbre. 
 
 
-=== Toonhoogte en lengte met een liniaal <toonhoogte-en-lengte-met-een-liniaal>
+=== Pitch and length 1 with a clamped ruler <toonhoogte-en-lengte-met-een-liniaal>
 
-Leen een liniaal van een leerling, klamp die tussen hand en tafel en laat een deel uitsteken. Breng de liniaal in trilling met de andere hand en luister. Varieer de toonhoogte door het uitstekende deel langer en korter te maken. Het is zelfs mogelijk deze demo kwantitatief te maken door het zingen van do-re-mi want de tweede "do" heeft precies een 2x zo hoge frequentie als de eerste "do". Zo kun je de relatie vinden tussen lengte en frequentie. Wordt de frequentie 2x zo hoog als je de uitstekende lengte halveert? Natuurlijk kan je de frequentie ook preciezer meten met je mobiele telefoon.
+Borrow a ruler from a student, clamp it between one hand and the table and have part of it stick out. Now activate the oscillation with your other hand. By making the end that sticks out longer or shorter, you can vary the pitch. You can even make it quantitative by singing do-re-mi and realizing that the frequency of the second "do" is twice the frequency of the first "do". That way you can find the relationship between length of the ruler and frequency. In order to get twice the frequency, would you have to half or double the length? Of course more accurate measurements can be made with a mobile phone.
 
-=== Toonhoogte en lengte met een rietje <toonhoogte-en-lengte-met-een-rietje>
+=== Pitch and length 2 with a straw <toonhoogte-en-lengte-met-een-rietje>
 
-Neem een rietje, maak het uiteinde plat en knip er een driehoek van. Doe het uiteinde in je mond, met je lippen precies waar het ingeknipte deel eindigt. Blaas tot je een hobo geluid hoort, als je niets hoort kan je het rietje een beetje heen en weer bewegen tot je op de goede plek blaast. Knip vervolgens stukjes van het einde van het rietje terwijl je blaast #cite(<Liem1987>).
+Take a drinking straw. Flatten the end of the straw and cut out a triangle. Place the end of the straw in your mouth, holding your lips just where the cut ends and blow until an oboe sound is produced, shifting the straw a bit in or out of the mouth might help to get the right sound. Then while blowing, cut of small pieces of the straw #cite(<Liem1987>).
 
-Wat hebben we geleerd? Je kunt een nieuw rietje pakken, een driehoek op het einde knippen en gaten knippen met ongeveer 1-1,5 cm ertussen. Terwijl je blaast kun je de gaten afdekken met je vingers. Wat hebben we nu geleerd? Welke muziekinstrumenten gebruiken dit principe?
+One can take another straw, cut the triangle at the end, and cut holes at 1 -- 1.5 cm distance from each other. While blowing open and close the holes with your fingers. What did we learn? Which musical instruments work like that?
 
-=== Toonhoogte meten met een telefoon <toonhoogte-meten-met-een-telefoon>
+=== Measuring pitch with a telephone <toonhoogte-meten-met-een-telefoon>
 
-Als je naar de les kwam om wat over geluid te vertellen, dan zou je mischien een speelgoedfluit meenemen. Kunnen de leerlingen de toon daarvan meten met hun telefoon?
+It would be handy to bring a toy flute to class. Can students measure the frequencies of the tones? Do different telephones or apps give the same result? 
 
-=== Het geluid van cappucino <het-geluid-van-cappucino>
+=== The sound of cappuccino  <het-geluid-van-cappucino>
 
-Als je net cappuccino hebt gemaakt, moet je schuim goed door de koffie roeren. Tik met een lepeltje op de onderkant van het kopje. Wat hoor je? De frequentie wordt steeds hoger: de luchtbellen in het kopje zorgen voor een andere geluidsnelheid. Omdat de luchtbellen weer verdwijnen aan het oppervlak, zal de geluidsnelheid en daarmee de frequentie ook veranderen.
+When you just made cappuccino, stir well so the foam mixes with the coffee. Tap with a spoon on the bottom of the cup. What do you hear? The pitch increases: the air bubbles in the cup change the speed of sound inside the liquid/bubble mix. Because the air bubbles disappear at the surface, the speed of sound in the coffee and therefore the pitch will change, less air then higher pitch. Sound propagates faster in liquids compared to gases, and faster yet in solids.
 
 #pagebreak()
-=== PVC buis lengte en toon <pvc-buis-lengte-en-toon>
+=== PVC pipe length and pitch <pvc-buis-lengte-en-toon>
 
-Gebruik meerdere stukken pvc buis, blaas over de top en laat de link zien tussen de toon en de lengte. Je zou een soort panfluit kunnen maken met stukken PVC buis. Je zou de leerlingen de juiste lengtes kunnen laten bepalen aan de hand van de gewenste frequenties.
+Then take the longer pipe and show again the link between pitch and length. One could make something similar to a pan flute using pieces of PVC pipe. You could assign students the task of figuring out the proper lengths given the desired frequencies.
 
-Zie ook #link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[ShowthePhysics]#footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html]] voor een uitgebreidere versie van deze demo.
+See also #link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[ShowthePhysics]#footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html]] for a more extensive version of this demo.
 
+=== $v_{sound} = f λ$ but velocity is independent of frequency and wave length! <v-geluid-f-maar-snelheid-is-onafhankelijk-van-frequentie-en-golflengte>
 
-=== $v_(g e l u i d) = f λ$ maar snelheid is onafhankelijk van frequentie en golflengte! <v-geluid-f-maar-snelheid-is-onafhankelijk-van-frequentie-en-golflengte>
-
-Vind objecten in het lokaal waarmee je tegelijkertijd een hoge en lage toon kunt maken. Laat leerlingen beoordelen of het geluid wel/niet gelijk aankomt. Niet zo overtuigend? Dan maar redeneren, hoe komt het dat we kunnen genieten van een koor of orkest of band waarin tegelijkertijd hoge en lage tonen geproduceerd worden? Komen die hoge en lage tonen tegelijk aan bij onze oren, of niet? Als we verder van het podium zitten, is er dan verschil? (N.B. de snelheid van geluid is wel degelijk afhankelijk van de frequentie, maar dat effect is zo klein dat we het in de klas niet kunnen waarnemen.)
+Find some objects in the room, which can help you to simultaneously make a high pitch and low pitch sound and try to have students in the back judge for simultaneity of arrival of the sounds. Not so convincing? Imagine a big church or concert hall, how come choir music or any music at all is possible and is enjoyed by people regardless of their distance from the source? So the speed of sound must be the same for all audible frequencies so that luckily we can enjoy music. (NB  There is a small effect of frequency on wave speed, but too small for the human ear in a classroom to notice).
 
 #pagebreak()
 #box(
@@ -64,38 +63,38 @@ Vind objecten in het lokaal waarmee je tegelijkertijd een hoge en lage toon kunt
   inset: 5pt,
   radius: 1pt,
 )[
-  == Resonantie <resonantie>
+  == Resonance <resonantie>
 ]
 
 
 
 
-=== Natuurlijke frequenties <natuurlijke-frequenties>
+=== Natural frequencies <natuurlijke-frequenties>
 
-Tik tegen verschillende objecten in het lokaal om te laten horen dat elk object zijn eigen geluid heeft. Vergelijk grote en kleine houten objecten (of ander materiaal van dezelfde soort) en luister naar het verschil in toonhoogte. Vraag leerlingen te voorspellen of het geluid van het volgende object hoger of lager zal zijn en waarom. Wees voorzichtig met de ramen, maar ook die hebben een eigen toon.
+Tap against various objects in the room to show that every object has its own sound. Compare big and small wooden objects (or another material) and listen to the difference in pitch. Ask students whether the sound of the next object will be higher or lower and why. Be careful with the windows, but also these have their own specific sound.
 
-=== Resonantie in een fles <resonantie-in-een-fles>
+=== Resonance in a bottle <resonantie-in-een-fles>
 
-Heb je een drinkflesje mee? Blaas over de top van de fles en drink daarna een beetje en blaas dan weer over de top van de fles en tik tegen de zijkant aan. Tegen de tijd dat het flesje bijna leeg is, zullen beide frequenties nogal veranderd zijn, de ene steeds lager, de andere steeds hoger. Nu verklaren! Jammer dat tegenwoordig zoveel flessen van plastic zijn, maar het kan ook met bicpennen!
+Does somebody in class have a bottle? Some water in it yet? Or some soft drink? The instructor (or the owner) will drink a little bit at a time, then blow over the bottleneck to produce a sound and tick against the side of the bottle (hopefully glass). By the time the instructor gets through drinking the soft drink, one pitch has gone down consistently, the other has gone up. Now explain.
 
-=== Resonantie in een koffie- of theekopje met het oor <resonantie-in-een-koffie-of-theekopje-met-het-oor>
+=== Resonance in a tea or coffee cup with ear <resonantie-in-een-koffie-of-theekopje-met-het-oor>
 
-De docent is binnengekomen met een kopje koffie en een metalen lepeltje. Tik eens met het lepeltje op verschillende plekken tegen het kopje. Toonhoogte en timbre zullen verschillen. Bijvoorbeeld vlak bij het oor, of onder 90°  of 180° van het oor, onder of boven de koffiespiegel. Drink dan wat op, je doet alles voor de natuurkunde, ook koffiedrinken. Herhaal dan bovenstaande acties. Hoe verklaar je de verschillen in toonhoogte en timbre? Door verschillen in resonantiemanieren die worden aangeslagen en verschillende lengtes van de vloeistofkolom. Zie #cite(<showdefysica3>, form: "prose", supplement: [p56]) voor meer informatie.
+The teacher entered the classroom with a (ceramic) cup of coffee and a (metal) spoon. Hit the outside of the cup with the spoon at different places. The pitch will be different, for example near the ear of the cup, or 90 or 180 degrees away from it, under and above the level of coffee. Drink some of the coffee and repeat. How do you explain the differences in pitch and type of sound? Different resonance modes are activated as well as different lengths of the liquid column. For more information see Show*de*Fysica 3 p56.
 
-#warningBlock(heading: [Waarschuwing])[Dit werkt niet met alle kopjes.]
+#warningBlock(heading: [Note])[this works with some cups and not with others.]
 
-=== Staande golven in een open en afgesloten PVC buis <staande-golven-in-een-open-en-afgesloten-pvc-buis>
+=== Standing waves in a PVC tube open and closed <staande-golven-in-een-open-en-afgesloten-pvc-buis>
 
 
 #let fig = [#figure(
   image("files/panflute-4d2c5d67e8a63bb16d6e864c182f3e1f.jpg", width: 5.5cm) ,
-  caption: [Afbeelding uit \ #cite(<pols2024show>, form: "prose").],
+  caption: [Picture from \ #cite(<pols2024show>, form: "prose").],
   kind: "figure",
   supplement: [Figure],
 ) 
 ]
 
-#let body = [Neem twee stukken PVC buis, bijvoorbeeld een van 10 cm lang en een van 20 cm lang. Blaas eroverheen en je krijgt een toon. Sluit de onderkant vervolgens af met je hand en de toon wordt veel lager. Bij een open buis past $1/2$ golflengte ($lambda = 2 l$) in de buis, de grondtoon. Bij een halfopen buis is dat $1/4$ golflengte ($lambda = 4 l$), dus een veel lagere frequentie. Het helpt om een microfoon en box in het lokaal te hebben om het effect beter hoorbaar te maken voor de groep. Ed heeft dat gedaan voor een groep van meer dan 150 leerlingen met behulp van een geluidssysteem.
+#let body = [Take two pieces of PVC pipe, for example 10 cm and 20 cm long. Blow across the opening of one pipe. It produces a clear tone. Then close the bottom opening with your hand, and blow again. The tone is now much lower, very noticeable. With both ends open, the pipe fits $\frac{1}{2}$ of a wavelength ($λ=2l$). With one side closed, it fits ¼ of a wavelength ($λ=4l$). It does help to have a microphone and amplifier+sound box in the room to make the effect better audible for a group. Ed has done it with microphone and amplification for groups of 150+ students.
 ]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
@@ -110,28 +109,28 @@ De docent is binnengekomen met een kopje koffie en een metalen lepeltje. Tik een
   inset: 5pt,
   radius: 1pt,
 )[
-  == Visualisaties
+  == Visualizations
 ]
 
 
-=== Doppler simulatie met lopende leerlingen <doppler-simulatie-met-lopende-leerlingen>
+=== Doppler simulation with marching students <doppler-simulatie-met-lopende-leerlingen>
 
-Neem 5 of 6 leerlingen en stel ze op in een rij. Deze leerlingen zijn de pieken van de golven. Laat ze als rij naar de stilstaande docent toelopen. Hoeveel pieken komt hij tegen in 10 seconden? Laat ze nu opnieuw lopen maar nu staat de docent niet stil maar loopt langzaam naar hen toe. De docent ziet nu meer pieken per tijdseenheid. Nu loopt de docent langzaam in dezelfde richting en wordt hij ingehaald door de rij golven. Etc.   Het geval van de bewegende waarnemer is dus vrij gemakkelijk te visualiseren. Het geval van de bewegende bron is lastiger. Denk aan een bewegende vrachtwagen waarop de rij leerlingen marcheert.
+Take 5 or 6 students and line them up in a row in front of the class. The students are wave peaks (say compressions). Now let them march as a row towards the instructor at constant speed and students can observe how many pass the instructor in say 10 seconds. Now let them march again at the same speed, but the instructor walks towards them. The instructor will meet the wave peaks in a shorter time than before and will observe a higher pitch. Repeat again but now the instructor is walking (slowly) in the same direction as the faster marching waves. The case of a moving source is more difficult to do this way but from the moving observer simulation, the students will happily accept a Doppler effect for a moving source.
 
-=== Geluid voelen <geluid-voelen>
+=== Feeling sound <geluid-voelen>
 
-Blaas een ballon op en houd die met twee handen stevig vast. Praat tegen de ballon. Voel je de trillingen? Voel je verschil als je hoge tonen produceert, of lage, of als je er gaat schreeuwen tegen de ballon? Naar een idee van Hermien Dees.
+Blow a balloon and hold it with two hands. Talk against the balloon. Do you feel the oscillations? Do you feel a difference when you produce high or low pitch sounds, or if you yell at the balloon? Source: Hermien Dees.
 
 
-=== Mobiele telefoon en grafieken van geluidsgolven <mobiele-telefoon-en-grafieken-van-geluidsgolven>
+=== Mobile phone and graphing sound waves <mobiele-telefoon-en-grafieken-van-geluidsgolven>
 
-Gebruik Phyphox of een vergelijkbaar programma. Probeer een bijna perfecte sinus te maken. Vraag een student die in een koor zingt om een "o" te zingen. Probeer met verschillende tonen, en verschillende volumes. Zorg ervoor dat je dit niet alleen snel op je telefoon laat zien, maar dat je de grafieken op het bord schetst met duidelijke namen. Je kan natuurlijk nog veel meer doen met mobiele telefoons en grafieken.
+Use Phyphox or a similar app. Try to produce a near perfect sine wave. Ask a student who sings in a choir to sing an "o". Try a higher pitch, try a lower pitch. Try louder and less loud. Make sure not just to quickly show this on your small telephone screen, but sketch the graphs on the white or blackboard with clear labels. Obviously much more can be done with mobile phones and graphs. The Phyphox app has many possibilities.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/phyphox_sound-479bee3e66c4aa1eaf28840418ae2286.jpg", width: 50%),
   caption: [
-Geluid opgenomen met de #link("https://phyphox.org/")[phyphox app].
+Sound recorded using the #link("https://phyphox.org/")[phyphox app].
 ],
   kind: "figure",
   supplement: [Figure],

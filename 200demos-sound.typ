@@ -52,7 +52,7 @@ Then take the longer pipe and show again the link between pitch and length. One 
 
 See also #link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[ShowthePhysics]#footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html]] for a more extensive version of this demo.
 
-=== $v_{sound} = f λ$ but velocity is independent of frequency and wave length! <v-geluid-f-maar-snelheid-is-onafhankelijk-van-frequentie-en-golflengte>
+=== $v_(s o u n d) = f λ$ but velocity is independent of frequency and wave length! <v-geluid-f-maar-snelheid-is-onafhankelijk-van-frequentie-en-golflengte>
 
 Find some objects in the room, which can help you to simultaneously make a high pitch and low pitch sound and try to have students in the back judge for simultaneity of arrival of the sounds. Not so convincing? Imagine a big church or concert hall, how come choir music or any music at all is possible and is enjoyed by people regardless of their distance from the source? So the speed of sound must be the same for all audible frequencies so that luckily we can enjoy music. (NB  There is a small effect of frequency on wave speed, but too small for the human ear in a classroom to notice).
 
@@ -81,7 +81,7 @@ Does somebody in class have a bottle? Some water in it yet? Or some soft drink? 
 
 The teacher entered the classroom with a (ceramic) cup of coffee and a (metal) spoon. Hit the outside of the cup with the spoon at different places. The pitch will be different, for example near the ear of the cup, or 90 or 180 degrees away from it, under and above the level of coffee. Drink some of the coffee and repeat. How do you explain the differences in pitch and type of sound? Different resonance modes are activated as well as different lengths of the liquid column. For more information see Show*de*Fysica 3 p56.
 
-#warningBlock(heading: [Note])[this works with some cups and not with others.]
+#warningBlock(heading: [Warning])[this works with some cups and not with others.]
 
 === Standing waves in a PVC tube open and closed <staande-golven-in-een-open-en-afgesloten-pvc-buis>
 
@@ -94,7 +94,7 @@ The teacher entered the classroom with a (ceramic) cup of coffee and a (metal) s
 ) 
 ]
 
-#let body = [Take two pieces of PVC pipe, for example 10 cm and 20 cm long. Blow across the opening of one pipe. It produces a clear tone. Then close the bottom opening with your hand, and blow again. The tone is now much lower, very noticeable. With both ends open, the pipe fits $\frac{1}{2}$ of a wavelength ($λ=2l$). With one side closed, it fits ¼ of a wavelength ($λ=4l$). It does help to have a microphone and amplifier+sound box in the room to make the effect better audible for a group. Ed has done it with microphone and amplification for groups of 150+ students.
+#let body = [Take two pieces of PVC pipe, for example 10 cm and 20 cm long. Blow across the opening of one pipe. It produces a clear tone. Then close the bottom opening with your hand, and blow again. The tone is now much lower, very noticeable. With both ends open, the pipe fits $frac(1,2)$ of a wavelength ($λ=2l$). With one side closed, it fits ¼ of a wavelength ($λ=4l$). It does help to have a microphone and amplifier+sound box in the room to make the effect better audible for a group. Ed has done it with microphone and amplification for groups of 150+ students.
 ]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)

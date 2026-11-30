@@ -4,11 +4,21 @@ on:
   push:
     branches:
       - main
-  
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
   build_typst_documents:
     runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -17,10 +27,15 @@ jobs:
         uses: typst-community/setup-typst@v4
 
       - name: Build PDF
-        run: typst compile 200demos.typ en_version.pdf
+        run: |
+          mkdir -p public
+          typst compile 200demos.typ public/en_version.pdf
 
-      - name: Upload PDF file
-        uses: actions/upload-artifact@v4
+      - name: Upload to GitHub Pages
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: PDF
-          path: en_version.pdf
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

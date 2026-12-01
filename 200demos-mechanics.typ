@@ -257,11 +257,11 @@ Friction depends on the number of sheets.
 #pagebreak()
 === With books interleaved <met-boeken>
 
-When students really need a time-out, let them then interleave the pages of two books. The books cannot be pulled apart. Well-known is of course the ideal version of this experiment where two traditional telephone directories are interleaved and handles are attached to the books. Two strong people cannot pull them apart, but that is not a pocket demo anymore, but it would fit in 2 minutes if the teacher shows a YouTube version.
+When students really need a time-out, let them then interleave the pages of two books. The books cannot be pulled apart. Well-known is of course the ideal version of this experiment where two traditional telephone directories are interleaved and handles are attached to the books. Two strong people cannot pull them apart, that is not a pocket demo anymore, but it would fit in 2 minutes if the teacher shows a YouTube version.
 
 === Friction and normal force <wrijving-en-normaalkracht>
 
-Paul Hewitt's question (see @fig_hewit) can be answered with a beautiful demonstration of a half full glass of water on the slanting surface of a table lifted a bit on one side, such that the glass just does not start sliding down. Show carefully that the glass will slide if you lift the table just a bit more. Then ask students what will happen if you will add water to the glass (for example, let them choose from the options in  @fig_hewit). Then add water, the glass remains at rest! 
+Paul Hewitt's question (see @fig_hewit) can be answered with a beautiful demonstration of a half full glass of water on the slanting surface of a table lifted a bit on one side, such that the glass just does not start sliding down. Show carefully that the glass will slide if you lift the table just a bit more. In the previous position, ask students what will happen if you will add water to the glass (for example, let them choose from the options in  @fig_hewit). Then add water, the glass remains at rest! 
 
 #show figure: set block(breakable: breakableDefault)
 
@@ -568,7 +568,7 @@ A falling balloon offers many possibilities to investigate air friction. You can
 
   [
 === Flying is playing with air resistance  <vliegen-is-spelen-met-luchtweerstand>
-    There is always paper in the room or in the notebooks of students. Fold paper airplanes, there are all kinds of variations, for example, a vertical tail piece sticking out above the wings can greatly improve the range when thrown. There are many suggestions for paper airplane activities on internet and even world-wide competitions.
+    There is always paper in the room or in the notebooks of students. Fold paper airplanes, there are all kinds of variations, for example, a vertical tail piece sticking out above the wings can greatly improve the range when thrown. There are many suggestions for paper airplane activities on internet and there are even world-wide competitions.
   ],
 
   [
@@ -670,7 +670,7 @@ The longer the object, the greater the rotational inertia, the easier it is to b
   align: top,
 
   [ === With toilet rolls  <met-rollen-toiletpapier>
-With a full roll just prepare the length you need then a jerk will suffice to get your piece of paper. If you do that with an almost empty roll, then the remaining part will unwind and give you much more than you need. The full roll has a higher resistance to acceleration, thus a greater rotational inertia. For a demo in the classroom, just borrow the rolls from the school, put them on a rod or stick and return them later.
+With a full roll just prepare the length you need, then a jerk will suffice to get your piece of paper. If you do that with an almost empty roll, then the remaining part will unwind and give you much more than you need. The full roll has a higher resistance to acceleration, thus a greater rotational inertia. For a demo in the classroom, just borrow the rolls from the school, put them on a rod or stick and return them later.
   
 === Rolling along an incline <rollen-langs-een-helling>
 
@@ -803,7 +803,7 @@ The water rises against the side of the glass. The water has the tendency to go 
 == Levers <hefbomen>
 ]
 === Crowbars <koevoet>
-Usually there is a meter stick or something similar in the room. Use it as a crowbar and stick the end under a table leg or under a pile of books and pull the other end up. At a much reduced force, but increased distance, the weight can be lifted. Students can feel it themselves using their own rulers or even ballpoints and their usually heavy physics book which they _should_ take to all class sessions anyway. Let them feel the difference by pulling on the middle part of the ballpoint and pulling at the end (much lighter).
+Usually there is a meter stick or something similar in the room. Use it as a crowbar and stick the end under a table leg or under a pile of books and pull the other end up. At a much reduced force, but increased distance, the weight can be lifted. Students can feel it themselves using their own rulers or even ballpoints and their usually heavy physics book which they _should_ take to all class sessions anyway. Let them feel the difference by pulling on the middle part of the ballpoint and pulling at the top end (much lighter).
 
 === Torque of doors and door handles <torsie-van-deuren-en-deurkrukken>
 
@@ -915,12 +915,12 @@ Colliding coins with a small angle.
 ]
 === Springs parallel and in series <veren-parallel-en-in-serie>
 
-Collect some rubber bands from your students and arrange them parallel and in series and let students feel. This is just like springs parallel and in series. This can also be done with the springs from several ballpoints. In which situation, parallel or series, can one add up the spring constants? Just use logic first using Hooke's Law:  $F = C u$ with $C$  as the spring constant. For parallel springs the constants can be added $C_(p a r a l l e l) = C_1 + C_2 +...$, for parallel the reciprocals have to be added $frac(1, C_(s e r i e)) = frac(1, C_1) + frac(1, C_2) +...$).
+Collect some rubber bands from your students and arrange them parallel and in series and let students feel. This is just like springs parallel and in series. This can also be done with the springs from several ballpoints. In which situation, parallel or series, can one add up the spring constants? Just use logic first using Hooke's Law:  $F = C u$ with $C$  as the spring constant. For parallel springs the constants can be added $C_(p a r a l l e l) = C_1 + C_2 +...$, for series the reciprocals have to be added $frac(1, C_(s e r i e)) = frac(1, C_1) + frac(1, C_2) +...$).
 
 
 === Tensile and shear stress with a piece of chalk <trek-en-schuifspanning-met-een-krijtje>
 
-Take a piece of chalk (@fig_stress). Pull on the two sides, that creates tensile stress. The chalk breaks with a very nice flat break surface perpendicular to the length of the chalk. Now take another piece of chalk and twist the ends in opposite directions. We now have shear stress. The chalk breaks with a very different break surface #cite(<Culaba2009>). Try it, the effect is crystal clear and can be found Feynman's Lectures of Physics II p39-9.
+Take a piece of chalk (@fig_stress). Pull on the two sides, that creates tensile stress. The chalk breaks with a very nice flat break surface perpendicular to the length of the chalk. Now take another piece of chalk and twist the ends in opposite directions. We now have shear stress. The chalk breaks with a very different break surface #cite(<Culaba2009>). Try it, the effect is crystal clear and can be found in Feynman's Lectures of Physics II p39-9.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(

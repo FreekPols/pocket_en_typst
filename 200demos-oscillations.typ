@@ -9,7 +9,7 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Trillingen en golven
+= Oscillations and waves
 ]]
 
 #box(
@@ -18,19 +18,19 @@
   inset: 5pt,
   radius: 1pt,
 )[
-== Frequentie en periode <frequentie-en-periode>
+== Frequency and period <frequentie-en-periode>
 ]
-=== Slingers, frequenties, en perioden <slingers-frequenties-en-perioden>
+=== Pendulum, period, natural frequencies <slingers-frequenties-en-perioden>
 
-Zorg dat er altijd een slinky in je tas zit, zeker bij het onderwerp trillingen en golven, maar als je die vergeten bent dan is er nog altijd de rijke leeromgeving van een kaal klaslokaal: Overal kun je een slinger van maken. Verzamel wat tassen van leerlingen en laat zien dat elke tas een typische periode (slingertijd $T$) heeft. Laat verschillende manieren van slingeren zien.  Bij een tas is er bijvoorbeeld de lengterichting en dwars daarop. Maar ook een torsie slinger kun je met een tas mooi illustreren.
+Always take a slinky to class, but if you did not, then there is still the rich environment of a bare classroom: A pendulum could be made of anything. For example, collect some student bags and show how each of them has its own oscillation period T. Show different modes of oscillation of the bags: as a simple pendulum (two perpendicular directions of swing), and as a torsion pendulum.
 
-=== Wat beïnvloedt de periode? <wat-be-nvloedt-de-periode>
+=== What affects periods? <wat-be-nvloedt-de-periode>
 
-Vergelijk de perioden van diverse tassen en probeer daar wat regels uit af te leiden. Maak bijvoorbeeld de riemen langer en korter, verander de massa van de inhoud van de tas, verander de massaverdeling (torsieslinger), etc. Dat kan een korte klasactiviteit zijn in kleine groepjes (verkennend).
+Explore and demonstrate factors which influence the period of the "bag" pendulums by comparing the different bags, by changing lengths of straps, by taking things out or putting them inside (influence of mass), by redistributing objects in the bag (distribution of mass in torsion pendulum). This could also be a short class activity: finding out what affects the period of the "bag" pendulums. Make a list of what influences the period of a simple pendulum and/or what influences the period of a torsion pendulum.
 
 === Linialen en periodes <linialen-en-periodes>
 
-Neem een liniaal en leg hem zo op tafel dat hij een beetje uitsteekt @vid_12. Laat de liniaal trillen en luister, als je verandert hoeveel de liniaal uitsteekt verandert de toon van het geluid. Leerlingen kunnen dit aan hun tafel doen met hun eigen liniaal. Neem vervolgens twee dezelfde linialen en bind op het uiteinde van een van de linialen wat muntjes vast. Luister wat er gebeurt met de toon van het geluid en de frequentie van de trilling.
+Take a ruler, make it stick out a bit from the table @vid_12 , let it vibrate and listen, change how much it sticks out, the pitch of the sound produced will change. Students can do this in their seats using their own rulers. What should we do to the ruler to double the frequency? Check the answer with a mobile phone. Take two equal rulers but now attach some coins to the end of one of them. See what happens to the pitch of the sound and the frequency of the oscillation.
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -46,7 +46,7 @@ columns: 2,
 )
 ],
   caption: [
-Verander de massa aan het einde van de liniaal en luister, het verschil in frequentie is duidelijk te zien in slow-motion. 
+Change the mass at the end of the ruler and listen. In slow-motion the difference in frequency can clearly be seen.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -57,16 +57,16 @@ Verander de massa aan het einde van de liniaal en luister, het verschil in frequ
 #let fig = [#figure(
 image("files/rubband-e04d49dde11bf4373b35fadbf1177aac.jpg", width: 5.2cm) ,
  
-caption: [Verander de spanning en \ hoor een verschil in toon.],
+caption: [Change the tension and \ hear a difference in pitch.],
   kind: "figure",
   supplement: [Figure],
 ) <fig_rubband>
 ]
 
 
-#let body = [=== Spanning en frequentie in elastiek <spanning-en-frequentie-in-elastiek>
+#let body = [=== Tension and pitch  <spanning-en-frequentie-in-elastiek>
 
-Neem wat breed elastiek, breng het in trilling en loop rond, wat voor toon horen de leerlingen? En als ik nu de spanning verhoog door het elastiek uit te rekken? Voorspel, hogere toon, lagere toon, of ???  Bij het uitrekken zal de toon niet zoveel verschillen, de spanning neemt toe (hogere toon) maar lengte en dichtheid per lengte-eenheid nemen af (lagere toon). (Bron: Wouter Spaan.)]
+Take a rubber band, stretch it a little, make it vibrate and walk around the classroom to let students hear. Now if I stretch the rubber further, will the pitch increase, decrease, or stay the same? Stretching will increase the tension resulting in a higher pitch, but increasing length will lower the pitch. Decreasing the density per length will also lower the pitch. So the pitch will not change much and be a bit unpredictable (source and photo Wouter Spaan).]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
 
@@ -78,22 +78,23 @@ Neem wat breed elastiek, breng het in trilling en loop rond, wat voor toon horen
   inset: 5pt,
   radius: 1pt,
 )[
-== Resonantie <resonantie>
+== Resonance <resonantie>
 ]
-=== Met een slinger <met-een-slinger>
+=== Wth a pendulum <met-een-slinger>
 
-Maak een slinger met touw en een object als massa. Je zou zelfs een apparaatje kunnen gebruiken dat hangt aan zijn stekker (computermuis). Laat de slinger slingeren. Geef het een klein duwtje elke keer dat het een van zijn twee maxima bereikt. Dit is resonantie tussen de duwtjes en de slinger! Je kunt ook een duwtje geven om de slinger, of elke drie slingers, dan is er ook resonantie die ervoor zorgt dat de amplitude toeneemt. Ditzelfde principe geldt natuurlijk bij een vader of moeder die hun kind duwtjes geven op een schommel.
+Make a pendulum with an object tied to a string. You could even take a computer mouse suspended from its USB cable. Let it swing. Give it a little push every time it reaches one of its two maxima. Resonance between push and pendulum! Or provide the little push after every two swings, or three swings, also that will be resonance which results in increasing the amplitude. Of course, a father or mother can do the same thing with a child on a swing.
 
-=== Een slingerend boek tot maximale hoogte blazen <een-slingerend-boek-tot-maximale-hoogte-blazen>
+=== Blowing a swinging book to maximum height<een-slingerend-boek-tot-maximale-hoogte-blazen>
 
-#cite(<Liem1987>, form: "prose", supplement: [p300]) laat resonantie zien met een boekje dat hangt aan twee touwtjes, net als een schommel (laat een leerling de touwtjes vasthouden). De leraar houdt het boek op een hoek van 45° met de vraag: _Zou ik tegen het boek kunnen blazen tot het een hoek heeft van 90°?_ Het verwachtte antwoord is _Nee_. Laat het boek slingeren en blaas tegen het boek, _in fase_ met de slingerende beweging. Ook dit is vergelijkbaar met een schommel in een speeltuin.
+#cite(<Liem1987>, form: "prose", supplement: [p300]) demonstrates the principle of resonance with a pocketbook suspended from two strings like a swing (let a student hold the strings). The teacher then holds out the book at 45° with the question: _Would I be able to blow against the book until it is this far out 90°?_ The anticipated answer is _NO_. Then hang the book vertically and blow with huffs _in phase_ with the swings of the book. Of course, this is just like a swing on a playground.
 
-=== In fase en uit fase <in-fase-en-uit-fase>
 
-Gebruik de boekslinger zoals hierboven. Je kunt in fase duwen tegen het boek en er is resonantie, dus zal de amplitude toenemen. Je kunt ook uit fase tegen het boek duwen en de beweging van de slinger zal gestoord of zelfs gestopt worden.
+=== In phase and out of phase <in-fase-en-uit-fase>
 
-=== Elastiek en resonantie <elastiek-en-resonantie>
-Pak een (haar)elastiek en hang er een massa aan. Beweeg nu je hand snel op en neer: beweegt de massa mee? En als je je hand langzamer beweegt, gaat de massa dan wel op en neer? Kun je je hand zo bewegen dat de massa een enorme uitwijking krijgt? Vervang nu de massa door een andere massa en herhaal bovenstaande: wat is het verschil?
+Consider the previous pendulum, one can push in phase and there is resonance and the amplitude will increase. One could also push out of phase and the pendulum motion will be disturbed and could even be stopped.
+
+=== Elastic band and resonance <elastiek-en-resonantie>
+Take a (hair) elastic band and attach an object (a mass) to it. Now, move your hand rapidly up and down: does the mass move along with it? And if you move your hand more slowly, does the mass move up and down then? Can you move your hand in such a way that the mass undergoes a very large displacement? Now, replace the object with a different one and repeat the process: what is the difference?
 
 
 
@@ -104,21 +105,19 @@ Pak een (haar)elastiek en hang er een massa aan. Beweeg nu je hand snel op en ne
   inset: 5pt,
   radius: 1pt,
 )[
-== Visualisaties
+== Visualisations
 ]
-=== Een golf visualiseren met leerlingen <een-golf-visualiseren-met-leerlingen>
+=== Visualizing a wave with students <een-golf-visualiseren-met-leerlingen>
 
-Zet 6 leerlingen op een rij voor de klas op armslengte van elkaar. Demonstreer een longitudinale golf door elke leerling achtereenvolgens een stap naar de buurman/vrouw te doen nemen en terug. Een compressie plant zich voort langs de rij. Dit heeft wat oefening nodig, dus wordt het geen 2 minuten demo maar 5 minuten. Maar dan kun je ook voortplanting van een verdunning demonstreren en zelfs voortplanting van een transversale golf. Een slinky is misschien beter, maar als je die vergeten was, of als de leerlingen wat slaperig zijn, dan werkt dit heel aardig. Leerlingen moeten weer heen-en-weer denken tussen verschillende representaties en dat is nuttig.
+Get 8 students up front each at arm's length from each other. Demonstrate a longitudinal wave by having one student at one end take a step towards his/her neighbor and back, then the next one, etc. A compression propagates accompanied by a rarefaction. Similarly for a rarefaction. Unfortunately, this sometimes takes a little practice. So it could take 5 minutes rather than the 2 for most demo's in this book. The slinky might be better, but if you forgot to bring it or if the heating of the room is insufficient and your students are a bit cold, or if the heating is too much and they are sleepy\.... Of course, this way one could also simulate a transverse wave by having students in the line-up step forward or backward out of line. If all of them hold hands, they would even feel the force driving them back to equilibrium. In this activity students have to think back and forth between different representations of a wave and that is useful.
 
-=== Visualisatie met overheadprojector <visualisatie-met-overheadprojector>
+=== Visualization with an overhead projector <visualisatie-met-overheadprojector>
 
-Als er dan toch ergens in de hoek van het lokaal nog een overheadprojector zou staan en als je een petrischaaltje hebt met een beetje water, dan kun je nog veel meer laten zien met golven: circulaire golven, reflecties, of zelfs interferentie door met twee vingers het wateroppervlak in beweging te brengen.
+If there happens to be an OHP in the room and a glass of water or Petri dish, then many demo's on waves are possible: circular waves, reflections, or even interference by using two fingers or pencils as sources. And if there is a beamer, there are many nice video's and simulations of wave phenomena.
 
-=== Zwevingen, Moiré patronen <zwevingen-moir-patronen>
+=== Interference and Moiré patterns <zwevingen-moir-patronen>
+These happen when two waves or patterns interfere. For example, two combs on top of each other which have slightly different spacing between the teeth. There are spots where the spaces in between coincide (constructive interference) and spots where the tooth of one comb coincides with the space of the other (destructive interference). When you put two combs at an angle with each other (@fig_haircombs a & b), you get nice patterns. Just borrow combs from the students. The same with lace or transparent curtains and other textiles. This also reminds us of beats for sound waves in which sounds are sometimes in phase and sometimes in opposite phase and this gives variations in the sound intensity.
 
-Deze ontstaan wanneer twee golven of patronen interfereren. Bijvoorbeeld twee haarkammen op elkaar met ietsje verschillende afstand tussen de tanden geven plekken waar de tanden samenvallen (licht constructieve interferentie) en plekken waar de tanden in tegenfase zijn (donker, destructieve interferentie). Dat herinnert ons aan zwevingen bij geluid waarbij het geluid soms in fase is en soms in tegenfase, dat geeft periodieke variaties in geluidsintensiteit die we zwevingen noemen. Als je de kammen wat schuin op elkaar legt, dan krijg je mooie patronen. Hetzelfde gebeurt met vitrage en allerlei textiel.
-
-Vraag twee haarkammen van leerlingen. Goede kans dat de afstand tussen de tanden verschilt. Houd ze gedeeltelijk over elkaar en je ziet een Moire patroon (@fig_haircombs a & b). Als het niet lukt, vraag dan nog een paar kammen. Als het aantal tanden per cm net iets verschilt, krijg je donkere en lichtere banden. De lichtere waar de tanden bijna gelijk staan, en de donkere waar ze in tegenfase staan.
 
 #figure(
 subpar.grid(
@@ -133,6 +132,6 @@ columns: 2,
 supplement: [Figure],
 ),
   kind: "figure",
-  caption: [Interferentie met kammen: leg twee kammen over elkaar heen en beweeg ze t.o.v. van elkaar.],
+  caption: [Interference with combs: place two combs on top of each other and move them relative to each other.],
   supplement: [Figure],
 )<fig_haircombs>

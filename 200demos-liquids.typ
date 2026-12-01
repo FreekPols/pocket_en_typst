@@ -9,9 +9,9 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Vloeistoffen en lucht
+= Liquids and gases
 ]]
-Een artikel met 30 experimenten met een glas water is beschikbaar van de auteur en in GIREP proceedings #cite(<Berg2021>). Deze demo's gaan over mechanica, vloeistoffen, optica, golven, en zelfs elektriciteit.
+An article with 30 demonstrations with a glass of water is available from the author and in proceedings of the 2019 GIREP conference #cite(<Berg2021>). These demo's cover mechanics, liquids, optics, waves, and even electricity.
 
 #box(
   width: 100%,
@@ -19,38 +19,40 @@ Een artikel met 30 experimenten met een glas water is beschikbaar van de auteur 
   inset: 5pt,
   radius: 1pt,
 )[
-== Eigenschappen ontdekken
+== Discovering properties
 ]
-=== Vast, vloeibaar, gas <vast-vloeibaar-gas>
+=== Solid, liquid, gas <vast-vloeibaar-gas>
 
-Een vaste stof heeft een vaste vorm. Neem een willekeurig vast object om dit te illustreren. Een vloeistof neemt de vorm aan van het vaste voorwerp waar het in zit. Laat zien met een glas water. Kun je dat water samendrukken in een kleiner volume? Nee, dat lukt niet. Neem dan een open plastic zak, wat zit erin? Niets? Sluit de zak af en probeer die samen te drukken. Dat lukt een beetje maar er wordt duidelijk teruggeduwd. Er zit iets in de zak, lucht, een gas. Ook dat neemt de vorm aan van het voorwerp waar het in zit. Je kunt die zak vervormen, maar er blijft duidelijk iets in zitten dat zich steeds aanpast aan de vorm van de plastic zak. Dat iets kan wel in een kleiner volume worden gedrukt (probeer een ballon, maar samendrukken van lucht is pas echt te zien in een afgesloten injectiespuit).
+A solid has a fixed shape. Take an object from the room or from your pocket to demonstrate. A liquid takes the shape of its container. Show this with a glass of water. Can you press the water into a smaller volume? No, that does not work. Now take an open plastic bag. What is in it? Nothing? Close the bag and try to compress. That works to some extent but something in the bag is clearly pushing back. There is something in the bag, air, a mix of gases. Like liquids, gas takes the shape of its container. One can change the shape of the plastic bag, the contents clearly adjust to the shape and is compressible to some extent. The compressibility of air can best be illustrated and measured with a syringe, Boyle's law can be verified with a syringe.
 
-=== Vloeistoffen en eigenschappen <vloeistoffen-en-eigenschappen>
 
-Is er iemand met nagellak, Coca-Cola, of water? Gebruik het om te laten zien dat het oppervlak altijd horizontaal is, hoe je het flesje ook draait. Kijk naar de opstaande rand van de meniscus: adhesie. Kijk naar de golven op het oppervlak wanneer je er tegenaan tikt. Kijk of de vloeistof stroperig is of net als water wanneer je de fles omkeert, etc.
+=== Liquids and properties  <vloeistoffen-en-eigenschappen>
 
-=== Drijven en zinken 1 <id-1>
+Anybody with nail polish, coca cola, or something else that is liquid? 
+Whatever container or bottle is there, use it to show that the liquid surface is always horizontal; look at the edges of the meniscus: adhesion, cohesion; look at waves on the surface when disturbed with a pencil, study how easily the liquid goes down when the bottle is turned over, or is it slow and sticky (viscosity)?
 
-Probeer allerlei voorwerpen en materialen. Stenen zinken, hout drijft. Grote en zwaardere voorwerpen/materialen kunnen toch drijven terwijl lichtere, kleinere zinken. Deel materialen in op drijven, zinken, zweven. Sommige materialen die zinken (klei, aluminium) kunnen drijvend gemaakt worden door ze te vervormen. Van aluminium folie (lunchverpakking van leerlingen) kun je gemakkelijk bootjes vouwen waarin ook vracht past #cite(<Pols2012>). Tenslotte zijn er paperclips die zinken wanneer je ze in het water gooit, maar kunnen drijven wanneer je ze netjes en voorzichtig op het water legt met een vork.
+=== Floating and sinking 1 <id-1>
+
+Take all kinds of materials and objects and see whether they float or sink in a glass of water. Students would have lots of objects in their pockets. Some materials like clay or aluminum foil would sink, but if folded in a boat shape might float #cite(<Pols2012>). From aluminum foil (lunch packaging of students) one could fold boats that can carry a load and still float. A Kindergarten class tried to fold pieces of foil of fixed area such that they would hold the maximum number of tiny St. Nicholas presents (tiny blocks or Lego pieces). This could be a teacher led demonstration, but also a brief activity by student pairs.
+
 
 #pagebreak()
-=== Drijven en zinken 2 <id-2>
+=== Floating and sinking 2 <id-2>
 
-Heeft iemand een mandarijntje bij zich? Zal het drijven of zinken? Waarom? Probeer het. Pel het dan af. Zullen de partjes drijven of zinken? Waarom? Probeer het. Probeer eventueel ander fruit. Zie @fig_float voor het resultaat. De ongepelde mandarijn bevat nog lucht onder de schil. De partjes bevatten vooral water, maar met suikers die zorgen voor een dichtheid groter dan water.
+Anybody brought a tangerine? Will it sink or float in water? Why? Try it out. Then peel it and try again. See @fig_float for the results. Try other kinds of fruits and explain the results. The unpeeled tangerine still contains air under the skin. The separate parts contain mainly water but with sugars so the liquid in the tangerine parts is denser than water.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/float-6b446286afce0847ea4bd89a0859540c.png", width: 90%),
   caption: [
-Een mandarijntje drijft en zinkt...
+A tangerine floats and sinks...
 ],
   kind: "figure",
   supplement: [Figure],
 ) <fig_float>
 
-=== Drijven op bolle en holle oppervlaktes <drijven-op-bolle-en-holle-oppervlaktes>
-
-Vul een glas water tot onder de rand (hol oppervlak) en vul een glas water tot over de rand (bol oppervlak). Teken de twee situaties op het bord. We gaan nu een ping-pong bal (of iets anders dat drijft) op het wateroppervlak leggen. De bal beweegt dan naar een stabiele positie. Laat leerlingen die tekenen voor beide situaties. Loop rond en zie. Dan het experiment. En dan een verklaring door leerlingen! Uiteindelijk: zet voorbeelden van verklaringen op het bord en kies samen de beste. Het basisprincipe is dat objecten met de grootste dichtheid (bv water) naar beneden verplaatst worden en die met de kleinste dichtheid naar boven (bv ping-pong bal of kurk).
+=== Floating on convex and concave surfaces <drijven-op-bolle-en-holle-oppervlaktes>
+Fill a glass of water until just below the edge (concave surface) and then fill another glass carefully until the water level is over the edge of the glass but the water does not drip down the outside of the glass. Draw the two situations on the blackboard or whiteboard. We are going to put a ping-pong ball (or anything that floats) on top of the water surface. Which way will it position itself, in the center or against the edge of the glass? Let students draw their prediction in their notebooks. Walk around to take a look and ask a few students for a reason. Then drop some floating material on the surface such as a ping-pong ball or pieces of cork or anything that floats. And then let students explain, perhaps first in small groups of two or three. In the end draw some explanations on the board and discuss. The ping-pong balls or other floating objects will go to the highest position and displace water downward. Objects that sink will displace water upward.
 
 #figure(
   subpar.grid(
@@ -67,7 +69,7 @@ Vul een glas water tot onder de rand (hol oppervlak) en vul een glas water tot o
   ),
   kind: "figure",
   supplement: [Figure],
-  caption: [De ping-pong bal beweegt naar het hoogste punt van het wateroppervlak.]
+  caption: [Meniscus below the rim (concave, hollow). Meniscus above the rim (convex).]
 )<meniscus>
 
 #pagebreak()
@@ -77,15 +79,15 @@ Vul een glas water tot onder de rand (hol oppervlak) en vul een glas water tot o
   inset: 5pt,
   radius: 1pt,
 )[
-  == Luchtdruk
+  == Airpressure
 ]
-=== Met een rietje en een glas water <luchtdruk-een-rietje-en-een-glas-water>
+=== Straw in glass of water <luchtdruk-een-rietje-en-een-glas-water>
 
 #let fig = [
 #figure(
   image("files/20250513_110152-5b5f47d8a54be02ebdd6c598220c3204.jpg", width: 6cm),
   caption: [
-Water blijft in het rietje zitten \ als je vinger de bovenkant afsluit.
+Water stays in the straw when \ your finger closes the lid.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -93,51 +95,53 @@ Water blijft in het rietje zitten \ als je vinger de bovenkant afsluit.
 ]
 
 
-#let body = [Doop een rietje in een glas met water en haal het er weer uit. Leeg. Doop het rietje in het water en sluit de bovenkant af met een natte vinger, en haal het dan uit het water met de bovenkant nog steeds afgesloten. Waarom blijft er water in zitten? Dit is ook een manier om kleine hoeveelheden water van het ene glas in het andere te brengen. Je kunt die hoeveelheden zelfs meten door een schaalverdeling te maken op het rietje, vooral op glazen "rietjes".
+#let body = [Take a straw and a glass of water or better tea for visibility. Dip the straw in the water or tea, take it out and it will be empty. Now dip the straw in again and then close the top with a wet finger. Then lift the straw out of the water while keeping the top closed. Why does water remain in the straw? This is a way to transfer small amounts of water. It is even possible to measure the amounts by making markings for a scale on the straw, especially when using a glass "straw".
 
-=== Lucht neemt ruimte in <lucht-neemt-ruimte-in>
+=== Air takes up space <lucht-neemt-ruimte-in>
 
-Sluit de top van een glazen buisje alvorens het in een glas water te duwen, of beter, regel een transparant plastic, afwasteiltje of glazen bakje, houd een glas op z'n kop, en druk het in het water. Het waterniveau in het omgekeerde glas zal lager zijn dan het waterniveau in het bakje. Hoe komt dat? Wat is het dat het water tegenhoudt? De lucht in het glas kan worden samengedrukt, maar beperkt.
+Now close the top of the straw with your finger before inserting it. The water level in the straw will now be below the water level in the glass. The latter will be clearer when we have a transparent basin with water and push a glass upside down into it. The water level in the glass will be lower than in the container. There is something which prevents the water from coming in, air. The air in the glass can be compressed, but not all the way. Students can be reminded of their experiences when washing dishes. Try to pass air bubbles from one glass to another in the basin. Bubbles will move to the highest point available. Or stick a straw down to the bottom and blow air through it. The bubbles will move straight up in the water.
 
-=== Luchtdruk met krant en lat <luchtdruk-met-krant-en-lat>
+=== Air pressure with newspaper and a strip of wood <luchtdruk-met-krant-en-lat>
 
-Heeft een van de leerlingen een krant bij zich? Is er een houten liniaal of beter, een dun stukje hout dat mag breken? Leg het latje zo op de tafel dat een deel uitsteekt over de rand van de tafel. Leg enkele krantenpagina's erover heen en strijk die glad om de lucht eronder weg te strijken. Sla dan hard op het uitstekende deel van het latje. Het papier scheurt niet, het latje breekt. Toch sterk, die lucht.
+Did anybody bring a newspaper? Is there a wooden ruler  or better a similar strip of wood that can be discarded? Put the wooden strip on the table such that it sticks out some 10 cm beyond the table surface. Open the newspaper and put it flat on the table covering the strip of wood but not the part that sticks out. Smooth out the newspaper to remove trapped air. Then hit hard at the part of the wood that sticks out. It will break. The paper will not tear. Air(pressure) is strong! 
 ]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
 
-=== Opblazen, druk en elasticiteit <opblazen-druk-en-elasticiteit>
+=== Balloons, pressure, elasticity <opblazen-druk-en-elasticiteit>
 
-Natuurlijk heb je altijd een ballon in je broekzak, uiterst nuttig voor natuurkunde experimenten. Blaas een nieuwe ballon op, het eerste begin is moeilijk, de elasticiteit van de ballon werkt sterk tegen. Wanneer een bepaalde grootte is bereikt, dan gaat het ineens gemakkelijker, alsof we voorbij een soort van elastische limiet zijn en dan gaat het gemakkelijker. De verklaring zal te maken hebben met rubber molecuulketens en hun onderlinge oriëntatie.
+Of course, you always have a balloon in your pocket, very useful for physics demos! Blow up a new balloon. The first part is difficult, there is much resistance from the elasticity of the balloon up to a certain point. Then suddenly it becomes easier, as if we are beyond an elastic limit. This probably has to do with the orientation of chains of rubber molecules.
 
-=== Tafel of zwaar natuurkundeboek optillen door opblazen van ballon <tafel-of-zwaar-natuurkundeboek-optillen-door-opblazen-van-ballon>
+===  Lifting a heavy physics book or even table with balloons <tafel-of-zwaar-natuurkundeboek-optillen-door-opblazen-van-ballon>
 
-Je kunt een tafel op zijn kop op een andere tafel zetten. Enkele nog niet opgeblazen ballonnen ertussen. Dan een paar leerlingen laten blazen. De bovenste tafel gaat omhoog, hydraulische werking. Het is handig om de ballonnen van tevoren al een keer op te blazen en leeg te laten lopen opdat het blazen van de ballonnen tussen de tafelbladen niet te zwaar wordt. In plaats van de tafel op zijn kop kan de docent ook een zwaar natuurkundeboek optillen met een ballon.
+Put one table upside down on top of another table. Put some still empty balloons in between with the ends sticking out. Ask some volunteers to blow the balloons. The upper table will be lifted, hydraulics at work! You may want to let the volunteers blow up and empty their balloons first without the table so that the balloons have stretched a bit already making the blowing easier when the table is on top. Instead of using a table to be lifted, one can also use a heavy physics textbook.
 
-=== Kleine en grote ballon <kleine-en-grote-ballon>
+=== Small and big balloon <kleine-en-grote-ballon>
 
-Neem twee ballonnen, de een normaal opgeblazen, de andere nog klein. Vraag de hulp van een leerling bij het dichthouden van de ballonnen. Verbind ze met een glazenbuisje (bv glazen rietje) maar houd de ballonnen dicht zodat de lucht van de één niet bij de ander kan komen. Er zijn ook buisjes met een kraantje maar die zitten gewoonlijk niet in je broekzak. Laat leerlingen voorspellen wat er gebeurt als de verbinding tussen de ballonnen geopend wordt en waarom. Nou, dat lijkt duidelijk, de lucht gaat zich verdelen over de twee ballonnen (Predict – Explain). Nu open de verbinding. Het is juist de kleine ballon die leegloopt. Dan discussie over een verklaring (Observe-Explain), misschien eerst even in tweetallen. De verklaring ligt in de vorige demo, bij het opblazen van een ballon moet je in het begin harder blazen dan wanneer de ballon al groter is! De druk in die kleine ballon zal groter zijn, dat voel je zelf met het blazen.
+Take two balloons, one blown up, the other still small and new. Ask assistance from students to keep the ends of the balloons closed. Then connect them with a glass tube, for example a glass straw while keeping the ends of the balloons closed. Let students predict what will happen when the balloons are opened up and air can flow through the glass straw. Which balloon will get bigger? Why that one? Predict - Explain. Now open the ends and let the air flow. The air moves surprisingly from the small balloon to the big one and not the other way around. Then let students discuss (Observe - Explain). The explanation is in the previous demo. When blowing up a balloon, one has to blow much harder at the start. So the pressure in the small balloon will be bigger than in the big balloon. You can even feel that when blowing up the balloon. There are also handy glass connection pieces which can be opened and closed, ask your chemistry colleague.  
+
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/balonnen.jpeg", width: 90%),
   caption: [
-Twee ballonnen gekoppeld aan elkaar met een BIC pen en twee elastiekjes.
+Two balloons connected to each other with a BIC pen and two rubber bands.
 ],
   kind: "figure",
   supplement: [Figure],
 )
 
 
-=== Breinaald door opgeblazen ballon <breinaald-door-opgeblazen-ballon>
 
 #let body = [
-Blaas een ballon op en leg een knoop in het uiteinde. Neem dan een breinaald met wat vet erop gesmeerd. Steek die voorzichtig door de onder- en bovenkant van de ballon waar het rubber wat dikker is en wat vet is gesmeerd. Doe alsof de ballon gaat knappen, maar tot verbazing van iedereen doet 'ie dat niet. Het rubber sluit zich netjes rond de breinaald (@ballonkebab) en de ballon blijft opgeblazen.]
+  === Knitting needle through ballon <breinaald-door-opgeblazen-ballon>
+
+Blow a balloon and put a knot so it will remain blown up. Take a knitting needle and put a bit of fat at the tip. Then stick it slowly through the bottom and top of the balloon where the rubber is a bit thicker and also some fat is smeared on. Act a bit frightened as if you expect that the balloon will burst any time, but to the amazement of everybody, it does not. The rubber closes neatly around the needle (figure 9.66) and the balloon does not leak. Beware, some plastic knitting needles are not sharp enough to easily perforate the rubber.]
 
 #let fig = [#figure(
-  image("files/kebabballon.JPG", width: 75%),
+  image("files/kebabballon.JPG", width: 90%),
   caption: [
-Een breinaald met wat vet erop gesmeerd, door een opgeblazen ballon heen gestoken.
+A knitting needle with some fat on it, through a blown-up balloon.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -146,30 +150,32 @@ Een breinaald met wat vet erop gesmeerd, door een opgeblazen ballon heen gestoke
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-=== Bubbels, rietjes <spanning-bubbels-rietjes>
+=== Pressure, bubbles, straws <spanning-bubbels-rietjes>
 
-In 1998 presenteerde Leon Jablko een aantal experimenten over druk met rietjes en glazen water. De experimenten zouden door de leraar uitgevoerd kunnen worden, of door een combinatie van de leraar en de leerlingen, of als practicum experiment voor de leerlingen. Gebruik bijvoorbeeld een lang en een kort rietje. Plaats ze in een bak water en blaas met toenemende druk door de twee rietjes. Bij een bepaalde druk zullen er bubbels ontstaan bij het korte rietje, maar nog niet bij het lange rietje dat dieper in het water reikt. Hoe dieper je in het water zit hoe groter de druk is die de bubbels tegenhoudt.
+At the 1998 GIREP meeting Leon Jablko (1998) presented a series of pressure experiments with straws and glasses of water. The series could be teacher demo's, or synchronized teacher and student demo's, or it could be a student lab investigation. For example, take a shorter and a longer straw, blow with slowly increasing pressure through the two straws. At a certain pressure bubbles will emerge from the short straw and not from the long straw. Deeper in the water higher pressure prevents the air bubbles from coming out. 
 
-=== Drooghouden van papier onder water <drooghouden-van-papier-onder-water>
+=== Keeping a handkerchief dry under water <drooghouden-van-papier-onder-water>
 
-Is het mogelijk papier droog te houden onder water? Vraag suggesties van leerlingen. Neem een papieren zakdoekje, doe het onderin een leeg glas, zet het glas omgekeerd in een bakje met water. Het papier blijft droog, ook als het bakje diep genoeg is om het gehele glas onder water te duwen. Het papier wordt beschermd door de samengedrukte lucht.
-
-
-=== Luchtbellen transporteren onder water <luchtbellen-transporteren-onder-water>
-
-Bij een grotere bak kun je luchtbellen van het ene glas naar het ander brengen. Als kinderen speelden we met die luchtbellen tijdens het afwassen. De luchtbellen bewegen naar het hoogste punt. Je kunt ook een rietje nemen, in het water steken, en erdoor blazen. De luchtbellen komen verticaal naar boven.
+Take a basin with water and an empty glass with a piece of paper handkerchief at the bottom. I will put the glass under water, can I keep the paper dry? Turn the glass upside down and push it into the basin (figure 7). What prevents the paper from getting wet?
 
 
-=== Dampspanning en koolzuurhoudende frisdrank <dampspanning-en-koolzuurhoudende-frisdrank>
+=== Transferring air bubbles under water <luchtbellen-transporteren-onder-water>
 
-Er is altijd een leerling met koolzuurhoudende frisdrank in de tas. CO$""_2$ heeft een lagere dichtheid dan de frisdrank en neigt naar boven te gaan. Zodra de fles wordt geopend, gaan er bellen naar boven. In een afgesloten fles waren die niet te zien. Waarom? In een afgesloten fles is er een evenwicht tussen opgeloste CO$""_2$ en CO$""_2$ boven de vloeistof. In de geopende fles wordt dat evenwicht verstoord, CO$""_2$  gaat uit de fles, de dampspanning vermindert, en CO$""_2$ uit de oplossing komt naar boven. Goed schudden helpt ook om bellen bij een geopende fles naar boven te krijgen. Beetje suiker in de fles en het gaat bruisen, er wordt meer CO$""_2$ gevormd.
+Take two glasses under water in a basin. One is filled with water, the other is pushed upside down into the water thus is filled with air (see previous demo). Try to transfer the air to the other glass. How would you do that? Play around a bit with the air bubbles, it is fun.
 
-=== Wat zit er in je adem? <wat-zit-er-in-je-adem>
-Steek een kaarsje aan en zet er een grote glas of fles overheen. Tel samen met de klas hoe lang het duurt voor de kaars uit is. Wapper nu het glas heen en weer zodat iedereen weet dat wat er dan ook in zat, het glas nu weer gevuld is met lucht. Terwijl je dit doet, houd je adem in! Steek de kaars weer aan en blaas je adem in het glas. Zet nu het glas over de kaars heen en tel weer hoe lang het duurt voor de kaars uit is. De kaars gaat nu veel sneller uit. Waarom? In je adem zit CO$""_2$ dat de kaars verstikt. Dat betekent dus dat je lichaam zuurstof omzet naar koolstofdioxide.
 
-=== Verdamping en condensatie <verdamping-en-condensatie>
 
-Neem twee flessen met water, een met een luchtdichte dop en een zonder dop, en zet ze op de vensterbank in de zon. In de fles met dop zal er condens ontstaan aan de binnenkant boven het water. De lucht boven het water is verzadigd, er is een luchtvochtigheid van 100%, dus zal al het water dat verdampt weer condenseren. In de fles zonder dop zal je dit niet zien, omdat alle waterdamp in de lucht verdwijnt. Het is dus zeer onwaarschijnlijk dat de lucht boven het water een luchtvochtigheid van 100% bereikt, behalve als het lokaal een ontzettend hoge luchtvochtigheid heeft.
+=== Carbonated drinks <dampspanning-en-koolzuurhoudende-frisdrank>
+There always is a student with a carbonated drink in the bag. At the factory the CO$""_2$ is mixed with the drink. As CO$""_2$ has a lower density than water or whatever drink, it will tend to escape from the liquid and from the bottle. When opened, the pressure releases. When put in a glass we see bubbles rising. Why don't bubbles rise when the bottle is still closed? There seems to be an equilibrium between the CO$""_2$ gas above the liquid and the dissolved CO$""_2$. Once opened the pressure in the top of the bottle is reduced and more of the dissolved CO$""_2$ rises to the surface.
+
+
+
+=== What is in your breath? <wat-zit-er-in-je-adem>
+Light  candle and cover it with a large glass or an empty bottle with a wide opening. Count together with the class how long it takes to extinguish the flame. Light the candle again. Now swipe the glass or bottle back and forth through the air while holding your breath, then exhale into the glass or the bottle and cover the flame. Again count until the flame extinguishes. That will be much faster than earlier. The exhaled air must have much less oxygen.
+
+=== Evaporation and condensation <verdamping-en-condensatie>
+
+Take two identical bottles of water, one with a top and one without and put them on the window sill in the sun. In the bottle with the top bubbles of water will form above the water level. This will not happen in the bottle without the top. In the bottle with top the air above the waterlevel will be saturated, 100% humidity so condensation will occur. In the bottle without top the humid air from the bottle can mix with air outside the bottle and humidity will not reach 100%.
 
 #pagebreak()
 #box(
@@ -178,11 +184,11 @@ Neem twee flessen met water, een met een luchtdichte dop en een zonder dop, en z
   inset: 5pt,
   radius: 1pt,
 )[
-== Waterdruk <waterdruk>
+== Waterpressure <waterdruk>
 ]
-=== Luchtdruk en waterdruk, cohesie en oppervlaktespanning <luchtdruk-en-waterdruk-cohesie-en-oppervlaktespanning>
+=== Atmospheric and liquid pressure, cohesion and surface tension <luchtdruk-en-waterdruk-cohesie-en-oppervlaktespanning>
 
-Is er niet altijd een glas water in het lokaal, en een zakdoek in onze zak of een zakdoek in de lerarenkamer? Houd de zakdoek horizontaal (een leerling assisteert) en giet er wat water op, als het even kan boven een plant. Het water gaat er zo doorheen en de plant vangt het netjes op. Maar dan, maak de zakdoek een beetje nat en sluit de bovenkant van het glas af met de natte zakdoek. Zorg dat het glas nog half of driekwart gevuld is met water. Keer het glas dan op z'n kop. Verrassing: een klein beetje water lekt uit, de rest blijft in het glas. De zakdoek is niet langer doorlaatbaar. Je kunt er zelfs wat kleine gaatjes in prikken. Loop door de klas, laat duidelijk zien dat het water nog in het glas zit. Wijs ook op de vorm van de zakdoek die het water ondersteunt. Leg uit door de wet van Boyle toe te passen op de lucht bovenin het glas. Als er een beetje water weg lekt en dezelfde hoeveelheid lucht dus een iets grotere ruimte inneemt, dan wordt de luchtdruk in de ruimte bovenin het glas kleiner dan de atmosferische druk. $P_("lucht in glas") + P_("water") = P_("lucht buiten glas")$. De cohesie en oppervlaktespanning van water verhinderen lekken door de zakdoek.
+Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (figures 9 and 10). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. I have done it with a strainer also, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -198,7 +204,7 @@ columns: 2,
 )
 ],
   caption: [
-Een glas water lekt toch niet als je het op z'n kop houdt met een natte zakdoek eroverheen... 
+A glass of water does not leak when you hold it upside down with a wet handkerchief over it...
 ],
   kind: "figure",
   supplement: [Figure],

@@ -73,7 +73,8 @@ A. Stays on the lamp \
 B. Spreads until about halfway to you \
 C. Spreads to you \
 D. Spreads until it hits something
-
+\
+\
 A light source (such as a candle or a lamp) emits light in all directions. Light is not something that simply hovers or remains stationary above a candle or around a lamp; rather, new light is constantly being emitted and travels outward at great speed until it strikes something—for instance, our eye. If you place a lit candle outdoors, its light propagates over vast distances. By using binoculars—which collect light via a lens much larger than the human pupil—you can see the candle from a great distance. In theory, you could even see the candle from a spacecraft, provided that the telescope’s lens or mirror is large enough to capture a sufficient amount of light.
 
 #set enum(start: 1)
@@ -398,7 +399,7 @@ Did any student bring a lens, perhaps with a pocket knife? Or bring some lenses 
 
 === Narrow slit diffraction or refraction? <diffractie-van-een-kleine-spleet-of-toch-gewoon-breking>
 
-Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous  #cite(<Minnaert1954>, form: "prose") explained the stripes of light through differential *refraction* by little dykes of liquid along the edge of the eyelid (part 1, p122 of the original Dutch edition). So no refraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
+Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous Minnaert1954 explained the stripes of light through differential *refraction* by little dykes of liquid along the edge of the eyelid #cite(<Minnaert1954>, supplement: [p122]). So no refraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
 
 === Mouche volante <mouche-volante>
 
@@ -418,46 +419,46 @@ The pen at arms’ length from the camera (the eye), is exactly aligned with the
   supplement: [Figure],
 ) <fig_paral>
 
-=== Toch scherp zien? <toch-scherp-zien>
+=== Seeing sharp without your glasses? <toch-scherp-zien>
+Are there students with glasses? Ask students to put them off. Let them then make a narrow slit with their fingers and look through the slit. Now they can see reasonably sharp. That is also an illustration of the principle of the pinhole camera.
 
-Zijn er leerlingen met een bril op? Vraag ze om die af te zetten. Laat ze met hun vingers een klein spleetje maken en daardoor heen kijken. Ze kunnen dan toch redelijk scherp zien. Dit is het ook principe van een pinhole camera.
 
+=== Dominance of one eye <dominantie-van-n-oog-over-het-andere-lui-oog>
 
-=== Dominantie van één oog over het andere (lui oog) <dominantie-van-n-oog-over-het-andere-lui-oog>
+With two eyes open keep the pen at arm's length and aligned with a mark on the board, focus the eyes on the board. Now close the left eye, then open left and close the right eye. If the pen shifts quite a bit (compared to two eyes open) when the right eye is closed, then the right eye is the dominant one. If that does not happen for the right eye, but for the left eye, then the left eye is dominant.
 
-Kijk met twee ogen naar een pen die je op armslengte houdt tegen een verticale lijn op het bord. Doe je linkeroog dicht, vervolgens open je je linkeroog weer en sluit het rechteroog. Als de pen ogenschijnlijk sterk verschuift bij een gesloten rechteroog en relatief weinig bij een gesloten linkeroog, dan is het rechteroog dominant en het linkeroog mogelijk lui. Zo is dat bij Ed. Hij heeft al van jongsaf aan een lui linkeroog. Je kunt natuurlijk alle leerlingen dit zelf laten uitproberen.
+=== Seeing depth 1 <diepte-zien-1>
 
-=== Diepte zien 1 <diepte-zien-1>
+Two eyes are better than one, especially in seeing depth and estimating distances. Let students take a pen or pencil in the left hand and another one in the right hand(@fig_depth). Move both hands around a bit and then let all students close one eye and move the pens toward one another until the tips touch. With one eye closed that is difficult, with two eyes open it is easy. The experiment can also be done with the two index fingers, but with pens it is more dramatic.
 
-Twee ogen zijn beter dan een, vooral in het zien van diepte en schatten van afstanden. Laat elke leerling een pen/potlood in zowel de linkerhand als rechterhand nemen (@fig_depth). Beweeg die handen even willekeurig heen-en-weer, laat alle leerlingen dan één oog dicht doen en dan de pennen naar elkaar toe bewegen totdat de punten elkaar raken. Met één oog dicht zit je er gauw naast, met twee ogen open is het heel makkelijk. Het experiment kan ook met de twee wijsvingers gedaan worden, maar met potlood/pen is het effect dramatischer.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/04-24SeeingDepth-b18a70964525a48ee43b07b32c848dac.JPG", width: 100%),
   caption: [
-Afstand schatten met een of twee ogen.
+Estimating distance with one or two eyes.
 ],
   kind: "figure",
   supplement: [Figure],
 ) <fig_depth>
 
-=== Diepte zien 2 <diepte-zien-2>
+=== Seeing depth 2 <diepte-zien-2>
 
-Dit kan als docent demonstratie met een leerling voor de klas, of met duo's van leerlingen waarvan een als proefpersoon en de ander als experimentator. Verzamel centen of knopen of paperclips of andere kleine voorwerpen, en een bekertje (of teken een cirkel op papier). Het bekertje of de cirkel moet ongeveer 60 cm van de proefpersoon vandaan zijn. Die doet één oog dicht. De docent of experimentator houdt een munt of knoop ongeveer 50 cm boven de tafel. Beweeg de hand langzaam. Vraag de proefpersoon "laat vallen" te zeggen op het moment dat hij/zij denkt dat het voorwerp precies boven het bekertje of de cirkel is. Zie of het voorwerp inderdaad in het bekertje of binnen de cirkel valt. Probeer ook met twee ogen. Probeer op grotere en kleinere afstand. Vergelijk het resultaat van 10x vallen bij elke afstand, bijvoorbeeld door de klasresultaten centraal te delen #cite(<pols2023collaborative>). Is er verbetering met twee ogen open? Is er verbetering wanneer het bekertje dichterbij is?
+This demonstration can be done as a teacher demonstration with a student in front of the class but can also be done as a semi-lab activity with student pairs where in each group one student is subject and the other is experimenter. Collect coins or buttons or paper clips or other small objects and a beaker (or draw a circle on paper). The beaker or circle should be about 60 cm from the subject. The subject closes one eye. The teacher or student experimenter holds a coin or button about 50 cm above the table and moves the hand slowly. The subject says "drop" when (s)he thinks the object is exactly above the target and then see whether the object falls inside the beaker or circle. Compare the results of 10 drops at each distance—for example, by sharing the class results centrally #cite(<pols2023collaborative>). Is there an improvement when both eyes are open? Compare greater and smaller distances and one or two eyes. 
 
-Een alternatief met een uiterst duidelijk verslaglegging is enkele concentrische cirkels op een papier op de grond te tekenen, bijvoorbeeld met straal 1, 2 en 5 cm. De proefpersoon staat 1,5 m van de cirkels met één oog dicht. De experimentator houdt een viltpen vast met de punt naar beneden. De proefpersoon instrueert de experimentator de pen naar voren/achteren/links/rechts te bewegen totdat hij/zij denkt dat de viltpen boven de target is. Dan laten vallen. Het stippenpatroon is het verslag van de resultaten. Gebruik een verschillende kleur viltpen of marker voor verschillende condities zoals een oog dicht, twee ogen open, of een andere afstand van de proefpersoon tot de target.
+An alternative with more clear reports is to draw concentric circles with a radius of 1, 2, and 5 cm. The subject is located 1,5 m from the circles with one eye closed. The experimenter holds a marker with the tip downward. The subject instructs the experimenter to move the marker forward/backward or left/right until (s)he thinks the marker is above target. Then drop. Is there an improvement when the cup is closer? The pattern of dots constitutes the report. Use different color markers for different conditions such as one or two eyes closed or different distances, or different observers.
 
-=== Blinde vlek <blinde-vlek>
+=== Blind spot <blinde-vlek>
 
-Bijna elk natuurkunde boek heeft instructies om de blinde vlek van het oog te vinden, d.w.z. de plek waar de oogzenuw het oog verlaat, een plek die niet lichtgevoelig is. Laat de leerlingen in hun schrift een X tekenen (links) en een grote stip tekenen (rechts), ongeveer 6 cm uit elkaar. Laat ze het linkeroog dichtdoen en met het rechteroog scherpstellen op de X. Beweeg het schrift vervolgens richting het oog. Op een gegeven moment zal de stip niet meer zichtbaar zijn. Dat is wanneer het licht van de stip precies op het punt valt waar de optische zenuw het oog verlaat. Gebruik voor uitgebeidere instructies #link("https://research.sanfordhealth.org/sanford-promise/resources/slideshows/finding-your-blind-spot")[dit onderzoek]#footnote[#link("https://research.sanfordhealth.org/sanford-promise/resources/slideshows/finding-your-blind-spot")[https://research.sanfordhealth.org/sanford-promise/resources/slideshows/finding-your-blind-spot]].
+Almost any textbook has instructions for how to find the blind spot of the eye. Have students draw an X (left) and a big dot (right) about 6 cm apart in their notebook. Let them close the left eye and focus the right eye on the X. Then move the notebook towards the eye. At a certain point the dot will not be visible. That is when the light from the dot falls on the spot where the optic nerve leaves the eye. For detailed instructions see #link("https://research.sanfordhealth.org/sanford-promise/resources/slideshows/finding-your-blind-spot")[this study]#footnote[#link("https://research.sanfordhealth.org/sanford-promise/resources/slideshows/finding-your-blind-spot")[https://research.sanfordhealth.org/sanford-promise/resources/slideshows/finding-your-blind-spot]].
 
-=== Centraal versus perifeer zicht <centraal-versus-perifeer-zicht>
+=== Center and sides of retina, peripheral vision <centraal-versus-perifeer-zicht>
 
-Denk aan iets om de verschillen tussen centrale en perifere oogcellen te illustreren. De perifere cellen zijn gevoeliger voor detectie van plotselinge bewegingen, bijvoorbeeld bescherming van het oog tegen insecten of verkeersongelukken. Leerlingen zullen komen met hun eigen verhalen. Centrale cellen zitten dichter op elkaar en zijn meer kleurgevoelig. Die kleurgevoeligheid is te testen door gekleurde voorwerpen in het verlengde van de ooghoeken van een proefpersoon te plaatsen. Bij welke hoek (van 0° centraal tot 90° in de ooghoek) worden kleuren goed zichtbaar?
+Think of something to illustrate the different nature of eye cells in the center and at the periphery of the retina. The periphery is much more sensitive to detecting movement, protecting eyes against insects, etc. Students will volunteer their stories. Central cells are more densely packed and more sensitive to color. This color sensitivity can be tested by placing colored objects within a subject's peripheral field of vision. At what angle (from 0° at the center to 90° in the periphery) do colors become clearly visible?
 
-=== Optische illusies <optische-illusies>
+=== Optical illusions <optische-illusies>
 
-Scan de beroemde plaatjes van parallelle lijnen die niet parallel lijken, Escher' tekeningen, "gestalt" plaatjes, etc. en je hebt meteen 10 demo's. Google op bijvoorbeeld optische illusies en aanverwante termen. Zet dit op je USB-stick, stop die in je broekzak en je hebt weer een serie pocketdemonstraties, zie bijvoorbeeld #link("https://www.optics4kids.org/optical-illusions")[optics4kids]#footnote[#link("https://www.optics4kids.org/optical-illusions")[https://www.optics4kids.org/optical-illusions]]. Idem dito natuurlijk met YouTube filmpjes.
+Photocopy the famous pictures of parallel lines which do not seem parallel, Escher's art work, Gestalt pictures, etc. onto transparencies and that are ten little demo's right there. Or google on optical illusions and put them on your classroom beamer. See for instance #link("https://www.optics4kids.org/optical-illusions")[optics4kids]#footnote[#link("https://www.optics4kids.org/optical-illusions")[https://www.optics4kids.org/optical-illusions]]. 
 
 #pagebreak()
 #box(
@@ -466,16 +467,16 @@ Scan de beroemde plaatjes van parallelle lijnen die niet parallel lijken, Escher
   inset: 5pt,
   radius: 1pt,
 )[
-== Anders
+== Miscellaneous 
 ]
-=== Diffractie <diffractie>
+=== Diffraction <diffractie>
 
-Als je toevallig toch een laser pointer in je zak hebt, dan zijn er eindeloze mogelijkheden voor demonstraties. Haren, gaatjes, reflectie, refractie, diffractie #cite(<Deneva_2017>).
+If you or your classroom has a laser pointer, then possibilities for experiments are endless: hairs, holes, slits, reflection, refraction, diffraction, scattering from dust #cite(<Deneva_2017>).
 
-=== Beamer <beamer>
+=== OHP <beamer>
 
-Als er een beamer in het lokaal is zijn er makkelijk 10 tot 20 experimenten die je extra kan doen. Denk aan de typische blauw-paarse of rood-oranje randjes rond schaduwen van voorwerpen die tussen een lens en een scherm staan. Je kan vergelijkbare randjes maken als je kijkt naar een raam of deuropening door een grote prisma waar water in zit. Als de driehoek van de prisma omhoog wijst, dan zal het rood-gele boven de schaduw onstaan en het blauw-paarse onder de schaduw. Als je de prisma omkeert zal je het tegenovergestelde effect zien. Dit is een belangrijk aspect van de uitleg.
+If there is an OHP in the room, then 10 or 20 short demos could easily be added to this list. Think of the typical blue-purple or red-orange fringes around shadows of objects between lens and screen. One can create similar fringes by looking at windows or door openings through a big prism containing water. When the prism's triangle is pointing up, the red-yellow occurs above shades and the bluish-purple below shades. Turning the prism upside down gives the opposite effect. This is the key to explanation.
 
 === Minnaert <minnaert>
 
-Marcel Minnaert was een bekende Vlaams-Nederlandse astronoom die een bekende serie boeken schreef over natuurkunde in je omgeving. Zijn boek over licht en kleur zijn in het Engels vertaald en verschenen in 1954 #cite(<Minnaert1954>) #cite(<Minnaert1993>), Hij beschrijft veel simpele experimenten die je kan uitvoeren zonder apparatuur en die verrassende resultaten hebben. Zijn werk is eenvoudig te vinden zowel als pdf als epub.
+Marcel Minnaert was a well-known Flemish - Dutch astronomer who wrote a famous series of three books on physics in the environment. His book on light and color in the landscape was translated in English and appeared in 1954  #cite(<Minnaert1954>) #cite(<Minnaert1993>). He describes many simple experiments that he conducted with almost no tools and often surprising results. Check your knowledge of Physics in the environment against Minnaert's observations!

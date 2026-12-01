@@ -183,7 +183,7 @@ Tilt a chair, tilt it more, there is a point where the chair will tip over. Take
     #align(right)[
       #figure(
         image("files/02-35CenterOfMass4LR-003ae33533b16324483e8e28adf5d30b.jpg", width: 8cm),
-        caption: [Balancing hammer\ Picture used with permission.],
+        caption: [Balancing a hammer.\ Picture used with permission.],
         kind: "figure",
         supplement: [Figure],
       ) <fig_david>

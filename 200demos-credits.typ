@@ -13,7 +13,7 @@
 ]]
 This book contains more than 200 demos collected and/or created by Ed van den Berg. The book has been further compiled and formatted by Freek Pols. A large part of the illustrations also comes from the collection of Ed van den Berg. New photos have been taken collectively. <index-omrrostl7u>\
 \
-This book has been dedicated to Daday van den Berg-Aguilar#super[†], wife, soulmate, and colleague in the field of physics education. 1948-2025.
+This book has been dedicated to Daday van den Berg-Aguilar#super[†], spouse, soulmate, and colleague in the field of physics education. 1948-2025.
 
 
 #box(
@@ -31,7 +31,7 @@ image("files/auth_Ed-5e2e5ab8189f6f24e1c2089183933aeb.jpg", width: 3cm) ,
 ) 
 ]
 
-#let body = [*Ed van den Berg* (1951) studied physics at the Vrije Universiteit Amsterdam (VU) and obtained his PhD in Science Education at the University of Iowa (USA). He worked as a teacher/developer in teacher training programs in Indonesia, the Philippines, and the Netherlands. Until recently, he was a teacher of science and technology education at the Knowledge Center for Education and Educational Sciences at the Hogeschool van Amsterdam and a lecturer in science didactics at the teacher training program of the Vrije Universiteit. He was involved in projects such as Modern Physics and New Physics and published more than 300 articles in professional journals for teachers both domestically and internationally.]
+#let body = [*Ed van den Berg* (1951) studied physics at the Vrije Universiteit Amsterdam (VU) and obtained his PhD in Science Education at the University of Iowa (USA). He worked as a teacher/developer in teacher education programs in Indonesia, the Philippines, and the Netherlands. Until recently, he was a teacher of science and technology education at the Knowledge Center for Education and Educational Sciences at the Hogeschool van Amsterdam and a lecturer in science education at the teacher education program of the Vrije Universiteit. He was involved in national projects such as Modern Physics and New Physics and published more than 400 articles in professional journals for teachers both domestically and internationally.]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 

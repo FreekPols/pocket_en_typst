@@ -7,7 +7,7 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Magnetisme, elektromagnetische inductie
+= Magnetism, electro-magnetic induction
 ]]
 
 #box(
@@ -16,39 +16,39 @@
   inset: 5pt,
   radius: 1pt,
 )[
-== Overal magneetjes
+== Magnets everywhere
 ]
 
 
-=== Eigenschappen van magneetjes <eigenschappen-van-magneetjes>
+=== Properties of magnets <eigenschappen-van-magneetjes>
 
-Inventariseren waar magneetjes zoal in zitten. Sluitingen van tassen, tasjes, telefoon en iPad, etc. Wie heeft iets bij zich waar magneetjes in zitten? Uitvinden waar de polen zitten, wat voor vormen er zijn, wat er wel/niet wordt aangetrokken, naald magnetiseren, etc.
+Make an inventory of where we encounter magnets. Does anybody have something with a magnet, to close a bag, or a telephone cover, whatever? It is unlikely that there is no magnet in a bare classroom with students. Then find out where are the poles, what are the shapes of the magnets, which materials are attracted and which are not, etc.
 
-=== Magnetiseren van een naald <magnetiseren-van-een-naald>
+=== Magnetizing a needle <magnetiseren-van-een-naald>
 
-Als er een magneet in de klas is, dan is er vast ook ergens een naald of een paperclip. Wrijf de magneet in dezelfde richting een aantal keren langs de tip van de naald of paperclip en probeer dan of de naald ook magnetisch is geworden.
+Once there is a magnet in the classroom, there would also be a needle or paperclip that can be magnetized. Just rub with the magnet along the tip of the needle and then try whether the needle can now also attract or be attracted to iron objects.
 
-=== Ontmagnetiseren van een naald in een vlam <ontmagnetiseren-van-een-naald-in-een-vlam>
+=== Demagnetizing a needle in a flame <ontmagnetiseren-van-een-naald-in-een-vlam>
 
-Vervolgens de gemagnetiseerde naald of paperclip in een kaarsvlam houden en laten zien dat het magnetisme verloren is gegaan.
+Put the magnetized needle or paperclip in the hottest part of a candle flame and show that it is no longer magnetic.
 
-=== Magneet in telefoonhouder <magneet-in-telefoonhouder>
+=== Magnet in mobile phone holder <magneet-in-telefoonhouder>
 
-De functie hiervan is om aan te voelen wanneer de telefoon gebruikt wordt en wanneer hij gesloten is om het scherm aan en uit te doen en zo batterij te besparen. Er zitten meer magneten in een telefoon, bijvoorbeeld in de microfoon (om geluid om te zetten in elektrische signalen) en in de speakers (om elektrische signalen om te zetten in geluid).
-
-
-=== Magnetische rem <magnetische-rem>
-
-Zo'n neodymium magneetje past toch in je broekzak? En dan een touwtje met een spijker eraan en een plaatje aluminium (of koper). Best kans dat uw kale lokaal aluminium onderdelen heeft die gemakkelijk horizontaal gezet kunnen worden, of dat een leerling voor lunch iets heeft verpakt in aluminiumfolie. Touwtje, spijker en magneetje aan de spijker vormen een slinger. Slingeren maar. Dan slingeren over het aluminium oppervlak en de slinger vertraagt en staat stil. De bewegende magneet induceert wervelstromen in het metaal die hun ontstaan tegenwerken: de magnetische rem. Laat wel even zien dat een statische magneet niet wordt aangetrokken door het aluminium. De proef is nog overtuigender wanneer er een tweede slinger zonder magneet gebruikt wordt, ter vergelijking.
+The function is to sense when the phone is used and when it is closed in order to switch the screen on and off thus preserve battery charge. There are more magnets in the phone, such as in the microphone and in the speakers to convert sound into electric signals (microphone) and the other way around (speakers).
 
 
-=== Kompas op mobiele telefoon <kompas-op-mobiele-telefoon>
+=== Magnetic brake <magnetische-rem>
 
-Laat het kompas op een mobiele telefoon zien. Leerlingen kunnen hun eigen telefoons gebruiken. Als je de telefoon draait, blijft het kompas in dezelfde richting wijzen.
+A neodymium magnet fits into your pocket, it might even get lost there as those magnets are so small. Tie a nail or paperclip to a string and attach the magnet to the nail. Let this pendulum swing above a small sheet of aluminum or copper. Good chance your bare classroom has some aluminum parts that could be turned to be horizontal. Show first that there is no attraction between the metals and the magnet when the swing is not moving. Then let the pendulum swing.  The magnet will slow down when it swings close to an aluminum or copper surface. The swinging magnet induces Eddy currents in the metal and those currents generate magnetic fields opposing their cause (Lenz Law). So we demonstrate a magnetic brake! The experiment becomes more convincing when a second pendulum with the same period is used without a magnet attached.
 
-=== Kompas <kompas>
 
-Laat met een kompas inclinatie en declinatie zien. Wat is de geografische noordpool? Wat is de magnetische noordpool? Zijn die hetzelfde of is er verschil? Gebruik een opgeblazen ballon als aardbol om deze begrippen te illustreren. Kunnen leerlingen een plek aanwijzen waar de richting van geografische en magnetische noordpool 180° verschillen? Wat gebeurt er als je een magneet in de buurt houdt?
+=== Compass on mobile phone <kompas-op-mobiele-telefoon>
+
+Show the compass on a mobile phone. Students can use their own telephones. When you turn the telephone, the arrow keeps pointing in the same direction.  
+
+=== Compass <kompas>
+
+Show inclination and declination. What is the geographic  north pole? What is the magnetic north pole? Use a blown balloon as model of the Earth or a globe if there is one within reach.  Point out the difference between the location of the magnetic and the geographic north pole. The magnetic pole is somewhere between Greenland and Canada. You could put strings on the globe or balloon to make the declination visible on the surface of the globe, one string from your location to the geographic North pole, and one from your location to the magnetic pole. The difference in direction, the declination, is the angle between the strings. *Can you point to a location on the globe for which the declination is 180 degrees? And a location for which declination is 0 degrees?* 
 
 
 

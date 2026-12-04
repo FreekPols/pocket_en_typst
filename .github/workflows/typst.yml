@@ -32,7 +32,7 @@ jobs:
           typst compile 200demos.typ public/en_version.pdf
 
       - name: Upload to GitHub Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: public
 

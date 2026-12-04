@@ -23,7 +23,7 @@ An article with 30 demonstrations with a glass of water is available from the au
 ]
 === Solid, liquid, gas <vast-vloeibaar-gas>
 
-A solid has a fixed shape. Take an object from the room or from your pocket to demonstrate. A liquid takes the shape of its container. Show this with a glass of water. Can you press the water into a smaller volume? No, that does not work. Now take an open plastic bag. What is in it? Nothing? Close the bag and try to compress. That works to some extent but something in the bag is clearly pushing back. There is something in the bag, air, a mix of gases. Like liquids, gas takes the shape of its container. One can change the shape of the plastic bag, the contents clearly adjust to the shape and is compressible to some extent. The compressibility of air can best be illustrated and measured with a syringe, Boyle's law can be verified with a syringe.
+A solid has a fixed shape. Take an object from the room or from your pocket to demonstrate. A liquid takes the shape of its container. Show this with a glass of water. Can you press the water into a smaller volume? No, that does not work. Now take an open plastic bag. What is in it? Nothing? Close the bag and try to compress. That works to some extent but something in the bag is clearly pushing back. There is something in the bag, air, a mix of gases. Like liquids, gas takes the shape of its container. One can change the shape of the plastic bag, the contents clearly adjust to the shape and is compressible to some extent. The compressibility of air can best be illustrated and measured with a syringe, Boyle's law can be investigated with a syringe.
 
 
 === Liquids and properties  <vloeistoffen-en-eigenschappen>
@@ -133,7 +133,7 @@ Two balloons connected to each other with a BIC pen and two rubber bands.
 
 === Pressure, bubbles, straws <spanning-bubbels-rietjes>
 
-At the 1998 GIREP meeting Leon Jablko (1998) presented a series of pressure experiments with straws and glasses of water. The series could be teacher demo's, or synchronized teacher and student demo's, or it could be a student lab investigation. For example, take a shorter and a longer straw, blow with slowly increasing pressure through the two straws. At a certain pressure bubbles will emerge from the short straw and not from the long straw. Deeper in the water higher pressure prevents the air bubbles from coming out. 
+At the 1998 GIREP meeting Leon Jablko (1998) presented a series of pressure experiments with straws and glasses of water. The series could be teacher demo's, or synchronized teacher and student demo's, or it could be a student lab investigation. For example, take a shorter and a longer straw, blow with slowly increasing pressure through the two straws. At a certain pressure bubbles will emerge from the short straw and not from the long straw. Deeper in the water higher pressure prevents the air bubbles from coming out, until we blow harder yet. 
 
 === Keeping a handkerchief dry under water <drooghouden-van-papier-onder-water>
 
@@ -142,7 +142,7 @@ Take a basin with water and an empty glass with a piece of paper handkerchief at
 #let body = [
   === Knitting needle through ballon <breinaald-door-opgeblazen-ballon>
 
-Blow a balloon and put a knot so it will remain blown up. Take a knitting needle and put a bit of fat at the tip. Then stick it slowly through the bottom and top of the balloon where the rubber is a bit thicker and also some fat is smeared on. Act a bit frightened as if you expect that the balloon will burst any time, but to the amazement of everybody, it does not. The rubber closes neatly around the needle (figure 9.66) and the balloon does not leak. Beware, some plastic knitting needles are not sharp enough to easily perforate the rubber.
+Blow a balloon and put a knot so it will remain blown up. Take a knitting needle and put a bit of fat at the tip. Then stick it slowly through the bottom and top of the balloon where the rubber is a bit thicker and also some fat or petroleum jelly is added. Act a bit frightened as if you expect that the balloon will burst any time, but to the amazement of everybody, it does not. The rubber closes neatly around the needle (figure 9.66) and the balloon does not leak. Beware, some plastic knitting needles are not sharp enough to easily perforate the rubber.
 
 === Transferring air bubbles under water <luchtbellen-transporteren-onder-water>
 
@@ -187,7 +187,7 @@ Take two identical bottles of water, one with a top and one without and put them
 ]
 === Atmospheric and liquid pressure, cohesion and surface tension <luchtdruk-en-waterdruk-cohesie-en-oppervlaktespanning>
 
-Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (figures 9 and 10). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. I have done it with a strainer also, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
+Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread and hold your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (@vid_13). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. I have done it with a strainer also, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -275,7 +275,7 @@ supplement: [Figure],
 ) <fig_adhesie_pas>
 ]
 
-#let body = [ Put a card from a card game or a credit card or other pass gently on the rim of an empty glass (@fig_adhesie_pas). Then position a coin on the edge of the card, the card will tilt and the coin will fall. Now fill the glass with water until the water touches the card. Put coins on the part of the card that sticks out. Two forces are competing, the weight of the coins that tries to tilt the card and the adhesion of card and water that tries to preserve the position of the card. A nice opportunity to show adhesion, forces, and torque. With some creativity and experimenting and clever calibrating one could construct a balance for measuring mass. See #link("https://www.youtube.com/watch?v=KcbFNFWEqkM")[https://www.youtube.com/watch?v=KcbFNFWEqkM]]
+#let body = [ Put a card from a card game or a credit card or other card gently on the rim of an empty glass (@fig_adhesie_pas). Then position a coin on the edge of the card, the card will tilt and the coin will fall. Now fill the glass with water until the water touches the card. Put coins on the part of the card that sticks out. Two forces are competing, the weight of the coins that tries to tilt the card and the adhesion of card and water that tries to preserve the position of the card. A nice opportunity to show adhesion, forces, and torque. With some creativity and experimenting and clever calibrating one could construct a balance for measuring mass. See #link("https://www.youtube.com/watch?v=KcbFNFWEqkM")[https://www.youtube.com/watch?v=KcbFNFWEqkM]]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
 
@@ -286,7 +286,7 @@ supplement: [Figure],
 
 #let fig = [#figure(
   image("files/munten-50543dc2fc7903f039527517a17376c5.JPG", width: 7cm),
-  caption: [ How many coins can be added to \ a glass of water without letting it overflow?
+  caption: [ How many coins can be added to \ a full glass of water without letting it overflow?
 ],
   kind: "figure",
   supplement: [Figure],
@@ -320,7 +320,7 @@ supplement: [Figure],
 #let body = [
 If you do have a very thin glass tube, then stick it into a glass of water and see the water move up ... capillarity. Otherwise, take a piece of paper and dip in one end, the water will move upward in the paper. Try different kinds of paper. With the hair of a paintbrush or human hair, the same phenomenon occurs, "capilla" is the Latin word for hair. Capillarity can be seen as a tug-of-war between adhesion and gravity  #cite(<rogers2011physics>, supplement: [p95]). Water creeps up the glass wall due to adhesion and is pulled down by gravity. In very thin tubes the gravitational pull on the water creeping up the wall is smaller compared to adhesion than in wider tubes. Adhesion scales with surface area and gravity with volume. Capillary tubes have a large surface area compared to their volume.
 
-You can also create a wedge using two small glass plates, held together by a rubber band, with an object—such as a matchstick—placed between them on one side. Stand this wedge on its edge in a shallow layer of water. The water will creep upward along the narrow gap. The height to which the water rises depends on the distance between the plates.
+You can also create a wedge using two small glass plates (cover glasses for a microscope), held together by a rubber band, with an object—such as a matchstick—placed between them on one side. Stand this wedge on its edge in a shallow layer of water. The water will creep upward along the narrow gap. The height to which the water rises depends on the distance between the plates.
 ]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
@@ -340,7 +340,7 @@ There are objects which normally sink in water but can float if positioned caref
 
 === Surface tension 2 <oppervlaktespanning-2>
 
-In the previous experiment add some soap to the water, for example from a bottle of soap, or get a student to get some from the restrooms.What will happen?
+In the previous experiment add some soap to the water, for example from a bottle of soap, or get a student to get some from the restrooms. What will happen?
 
 === Marangoni effect <marangoni-effect>
 

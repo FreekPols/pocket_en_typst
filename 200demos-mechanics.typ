@@ -23,12 +23,12 @@ There are of course a lot of large demonstrations and practicals that you can do
 ]
 
 #let body = [
-=== Newton's First Law with a glass of water <met-een-glas-water>
+=== Newton's first law with a glass of water <met-een-glas-water>
 Take a glass of water (or another object, breakable objects are preferred) and put it on top of a dry A4 sheet of paper. Pull the paper slowly with a constant velocity to the edge of the table. Then suddenly give a yank. The glass stops. What students feared, does not happen, unless the teacher is clumsy or the bottom of the glass was wet. The glass of water resists the sudden acceleration .... *inertia*! Inertia in essence is resistance to acceleration! One could continue by showing a YouTube video of the famous table cloth demo. Even better, try that yourself. It does need practice and is  beyond a simple pocket demo.
 
 #image("files/qrcode_fjGiXL4z_MY-425b74f55bccbc4ffc5c0d8dfe250d10.svg", width: 55%)]
 
-#let fig = [#figure(image("files/0c8d874cd9a586748a48f2f08791ad74.jpeg", width: 90%),
+#let fig = [#figure(image("files/0c8d874cd9a586748a48f2f08791ad74.jpeg", width: 96%),
   caption: [Make the demo spectacular by pulling hard only when the cup is near the end of the table.],
   kind: "figure",
   supplement: [Figure],
@@ -41,7 +41,7 @@ Take a glass of water (or another object, breakable objects are preferred) and p
 
 === Acceleration and inertia of water <versnelling-en-traagheid-van-water-1>
 
-Just like in the previous experiment, pull a glass or better a transparent rectangular container with water on top of an A4 slowly across the table with constant velocity. The water surface remains horizontal. Now accelerate a little, the water will remain behind and the water surface will slant The angle of the water surface is an indication of the magnitude of the acceleration. However, within a second the effect will be disturbed by waves in a small container.
+Just like in the previous experiment, pull a glass or better a transparent rectangular container with water on top of an A4 slowly across the table with constant velocity. The water surface remains horizontal. Now accelerate a little, the water will remain behind and the water surface will slant. The angle of the water surface is an indication of the magnitude of the acceleration. However, within a second the effect will be disturbed by waves in a small container.
 
 === Deceleration and inertia of water<versnelling-vertraging-en-traagheid-van-water-2>
 
@@ -119,12 +119,9 @@ A well known demo in which the knife goes deeper into the apple when you hit the
 
 === Finding the center of mass <zwaartepunt-vinden>
 
-#let fig = [#figure(
-image("files/qrcode_RYFsPy8mUbI-a47014a080d52dd06e777b7a106e080e.svg", width: 3cm) ,
-) 
-]
+#let fig = [#figure(image("files/qrcode_RYFsPy8mUbI-a47014a080d52dd06e777b7a106e080e.svg", width: 3cm, height: 2.8cm))]
 
-#let body = [Take a 1 m ruler or broom stick, or whatever. Balance it horizontally on your two index fingers wide apart. (@vid_8). Then move the index fingers towards each other. Without any control of the teacher, (s)he could even be blind folded, at any time only one index finger moves, and then the other, they alternate while all the teacher does is moving the hands towards each other. Eventually the fingers meet right under the center of mass of the ruler or stick. The experiment could easily be repeated with the students. They probably have a ruler in their bags or another appropriate object. The explanation: when one finger moves in the direction of the center of mass, an increasing part of the weight of the stick rests on that finger. The friction on the moving finger increases while it decreases on the other finger. Then that finger starts moving and so they alternate until both fingers end up in the center of mass. 
+#let body = [Take a 1 m ruler or broom stick, or whatever. Balance it horizontally on your two index fingers wide apart, @vid_8). Then move the index fingers towards each other. Without any control of the teacher, (s)he could even be blind folded, at any time only one index finger moves, and then the other, they alternate while all the teacher does is moving the hands towards each other. Eventually the fingers meet right under the center of mass of the ruler or stick. The experiment could easily be repeated with the students. They probably have a ruler in their bags or another appropriate object. The explanation: when one finger moves in the direction of the center of mass, an increasing part of the weight of the stick rests on that finger. The friction on the moving finger increases while it decreases on the other finger. Then that finger starts moving and so they alternate until both fingers end up in the center of mass. 
 
 #cite(<ehrlich1994ruler>, form: "prose") described 34 experiments with rulers, both qualitative and quantitative experiments and varying in level from primary to higher education. ]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
@@ -140,9 +137,11 @@ image("files/qrcode_RYFsPy8mUbI-a47014a080d52dd06e777b7a106e080e.svg", width: 3c
 
 ===  Let your students feel the center of mass! <laat-je-leerlingen-het-voelen>
 
-- First show with a stick or a ruler or a meter stick or even a broom stick what is the center of mass. Put the stick on the table, pull it slowly outwards over the edge. At a certain point it will start to tip over. If you support the stick at that point with your finger, the two sides will balance. That is the center of mass, it is as if all the mass is concentrated there. Human bodies also have a center of mass.  
-- Stand up all of you. Lean forward. What do you feel? Cramp in your toes? Lean more forward yet, eventually you will have to take a step forward in order not to fall. The center of mass of our body is somewhere in the belly. If that center of mass goes over the toes, then we have to take this step forward to prevent tipping over. Could you lean forward more if you were standing on skies? Yes, your skies are longer toes! Stand up again, lift your leg up (forward), your shoulders will go backward to balance, so that the center of mass is still above your feet. Lift your right leg sideways, now your shoulders will move in opposite direction. Sink through your knees, your brain already knows how to compensate, some parts of the body go forward, some parts go backward.  
-- Every time your brain knows automatically how to compensate, that is built-in physics! A longer series of demo's on center of mass along with some spectacular powerpoint pictures is available from the author. See also #cite(<Berg2007>, form: "prose") and #cite(<showdefysica2>, form: "prose", supplement: [p.200]).
+First show with a stick or a ruler or a meter stick or even a broom stick what is the center of mass. Put the stick on the table, pull it slowly outwards over the edge. At a certain point it will start to tip over. If you support the stick at that point with your finger, the two sides will balance. That is the center of mass, it is as if all the mass is concentrated there. Human bodies also have a center of mass.  
+#set quote(block: true)
+#quote()[Stand up all of you. Lean forward. What do you feel? Cramp in your toes? Lean more forward yet, eventually you will have to take a step forward in order not to fall. The center of mass of our body is somewhere in the belly. If that center of mass goes over the toes, then we have to take this step forward to prevent tipping over. Could you lean forward more if you were standing on skies? Yes, your skies are longer toes! Stand up again, lift your leg up (forward), your shoulders will go backward to balance, so that the center of mass is still above your feet. Lift your right leg sideways, now your shoulders will move in opposite direction. Sink through your knees, your brain already knows how to compensate, some parts of the body go forward, some parts go backward.]
+
+Every time your brain knows automatically how to compensate, that is built-in physics! A longer series of demo's on center of mass along with some spectacular powerpoint pictures is available from the author. See also #cite(<Berg2007>, form: "prose") and #cite(<showdefysica2>, form: "prose", supplement: [p.200]).
 
 === Can students pick up money from their toes without falling? <leerlingen-geld-op-laten-pakken-van-hun-tenen-zonder-te-vallen>
 
@@ -173,7 +172,7 @@ Take two students of unequal size next to each other facing the other students i
 
 Borrow a hammer and a stick and some rope or rubber bands and make the set-up of @fig_david. Teacher education student David from UTwente constructed and explained it perfectly. Can students point out the location of the center of mass?
 
-=== Rotatie, zwaartepunt, stabiliteit <rotatie-zwaartepunt-stabiliteit>
+=== Rotation, center of mass and stability <rotatie-zwaartepunt-stabiliteit>
 
 Tilt a chair, tilt it more, there is a point where the chair will tip over. Take a simpler object, a book or a piece of wood. Try to link the position of the center of mass to the point where the book or block of wood will tip over. Take any other object in the room. When picking up a chair in front of them, boys tip over more easily than girls as their center of mass tends to be higher in the body. Instructions can be found in  #cite(<Liem1987>, form: "prose",supplement: [p326]) and #cite(<showdefysica3>, form: "prose", supplement: [p.90]).
 
@@ -204,7 +203,7 @@ Tilt a chair, tilt it more, there is a point where the chair will tip over. Take
 
 ===  Static and kinetic friction with stick and scarf <verschil-tussen-statische-en-kinetische-wrijving-1>
 
-Take a meterstick, or pvc tube, or any other rod such as the end of a broom. Keep it horizontal and hang over it a piece of cloth (towel, hand kerchief, scarf) such that one end is much longer than the other end but it does not move because of static friction (friction when at rest). Then slowly tilt the rod downward a bit until the cloth starts moving. It will then not just move downward, but also sideways. Friction has now become kinetic (friction when moving) and kinetic friction is smaller than static friction thus insufficient to prevent sliding sideways (source: Ineke Frederik, Dutch physics teacher educator).
+Take a meterstick, or pvc tube, or any other rod such as the end of a broom. Keep it horizontal and hang a piece of cloth (towel, hand kerchief, scarf) over it such that one end is much longer than the other end. Make sure it does not move; static friction (friction when at rest). Then slowly tilt the rod downward a bit until the cloth starts moving. It will then not just move downward, but also sideways. Friction has now become kinetic (friction when moving) and kinetic friction is smaller than static friction thus insufficient to prevent sliding sideways (source: Ineke Frederik, Dutch physics teacher educator).
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -257,7 +256,7 @@ Friction depends on the number of sheets.
 #pagebreak()
 === With books interleaved <met-boeken>
 
-When students really need a time-out, let them then interleave the pages of two books. The books cannot be pulled apart. Well-known is of course the ideal version of this experiment where two traditional telephone directories are interleaved and handles are attached to the books. Two strong people cannot pull them apart, that is not a pocket demo anymore, but it would fit in 2 minutes if the teacher shows a YouTube version.
+When students really need a time-out, let them interleave the pages of two books. The books cannot be pulled apart. Well-known is of course the ideal version of this experiment where two traditional telephone directories are interleaved and handles are attached to the books. Two strong people cannot pull them apart, that is not a pocket demo anymore, but it would fit in 2 minutes if the teacher shows a YouTube version.
 
 === Friction and normal force <wrijving-en-normaalkracht>
 

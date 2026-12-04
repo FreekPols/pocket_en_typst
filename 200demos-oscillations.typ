@@ -80,7 +80,7 @@ Take a rubber band, stretch it a little, make it vibrate and walk around the cla
 )[
 == Resonance <resonantie>
 ]
-=== Wth a pendulum <met-een-slinger>
+=== With a pendulum <met-een-slinger>
 
 Make a pendulum with an object tied to a string. You could even take a computer mouse suspended from its USB cable. Let it swing. Give it a little push every time it reaches one of its two maxima. Resonance between push and pendulum! Or provide the little push after every two swings, or three swings, also that will be resonance which results in increasing the amplitude. Of course, a father or mother can do the same thing with a child on a swing.
 
@@ -109,11 +109,11 @@ Take a (hair) elastic band and attach an object (a mass) to it. Now, move your h
 ]
 === Visualizing a wave with students <een-golf-visualiseren-met-leerlingen>
 
-Get 8 students up front each at arm's length from each other. Demonstrate a longitudinal wave by having one student at one end take a step towards his/her neighbor and back, then the next one, etc. A compression propagates accompanied by a rarefaction. Similarly for a rarefaction. Unfortunately, this sometimes takes a little practice. So it could take 5 minutes rather than the 2 for most demo's in this book. The slinky might be better, but if you forgot to bring it or if the heating of the room is insufficient and your students are a bit cold, or if the heating is too much and they are sleepy\.... Of course, this way one could also simulate a transverse wave by having students in the line-up step forward or backward out of line. If all of them hold hands, they would even feel the force driving them back to equilibrium. In this activity students have to think back and forth between different representations of a wave and that is useful.
+Get 8 students to line up at the front facing the class and at arm's length from each other. Demonstrate a longitudinal wave by having one student at one end take a step towards his/her neighbor and back, then the next one, etc. A compression propagates accompanied by a rarefaction. Similarly for a rarefaction. Unfortunately, this sometimes takes a little practice. So it could take 5 minutes rather than the 2 for most demo's in this book. The slinky might be better, but if you forgot to bring it or if the heating of the room is insufficient and your students are a bit cold, or if the heating is too much and they are sleepy\.... Of course, this way one could also simulate a transverse wave by having students in the line-up step forward or backward out of the line. If all of them hold hands, they would even feel the force driving them back to equilibrium. In this activity students have to think back and forth between different representations of a wave and that supports learning.
 
 === Visualization with an overhead projector <visualisatie-met-overheadprojector>
 
-If there happens to be an OHP in the room and a glass of water or Petri dish, then many demo's on waves are possible: circular waves, reflections, or even interference by using two fingers or pencils as sources. And if there is a beamer, there are many nice video's and simulations of wave phenomena.
+If there happens to be an OHP in the room and a glass of water or Petri dish, then many demo's on waves are possible: circular waves, reflections, or even interference by using two fingers or pencils as sources. Otherwise, if there is a beamer, there are many nice video's and simulations of wave phenomena.
 
 === Interference and Moiré patterns <zwevingen-moir-patronen>
 These happen when two waves or patterns interfere. For example, two combs on top of each other which have slightly different spacing between the teeth. There are spots where the spaces in between coincide (constructive interference) and spots where the tooth of one comb coincides with the space of the other (destructive interference). When you put two combs at an angle with each other (@fig_haircombs a & b), you get nice patterns. Just borrow combs from the students. The same with lace or transparent curtains and other textiles. This also reminds us of beats for sound waves in which sounds are sometimes in phase and sometimes in opposite phase and this gives variations in the sound intensity.

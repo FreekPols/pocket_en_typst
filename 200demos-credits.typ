@@ -42,8 +42,8 @@ image("files/auth_Freek-ee4cfa2db6b0b632f2f9c4ac94d142d1.jpg", width: 3cm) ,
 ) 
 ]
 
-#let body = [*Freek Pols* (1986) worked for 10 years as a physics teacher. Since 2019, he has been working as a laboratory coordinator in the Technical Physics program at TU Delft. In 2023, he obtained his PhD on laboratory education, specifically on teaching scientific research. He is currently a university lecturer in the Department of Science & Engineering Education. His research continues to focus on the development of experimental physics education, but now with a focus on university level.
-]
+#let body = [*Freek Pols* (1986) worked for 10 years as a physics teacher. Since 2019, he has been working as a laboratory coordinator in the Applied Physics program at Delft University of Technology (TU Delft). In 2023, he obtained his PhD on laboratory education, specifically on teaching scientific inquiry. He is currently an assistant professor in the Department of Science & Engineering Education. His research continues to focus on the development of experimental physics education. He is an active proponent of open education and contributes to the development of open educational resources for physics education, including software that enables the publication of teaching resources.]
+
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 

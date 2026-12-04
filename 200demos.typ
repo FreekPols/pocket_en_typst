@@ -4,7 +4,7 @@
 #show: thesis_template.with(
   title: "Pocketdemos",
 
-  subtitle: "200+ demos with daily materials",
+  subtitle: "200+ demos with everyday materials",
 
   authors: (
     "Ed van den Berg & Freek Pols"

@@ -26,19 +26,19 @@ That is a trivial question, especially for readers of this book. Besides the fac
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-#h(1em) Another example is the following. When discussing friction, we let students feel the friction by pushing against a stack of books on their own desk (@stapelboeken). They feel that the friction force ($F = mu m g$) is proportional to the mass, the more books in the stack, the greater the friction with the desk surface. You can thus make that formula tangible in the demonstration. We connect a sensory impression (image) or an experience (episode) in the memory to the formula: In the case of torque, for example, we hold a bag of books with our arm vertically along our body and then hang it from a horizontally extended arm. On the stretched arm you then feel the torque and its proportionality with the length of the arm ($M$ = arm $times$ force = $r times F$), see @fig_gesterkt_arm.
+#h(1em) Another example is the following. When discussing friction, we let students feel friction by pushing against a stack of books on their own desk (@stapelboeken). They feel that the friction force ($F = mu m g$) is proportional to the mass, the more books in the stack, the greater the friction with the desk surface. You can thus make that formula tangible in the demonstration. We connect a sensory impression (image) or an experience (episode) in the memory to the formula. For example, in the case of torque we hold a bag of books with our arm vertically along our body and then hang it from a horizontally extended arm. On the stretched arm you then feel the torque and its proportionality with the length of the arm ($M$ = arm $times$ force = $r times F$), see @fig_gesterkt_arm.
 
 #figure(
   image("files/stapelboeken.png",width: 80%),
-  caption: [Friction force, more books, greater mass so more friction. You _feel_ the formula $F = mu m g$ when you push the stack in comparison with that one book.],
+  caption: [Friction force, more books, more mass so more friction. You *feel* the formula $F = mu m g$ when you push the stack in comparison with that one book.],
   kind: "figure",
   supplement: [Figure],
 ) <stapelboeken>
 
 #v(1em)
-Many of these kinds of demonstrations take only 2 minutes and require little or no preparation, but they have great added value for understanding. *By far most of the demonstrations described here are of this type, just in two minutes pasting images and episodes with science concepts and textbook texts.*
+Many of these kinds of demonstrations take only two minutes and require little or no preparation, but they have great added value for understanding. _By far most of the demonstrations described here are of this type, just in two minutes pasting images and episodes with science concepts and textbook texts._
 
-To further develop the images, teaching-learning techniques such as back-and-forth thinking, Predict-Explain-Observe-Explain (PEOE) demonstrations, and concept cartoons can be used.
+To further develop _images_, teaching-learning techniques such as back-and-forth thinking, Predict-Explain-Observe-Explain (PEOE) demonstrations, and concept cartoons can be used.
 
 #box(
   width: 100%,
@@ -48,10 +48,12 @@ To further develop the images, teaching-learning techniques such as back-and-for
 )[
 == Thinking back-and-forth <heen-en-weer-denken>
 ]
+The essence of natural science is thinking back-and-forth between phenomena and theory and models for describing and explaining those phenomena. In his lecture series on the candle, Faraday (1860) beautifully shows how this back-and-forth process can be used in teaching. 
+#set quote(block: true)
+#quote()[We see a burning candle (the phenomenon). What is actually burning? Solid candle wax? Try to light it, it doesn't work. Liquid candle wax? Hold the burning candle upside down, the flame goes out because the liquid candle wax flows over it. What is the purpose of the wick then? It is lit, causing the candle wax to melt and evaporate, and the evaporated candle wax can burn and burns a few millimeters away from the liquid candle wax. ]
+And so the process goes back and forth from observations to theory and reflection and then with new questions back to the phenomenon. In this way, knowledge is constructed iteratively.
 
-The essence of natural science is thinking back and forth between phenomena and theory and models for describing and explaining those phenomena. In his lecture series on the candle, Faraday (1860) beautifully shows how this back-and-forth process can be used in teaching. We see a burning candle (the phenomenon). What is actually burning? Solid candle wax? Try to light it, it doesn't work. Liquid candle wax? Hold the burning candle upside down, the flame goes out because the liquid candle wax flows over it. What is the purpose of the wick then? It is lit, causing the candle wax to melt and evaporate, and the evaporated candle wax can burn and burns a few millimeters away from the liquid candle wax. And so the process goes back and forth from observations to theory and reflection and then with new questions back to the phenomenon. In this way, knowledge is constructed iteratively.
-
-Generally, we can say that in the natural sciences there are two worlds, a World of Phenomena and a World of Ideas (concepts, theories, models). On the left (@tweewerelden) is a _World of Phenomena_ where we observe, measure, and conduct experiments. On the right is a _World of Ideas_ where we describe phenomena and reason with concepts and models to explain and predict the phenomena. The connections between the two worlds are the processes of explaining, concluding, formulating questions, designing experiments, and predicting outcomes.
+Generally, we can say that in the natural sciences there are two worlds, a World of Phenomena and a World of Ideas (concepts, theories, models). As seen in @tweewerelden, n the left is a _World of Phenomena_ where we observe, measure, and conduct experiments. On the right is a _World of Ideas_ where we describe phenomena and reason with concepts and models to explain and predict the phenomena. The connections between the two worlds are the processes of explaining, concluding, formulating questions, designing experiments, and predicting outcomes.
 
 #figure(
   image("files/tweewerelden.png", width: 100%),
@@ -62,7 +64,7 @@ Generally, we can say that in the natural sciences there are two worlds, a World
 
 
 #v(1em)
-In explaining and concluding, we go from the World of Phenomena to the World of Ideas/Theory/Models. In formulating questions, designing experiments, and predicting results, we go from the World of Ideas to the World of Phenomena. Finally, the results of this back-and-forth process go via conference contributions and publications to the World of Scientists where validation takes place, followed by new impulses for the back-and-forth process.
+In explaining and concluding, we go from the _World of Phenomena_ to the _World of Ideas/Theory/Models_. In formulating questions, designing experiments, and predicting results, we go from the _World of Ideas_ to the _World of Phenomena_. Finally, the results of this back-and-forth process go via conference contributions and publications to the _World of Scientists_ where validation takes place, followed by new impulses for the back-and-forth process.
 
 #show table.cell: set text(size: 10pt)
 #show table.cell: set par(leading: 0.6em)
@@ -75,18 +77,14 @@ In explaining and concluding, we go from the World of Phenomena to the World of 
     [*World of Phenomena*], [*World of Ideas*],
   ),
   
-[We see a burning candle],	
-[What burns, solid candle wax?],
-[Try to light solid candle wax, it doesn't burn.],
-[Why not? Or is it only the liquid candle wax?],
-[Turn the candle over and the liquid candle wax drips along the wick and extinguishes the flame.],
-[What then? And what is the function of the wick? Would the liquid candle wax capillary rise in the wick and vaporize and then ignite?],
-[Extinguish the candle, hold a burning match near it, the flame jumps to the candle! It can even happen from a few centimeters away.],
-[It seems indeed that the still present candle vapor ignites. If you wait too long, the vapor is already condensed and it doesn't work.]
+[We see a burning candle], [What burns, solid candle wax?],
+[Try to light solid candle wax, it doesn't burn.], [Why not? Or is it only the liquid candle wax?],
+[Turn the candle upside down and the liquid candle wax drips along the wick and extinguishes the flame.], [What then? And what is the function of the wick? Would the liquid candle wax capillary rise in the wick and vaporize and then ignite?],
+[Extinguish the candle, hold a burning match near it, the flame jumps to the candle! It can even happen from a few centimeters away.], [It seems indeed that the still present candle vapor ignites. If you wait too long, the vapor is already condensed and it doesn't work.]
 
 )
 
-Thinking back-and-forth can be made visible through a table, for example for the burning candle. It is useful to do this occasionally during demonstration preparation. This forces the teacher to think more explicitly (for students) back-and-forth.
+Thinking back-and-forth can be made visible using a table presenting both worlds. See the table for the burning candle as an example. It is useful to do this occasionally during demonstration preparation. This forces the teacher to think more explicitly (for students) back-and-forth.
 
 #pagebreak()
 
@@ -99,11 +97,11 @@ Thinking back-and-forth can be made visible through a table, for example for the
 == Predict-Explain-Observe-Explain (PEOE) <POE> 
 ]
 
-Pupils have a lot of prior knowledge based on experience with everyday phenomena and previous learning in school. It is important to always connect new knowledge with that prior knowledge. With demonstrations, this can be done by asking for predictions: what do you think we will see or measure and why do you think that (justification)? Ask students to first write down the prediction individually, or discuss it briefly with a partner. You want to activate the prior knowledge of *all* students, not just the student who answers a class question.
+Students have a lot of prior knowledge based on experience with everyday phenomena and previous learning in school. It is important to always connect new knowledge with that prior knowledge. With demonstrations, this can be done by asking for predictions: what do you think we will see or measure and why do you think that (justification)? Ask students to first write down the prediction individually, or discuss it briefly with a partner. You want to activate the prior knowledge of _all_ students, not just the student who answers a class question.
 
 There are many phenomena where students have incorrect prior knowledge that they are quite sure of. Take, for example, the idea that heavy things fall faster than light ones - obviously incorrect in cases where air resistance does not play a role. Our intuition is often off... then it is doubly important to predict and make students aware of their tendency to predict incorrectly.
 
-Individually formulating expectations/predictions on paper and with justification can be done very quickly. A suitable concept cartoon (see #link(<concept-cartoons>)[paragraph 3.3]) can lower the threshold for prediction and speed up the class process. First, neutrally inventory student ideas and then do the demo. All students observe the result of the demonstration and engage in explaining the difference between prediction and observation.
+Individually formulating expectations/predictions on paper and with justification can be done very quickly. A suitable concept cartoon (see #link(<concept-cartoons>)[paragraph 3.3]) can lower the threshold for prediction and speed up the class process. First, collect student ideas without judgment and then do the demo. All students observe the result of the demonstration and engage in explaining the difference between prediction and observation.
 
 Predicting is only useful if students actually have prior knowledge of the phenomenon and can predict meaningfully. If you just want to amaze them with something or show them something new, then predicting may not be meaningful.
 
@@ -145,7 +143,7 @@ Steps in the PEOE approach are illustrated in #link(<tabel_PEOE>)[the table belo
 
 For most PEOEs, you are finished by step 7, but in the case of many falling objects, you must also examine the role of air friction, as indicated in step 8.
 
-Only when students are truly aware of their own expectations or predictions will they pay closer attention to the experiment itself—driven by an intrinsic motivation to discover whether their answer or idea is correct. Writing down a prediction, along with the reasoning behind it, fosters greater engagement than simply asking a question to the class and receiving an answer from one bright student. Furthermore, this process provides insight into students' existing conceptions and reveals that there are differing perspectives on a given phenomenon; it highlights conflicting predictions and a variety of ideas about how that phenomenon works. 
+Only when students are truly aware of their own expectations or predictions will they pay closer attention to the experiment itself - driven by an intrinsic motivation to discover whether their answer or idea is correct. Writing down a prediction, along with the reasoning behind it, fosters greater engagement than simply asking a question to the class and receiving an answer from one bright student. Furthermore, this process provides insight into students' existing conceptions and reveals that there are differing perspectives on a given phenomenon; it highlights conflicting predictions and a variety of ideas about how that phenomenon works. 
 
 Mitchell provides in #cite(<Baird1992LearningFT>, form: "prose", supplement: [p231]) the following advice on the basis of his extensive P(E)OE practical experience:
 // #set enum(numbering: "a)")
@@ -154,7 +152,7 @@ Mitchell provides in #cite(<Baird1992LearningFT>, form: "prose", supplement: [p2
 +	A brief interpretive discussion following the prediction and preceding the observation—in which the various predictions are explained and discussed—often works well..
 +	At the end of the PEOE, emphasize that incorrect predictions are often quite understandable—or even “logical”—and that they are very useful in the learning process.
  
-See #cite(<White1992>, form: "prose") for a full description of the pedagogical approach, or search on “POE physics demonstrations” to find more examples. #cite(<Liem1987>, form: "prose") _Invitations to Science Inquiry_ includes over 400 demonstrations with results that may come as a surprise to students.
+See #cite(<White1992>, form: "prose") for a full description of the pedagogical approach, or search on “POE physics demonstrations” to find more examples. Liem's (#cite(<Liem1987>, form: "year")) _Invitations to Science Inquiry_ includes over 400 demonstrations with results that may come as a surprise to students.
 
 #box(
   width: 100%,

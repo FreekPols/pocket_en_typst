@@ -18,15 +18,15 @@ Role-plays work well in simulating the motion of Earth, Moon, Sun, and stars. Yo
   inset: 5pt,
   radius: 1pt,
 )[
-  == Around the Earth
+  == Movements in the solar system
 ]
 === Visualizing revolution and rotation of the Earth <baan-en-rotatie-van-de-aarde-visualiseren>
 
-The teacher becomes the Sun; a student is the Earth. The student "revolves" around the teacher while rotating once per 24 hours. Do not let the student rotate 365 times ....
+The teacher becomes the Sun; a student is the Earth. The student "revolves" around the teacher while rotating once per 24 hours. Do not let the student rotate 365 times .... Emphasize that the Earth orbit is almost a circle, there is only 3.5% variation in Earth - Sun distance.
 
 === Visualizing rotation of the Sun <rotatie-van-de-zon-visualiseren>
 
-While the Earth revolves around the Sun (one revolution per year), the Sun (teacher) is rotating a little also ... 12x per year or so. We know this from the "movement" of Sunspots. Somehow the Sun's rotation at the equator is faster than near the poles, the equator rotates in 25,67 days while at 75 degrees latitude it takes 33,40 days to go around. There are different definitions of rotation period resulting in different numerical values, see Wikipedia. So a teacher's rotation is different from a rotating Sun.
+While the Earth revolves around the Sun (one revolution per year), the Sun (teacher) is rotating a little also ... 12x per year or so. We know this from the "movement" of Sunspots. Somehow the Sun's rotation at the equator is faster than near the poles, the equator rotates in 25,67 days while at 75 degrees latitude it takes 33,40 days to go around. There are different definitions of rotation period resulting in different numerical values, see Wikipedia, but there is no explanation yet for the faster rotation at the Sun's equator. So a teacher's rotation in the roleplay is different from a rotating Sun.
 
 === Visualizing movement of Moon <beweging-van-de-maan-visualiseren>
 
@@ -68,7 +68,7 @@ The head of the teacher becomes the Sun. A balloon becomes the Earth. With a mar
 
 
 === Siderial versus synodical month <siderische-versus-synodische-maand>
-With the same balloon you can explain the difference between a sidereal (with respect to the stars) and synodic (with respect to the sun) month. Write an M on the side of the Moon that is facing Earth and Z on the side that is facing the sun when the Moon is between Earth and Sun. The teacher (Earth) walks around the table (Sun) with the balloon and just like in the previous demo, the letter M remains facing Earth. A student in the far corner of the classroom is Star. To rotate 360 degrees, the Moon needs 27 days and almost 8 hours, that is with respect to Star (or stars). But then M is not yet exactly opposite the Sun because Earth has meanwhile traveled a bit along a circle (or better ellipse). The Moon still has to travel a bit more and needs a total of 29 days and almost 13 hours to reach the same orientation with respect to the Sun again, i.e. Z exactly opposite Sun. Show this also in a top view of the orbit in a drawing on the board. Thinking back and forth between different representations strengthens understanding.
+With the same balloon you can explain the difference between a sidereal (with respect to the stars) and synodic (with respect to the sun) month. Write an M on the side of the Moon that is facing Earth and Z on the side that is facing the sun when the Moon is between Earth and Sun. The teacher (Earth) walks around the table (Sun) with the balloon and just like in the previous demo, the letter M remains facing Earth. A student in the far corner of the classroom is Star. To complete a 360 degrees orbit, the Moon needs 27 days and almost 8 hours, that is with respect to Star (or stars). But then M is not yet exactly opposite the Sun because Earth-Moon system has meanwhile traveled a bit along an almost circle. The Moon still has to travel a bit more and needs a total of 29 days and almost 13 hours to reach the same orientation with respect to the Sun again, i.e. Z exactly opposite Sun. Show this also in a top view of the orbit in a drawing on the board. Thinking back and forth between different representations strengthens understanding.
 
 #pagebreak()
 #box(
@@ -95,7 +95,7 @@ Making Parallax visible. Drawing by Renante Embalzado
 
 === Apparent movement of the stars throughout the year <schijnbare-beweging-van-sterren-in-de-loop-van-het-jaar>
 
-The same arrangement can be used to show the apparent motion of the stars throughout the year. While the Earth revolves, the view of the class (the nearby stars) changes a bit.
+The same arrangement can be used to show the apparent motion of the stars throughout the year. While the Earth revolves, the Earth's view of the class (the nearby stars) changes a bit.
 
 === Comet <komeet>
 

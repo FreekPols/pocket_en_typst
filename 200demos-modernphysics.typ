@@ -7,7 +7,7 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Moderne natuurkunde
+= Modern physics
 ]]
 
 
@@ -21,26 +21,27 @@
 ==  Quantum
 ]
 
-=== Vlammen en kleuren <vlammen-en-kleuren>
+=== Flames and colors <vlammen-en-kleuren>
 
-Bekijk een kaars, welke kleuren zie je in de vlam? Probeer wat alcohol. Welke kleur is de vlam nu? Voeg wat zout toe aan de alcohol. Welke kleur zie je nu (meer oranje en beter zichtbaar, natrium!)? Alle elementen hebben hun eigen spectraallijnen, natrium heeft de beroemde gele/oranje lijnen. Heb je andere zouten beschikbaar? Google naar "vlammen kleuren" voor veel voorbeelden.
+Try a candle, what colors do you see? Try some alcohol, since the pandemic quite abundant. What color is the flame? Now add some salt to the alcohol. What color do you see now (more orange and better visible, sodium!). All elements have their own spectral lines, Sodium has the famous yellow/orang lines. Some other salts available? Just search on “flame colors” to get many examples.  
 
-=== Massagetallen van de elementen <massagetallen-van-de-elementen>
+=== Mass numbers of the elements <massagetallen-van-de-elementen>
 
-Het feit dat massa getallen geen hele getallen zijn, is moeilijk te begrijpen voor leerlingen. Dit is het resultaat van isotopen en van massatekort vanwege bindingsenergie. Zet 4 leerlingen afzonderlijk voor de klas en 1 paar. Dat zijn dan 4 waterstofkernen en 1 deuteriumkern die dus uit twee deeltjes bestaat. Als je hieruit de gemiddelde massa van een H-kern zou bepalen krijg je 6 / 5 = 1,2. Het werkelijke massagetal is 1,008 waaruit we concluderen dat minder dan 1 op 100 H-kernen een Deuteriumkern is. Natuurlijk is er ook nog de bindingsenergie $E = m c^2$, maar dat is een kleiner effect dan het voorkomen van isotopen.
+The fact that mass numbers of elements are not integers is difficult to understand. The non-integer mass numbers are a result of averaging masses of isotopes and mass deficits due to bonding. Get some students up front, for example, 4 single students (4 protons) and one pair (a deuterium nucleus consisting of a proton and a neutron). If indeed one out of 5 Hydrogen atoms would be Deuterium, then the mass number would be 6/5 = 1.2. However, the mass number is about 1.008 showing that less than 1 in 100 Hydrogen atoms is Deuterium and the rest single protons. Atomic mass is an average of the masses of many atoms of a single element including the naturally occurring isotopes.
 
 
-=== Golf-deeltje dualiteit <golf-deeltje-dualiteit>
+=== Wave-particle duality <golf-deeltje-dualiteit>
 
-Voor leerlingen is dit niet bijzonder, tenzij je eerst de essentie van golf versus deeltjes laat zien, en dat is eenvoudig. Neem een glas water, of een teiltje of wasbak. Laat er wat in vallen en je hebt een golf. Het gehele oppervlak golft. Golven verspreiden zich in de ruimte. Of sla op de tafel, het is in de hele klas te horen, de geluidsgolf is overal. Neem nu een hagelslagkorrel, of steentje, of een munt, of een stukje krijt. Het heeft vaste afmetingen, het verspreidt zich niet. Het is fixed in space! Dat is het verschil tussen golf en deeltje. De één (golf) verspreidt zich over de gehele ruimte en je kunt dus niet aangeven waar die is, nou ja, overal. De ander (deeltje) is begrensd in de ruimte, je vindt het op een bepaalde plek en niet overal. En daarom is er dus die tegenstelling tussen golf en deeltje. Hierna kan je doorgaan met dualiteit.
+For students, this might not seem remarkable—unless you first demonstrate the essence of a wave versus a particle, which is quite simple. Take a glass of water, or a basin or sink; drop something into it, and you create a wave. The entire surface ripples. Waves spread out through space. Or, strike a table—the sound can be heard throughout the entire classroom; the sound wave is everywhere. Now, consider a single grain of sprinkles, a small stone, a coin, or a piece of chalk. It has fixed dimensions; it does not spread out. It is fixed in space! That is the difference between a wave and a particle. One (the wave) spreads throughout the entire space—you cannot pinpoint its exact location, because, well, it is everywhere. The other (the particle) is confined to a specific region of space; you find it in one particular place, not everywhere. This is the origin of the contrast between a wave and a particle. From here, you can proceed to the concept of duality.
 
-=== Dubbele spleet, rollenspel van hoe het NIET werkt <dubbele-spleet-rollenspel-van-hoe-het-niet-werkt>
+=== Double slit, role play of how it is NOT <dubbele-spleet-rollenspel-van-hoe-het-niet-werkt>
 
-Stel je voor dat je microscopische kogels door een dubbele spleet schiet. Dit kan je simuleren in een rollenspel. Maak met tafels twee dunne spleten en gebruik de muur van het lokaal als scherm. Stuur de leerlingen door de spleten, ze mogen alleen in rechte lijnen lopen dus ze eindigen in twee groepjes op het scherm. Ze vormen zo een beeld van de spleten. Als je ze een voor een stuurt bouwt dit beeld langzaam op, dat is wat je verwacht met deeltjes. Maar als de kogels elektronen, protonen of grotere moleculen zoals C$""_(60)$ zijn, dan werkt het juist niet zo. Terwijl het elektron, proton of C$""_(60)$ onderweg is, weten we niet waar het deeltje is. We weten niet eens door welke spleet het deeltje heen gaat. We weten alleen dat het deeltje op een bepaalde plek op het scherm terecht komt, maar dat hoeft geen rechte lijn achter de spleet te zijn. Uiteindelijk zullen al deze plekken bij elkaar een interferentiepatroon vormen dat typisch is voor golven. Elektronen, protonen en moleculen _planten zich voort_ als golven, maar worden _geabsorbeerd_ en _uitgezonden_ als deeltjes. Je kan hier ook wat simulaties over laten zien. Er zijn veel verschillende versies van het dubbele spleet experiment, zoals met detectoren bij de spleten, of zelfs het zogenaamde vertraagde keuze experiment. #cite(<ananthaswamy2019through>, form: "prose") heeft een interessant en goed leesbaar boek geschreven over dubbelspleet experimenten.
+Imagine the situation of shooting microscopic bullets through a double slit. That can be simulated in a roleplay. Make two narrow slits by arranging tables and use the wall of the classroom as screen. Send students through the slits, they are only allowed straight lines and so they end up in two clumps on the screen. They form an image of the slit. If you send them one by one, this image builds up gradually. That is what you expect with particles. However, if the bullets were electrons, or protons, or even bigger molecules like C$""_(60)$ (buckeyball), then it is NOT like that. While the electron or proton or C$""_(60)$ is on its way, we do not know where it is. We do not even know through which slit it goes. The particle might be everywhere during its travel, but it does end up at a particular spot on the screen and that spot might not be in a straight line behind the slit. Eventually all these spots together form an interference pattern typical for waves. Electrons, protons and molecules _propagate_ like waves but are _absorbed_ and _emitted_ like particles. Also show some simulations. There are many versions of the double slit experiment, for example with detectors at the slit(s), or even so called delayed choice experiments. #cite(<ananthaswamy2019through>, form: "prose") wrote a captivating and very readable book about this famous class of experiments.
+
 
 === Rutherford experiment <rutherford-experiment>
 
-Deze misschien wat rare visualisatie heeft Ed echt in de klas gedaan. Het Rutherford experiment is moeilijk te visualiseren voor leerlingen. Laat een leerling achterin het lokaal zijn/haar tas omhoog houden, dat is de kern van Rutherford's goud atoom. De docent neemt dan wat krijtjes en sluit de ogen. De krijtjes worden blind ruwweg in de richting van de achtermuur gegooid. De kans dat een krijtje de tas raakt is vrij klein. Hoe kleiner de tas, hoe kleiner die kans. Het aantal krijtjes dat de tas raakt gedeeld door het totale aantal gegooide krijtjes is dus een indicatie voor de grootte van de tas. Evenzo was het aantal alfadeeltjes dat teruggekaatst werd door de kern van het goudatoom vergeleken met het totale aantal alfadeeltjes een maat voor de afmetingen van de goudkern. Maar heel weinig alfadeeltjes werden teruggekaatst, dus moest die kern wel heel klein zijn. Eigenlijk verwachtte Rutherford een "zacht" atoom, zeg maar zachte materie die het gehele atoom zou vullen en waar alfadeeltjes in zouden blijven steken of waar ze doorheen zouden gaan, maar ze zouden zeker niet teruggekaatst worden. De waargenomen terugkaatsing leidde Rutherford tot de conclusie dat een atoom bestaat uit voornamelijk lege ruimte met een piepkleine elektrisch geladen kern. Door die lading kon Rutherford ook precieze berekeningen maken over hoe dicht die lading op elkaar zou moeten zitten om een alfadeeltjes terug te kaatsen.
+Rutherford scattering is difficult to visualize for students. Let one student in the classroom (=the atom) hold up a bag...the Gold nucleus. Then the instructor (or a student) takes some small pieces of chalk and is blindfolded (or closes the eyes). From random positions in front of the class the instructor throws electrons in the general direction of the back of the class. The chances that the chalk hits the bag are relatively small. The smaller the bag, the smaller the number of hits. So the number of chalk pieces being bounced back says something about the size of the bag. In Rutherford's experiment, very few electrons are bounced back meaning that the nucleus only occupies a very small part of the atom. Actually, Rutherford had expected a large and soft nucleus so all electrons would get kind of stuck inside and none would bounce back. So he commented "as if you shoot bullets at a piece of paper and some bounce back!" And if that nucleus is so very small, then the repelling Coulomb force is very big due to the one over R-square term.
 
 #pagebreak()
 #box(
@@ -49,34 +50,32 @@ Deze misschien wat rare visualisatie heeft Ed echt in de klas gedaan. Het Ruther
   inset: 5pt,
   radius: 1pt,
 )[
-== Oerknal
+== Big Bang
 ]
-=== Oerknal en Hubble 1 <oerknal-en-hubble-1>
+=== Big bang and Hubble 1
 
-#cite(<schilling2017>, form: "prose", supplement: [p167]) vergelijkt het heelal met een krentencake. In het deeg worden rozijnen 3-dimensionaal verdeeld, telkens op 1 cm van de dichtstbijzijnde rozijn. De rozijnen vormen de hoekpunten van een denkbeeldig rasterwerk van blokjes, waarbij ieder blokje 1 x 1 x 1 centimeter meet. Als het deeg rijst zodat na een uur de afstanden tussen twee naburige rozijnen 2 cm wordt, dan is elk blokje 2 x 2 x 2 cm. Stel dat je op een rozijn zit, dan zie je de dichtstbijzijnde rozijn met een snelheid van 1 cm/uur van je af bewegen. Maar de volgende rozijn is nu op 4 cm i.p.v.2 cm, die is dus met 2 cm/uur van je af bewogen. Etc. Je kunt dit ook in een rollenspel doen waarbij je een 2-dimensionaal raster maakt met leerlingen op de hoekpunten. Deze analogie laat drie dingen zien:
+#cite(<schilling2017>, form: "prose", supplement: [p167]) compares the cosmos with a raisin cake. The raisins form the corners of a system of cubes in which each cube is 1 x 1 x 1 cm. When the dough rises so that after one hour the distance between neighboring raisins is 2 cm, then each cube is 2 x 2 x 2 cm. Suppose you sit on a raisin, then you see the nearest raisin move away from you with a speed of 1 cm/hour. However, the next raising is now at 4 cm instead of the initial 2 cm, so that one moved 2 cm/hour. This could also be done in a role play, positioning students in a matrix, or simpler just in a row (next demo). This analogy shows three things:
 
-+ de rozijn beweegt niet door de cake of t.o.v. de cake, het is de ruimte zelf die expandeert\;
-+ welke rozijn je ook als referentie kiest, elke rozijn neemt hetzelfde waar\;
-+ de afstanden tot verder gelegen rozijnen worden sneller groter dan die tot dichterbij gelegen rozijnen … toenemende redshift … wet van Hubble.
++ the raisin does not move through the cake or relative to the cake, it is the space itself that expands\;
++ whichever raisin you choose as a reference, every raisin perceives the same thing\;
++ the distances to more distant raisins increase faster than those to closer raisins ... increasing redshift ... Hubble's law.
 
-=== Oerknal en Hubble 2 <oerknal-en-hubble-2>
+=== Big bang and Hubble 2 <oerknal-en-hubble-2>
+You could also line up 4 students, with 50 cm between each of them. If all the distances were to double, the gap between students 1 and 2 would become 1 meter; however, students 3 and 4 would also shift, and the spaces between them would likewise have to double. Consequently, from the perspective of student 1, student 2 moves by 50 cm, student 3 by 100 cm, and student 4 by 150 cm. This is Hubble’s law: $v = H × "distance"$.
 
-Je kunt ook 4 leerlingen op een rij zetten met telkens 50 cm ertussen. Als alle afstanden verdubbelen, dan wordt de afstand tussen 1 \& 2 1 meter, maar de 3 en 4 schuiven mee en moeten zelf ook hun tussenafstand verdubbelen. Dus vanuit 1 gezien beweegt \#2 met 50 cm, maar \#3 met 100 cm en \#4 met 150 cm. Dat is Hubble's wet: v = H x afstand.
+=== Big bang and Hubble 3<oerknal-en-hubble-3>
 
-=== Oerknal en Hubble 3 <oerknal-en-hubble-3>
+Often cosmic expansion is shown with a balloon. Blow a balloon a little bit and mark some points. Then blow it up more and the points will get farther away from each other. We should really look only at what happens at the surface of the balloon and not at three dimensions. The pitfall is that students will see this 3-dimensionally as expansion from one particular point.
 
-Kosmische expansie wordt vaak gevisualiseerd met een ballon. Blaas een ballon gedeeltelijk op en markeer een paar punten op de ballon. Blaas de ballon vervolgens verder op en de punten zullen verder uit elkaar gaan. We zouden eigenlijk alleen moeten kijken naar het oppervlakte van de ballon en niet alle drie de dimensies. De valkuil hier is dat leerlingen dit 3-dimensionaal zullen bekijken als een expansie vanuit een specifiek punt.
+=== Hidden dimensions in string theory <verborgen-dimensies-in-snaartheorie>
 
-=== Verborgen dimensies in snaartheorie <verborgen-dimensies-in-snaartheorie>
-
-Sommige theorieën over ruimte-tijd, zoals in snarentheorie, stellen dat er meer dan 3 (ruimte) of 4 (ruimte-tijd) dimensies zijn. Sean Carroll gebruikt in een van zijn videos een visualisatie om te laten zien hoe je een onzichtbare dimensie kan hebben. Een velletje A4 papier heeft 2 dimensies, lengte en breedte. Als je het heel strak oprolt zijn de twee dimensies allebei nog aanwezig, maar een ervan is onzichtbaar.
+Some theories of space-time such as in string theories propose more than 3 (space) or 4 (space-time) dimensions. In one of his videos Sean Carroll uses a visualization to show how one could not see a dimension. A sheet of A4 has 2 dimensions, length and breadth. When rolled up tight the two dimensions are still there, but one is invisible.
 
 
-=== Zwaartekrachtsgolven <zwaartekrachtsgolven>
+=== Gravitational waves <zwaartekrachtsgolven>
 
-Je kunt het idee van twee samensmeltende zwarte gaten eenvoudig visualiseren. Hang twee sets sleutels aan de twee einden van een touwtje. Pak het touwtje in het midden vast, en pak een van de twee einden van het touw. Idealiter heb je een klein maar zwaar ringetje (bijvoorbeeld een moer) waar je het touwtje doorheen haalt. Zwaai nu de sleutelbos rond zodat de twee sleutelbossen omelkaar heen draaien, de moer zorgt ervoor dat de afstand tussen de twee sleutelbossen snel afneemt.
+You can easily visualize the concept of two merging black holes. Attach two sets of keys to the ends of a piece of string. Hold the string in the middle, and also hold one of the two ends. Ideally, you should have a small but heavy ring—such as a metal nut—threaded onto the string. Now, swing the sets of keys around so that they orbit each other; the nut will cause the distance between the two sets of keys to decrease rapidly.
 
-Net als bij echte samensmeltende zwarte gaten neemt de afstand af, maar neemt de omloopsnelheid toe. De frequentie van de zwaartekrachtsgolven neemt dus toe - totdat de twee sleutelbossen samensmelten. De figuur van de LIGO detectie van zwaartekrachtsgolven wordt daarmee ineens veel begrijpelijker!
-
+Just as with actual merging black holes, the distance between the objects shrinks while their orbital speed increases. Consequently, the frequency of the gravitational waves rises—right up until the two sets of keys merge. This makes the diagram of the gravitational waves detected by LIGO suddenly much easier to understand!
 
 #pagebreak()

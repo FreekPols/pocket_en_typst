@@ -25,46 +25,46 @@ Some classrooms have hot and cold water. If yours does not have, then send a stu
 
 === Adding temperatures or not? Intensive versus extensive variables <temperatuur-optellen-of-niet-intensieve-versus-extensieve-variabelen>
 
-Je hebt twee halfvolle glazen water elk op de omgevingstemperatuur van 20 °C Nu giet je ze bij elkaar, de temperatuur wordt dan 20 °C, 40 °C, of iets minder dan 40 °C? Er zijn leerlingen die kiezen voor die 40 $""^o$C en die temperaturen optellen. Misschien toch even goed om die leerlingen te confronteren. Als temperaturen optelbaar waren, dan zou je water kunnen koken door 5 glazen van 20 °C bij elkaar te doen. Koken zonder energie! Deze demo kan ook een startpunt zijn voor discussie van intensieve en extensieve grootheden.
+You have two half full glasses of water each at the environment temperature of 20 $""^o$C. Now you put them together, will the temperature then be 20 $""^o$C, 40 $""^o$C, or just a bit less than 40 $""^o$C?  There are students who choose 40 $""^o$C and who add the temperatures. Good to confront them with their automatic tendency to add. If temperatures could be added, then you could boil water by adding the water of 5 glasses of 20 $""^o$C together. Heating without energy! This demo could be the start of a discussion about intensive and extensive variables.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/intensief.png", width: 70%),
   caption: [
-Wat wordt het volume en de temperatuur?
+What will be the volume and temperature?
 ],
   kind: "figure",
   supplement: [Figure],
 )
 
 
-*Vraag 1:* Ik heb 2 glazen water van de kraan, beide met een temperatuur van 20 °C. Als ik ze bij elkaar giet, wat is dan de temperatuur? 
+*Question 1:* I have two half full glasses of water from the faucet, each at a temperature of 20  $""^o$C. When I put the two glasses together, what will the temperature be of the water? 
 
-A. 20 °C 
+A. 20  $""^o$C,  
 
-B. 40 °C 
+B. 40  $""^o$C, or  
 
-C. een klein beetje minder dan 40 °C?\
-Laat de leerlingen blind stemmen (leerlingen doen hun ogen dicht en stemmen met een vinger op optie A, twee vingers op optie B en drie vingers op optie C). Je kunt de uitkomst laten controleren door een leerling een vinger in het enkele glas te steken en in het bakje met de inhoud van de twee glazen bij elkaar. Je kunt eventueel ook een vraaag stellen over water in een glas dat je verdeelt over twee andere glazen, wordt de temperatuur dan de helft? Nee toch!
+C. just a bit less than 40  $""^o$C? \
+Nobody will get that wrong? Well, take a blind vote (students close their eyes and raise their hands with one finger for A, two for B, and 3 for C). You can check by having a student put the finger in a single glass and in the container with the contents of two glasses together.
 
 #pagebreak()
 #figure(
   image("files/intensief2.png", width: 9cm),
   caption: [
-Verandert de dichtheid van de staaf als je de staaf doormidden snijdt?
+What will be the density of the bar if you cut it in half?
 ],
   kind: "figure",
   supplement: [Figure],
-)
+) <heat_question2>
 
-*Vraag 2:* We hebben een metalen staaf die we in twee stukken snijden, X en Y. Het volume van X is twee keer zo veel als het volume van Y. De relatie tussen de dichtheden $ρ_x$ van $X$ en $ρ_y$ van $Y$ is:
+*Question 2:* We have a metal bar and cut it into a piece X and Y and the volume of X is twice the volume of Y (@heat_question2). The relationship between the densities $ρ_x$ of $X$ and $ρ_y$ of $Y$ is:
 
 A.  $ρ_x = 2 ρ_y$ \
 
 B.  $ρ_x = ρ_y$ \
 
 C.  $ρ_x = frac(1,2) ρ_y$\
-Dit zullen best veel leerlingen fout hebben. Je kunt vergelijkbare vragen  stellen over andere materiële eigenschappen, zoals soortelijke warmte en soortelijke weerstand. Welke natuurkundige eigenschappen kan je optellen? Massa, gewicht en volume (extensieve eigenschappen, afhankelijk van hoeveelheid). Welke eigenschappen kan je niet optellen? Temperatuur, dichtheid, materiële eigenschappen (intensieve eigenschappen, niet afhankelijk van hoeveelheid)?
+Here quite a few students will go wrong. One could ask similar questions about other properties of materials such as specific heat, specific resistance. Which physical properties may be added? Mass, weight, volume. These are extensive variables depending on amount. Which properties cannot be added?: temperature, density, material properties. These are intensive variables which cannot be added.
 
 === Heat and friction <warmte-en-wrijving>
 
@@ -97,38 +97,9 @@ Remember that "heat transport" can take place through conduction, convection, ra
 
 Approach the flame of a candle from above. What you feel is heat from conduction, convection, or radiation? Now from the side, can you get closer? Is that heat from conduction, convection, or radiation? Above the flame is mainly convection of hot air although there will also be radiation, you can make that convection visible by projecting the flame onto a screen (an A4). The shape of the flame (elongated) indicates convection. The heat at some distance to the side is mainly from radiation.
 
-=== Geleiding met een kaars <geleiding-met-een-kaars>
+=== Conduction with a candle <geleiding-met-een-kaars>
 
-Houd voorwerpen van verschillende materialen in de vlam en vergelijk geleiding, bijvoorbeeld een muntje, of een potlood. Bovenstaande experimenten met kaarsen kunnen gedaan worden door de leraar (met een grote kaars in een donkere kamer en bij voorkeur met een webcam), of tegelijk door een leraar en leerlingen op hun tafel, of als een lab oefening voor de leerlingen. Als de leerlingen dit op hun tafel doen zijn er natuurlijk meer kaarsen en lucifers nodig en dan is dit geen pocket demo meer.
-
-#pagebreak()
-#box(
-  width: 100%,
-  fill: rgb("#e2e1e1"),
-  inset: 5pt,
-  radius: 1pt,
-)[
-== Verdampen
-]
-=== Rollenspel smelten-verdampen-koken-condenseren-bevriezen <rollenspel-smelten-verdampen-koken-condenseren-bevriezen>
-
-Maak een beetje ruimte en neem een groep van 15 leerlingen en zet ze voor de klas in drie rijen van 5 met het gezicht naar de klas. Arrangeer ze netjes als atomen in een kristalrooster. Start met de absolute 0 Kelvin temperatuur. Ze bewegen een beetje (er is enige beweging bij absoluut zero, denk aan Heisenberg). Laat vervolgens de temperatuur toenemen en leerlingen bewegen steeds iets wilder heen-en-weer maar rond een vaste positie. Dan wordt het smeltpunt gepasseerd. De leerlingen bewegen nu in een soort van kluwen, geen vaste positie meer, maar ze blijven wel bij elkaar. Af en toe kan er een losraken door verdamping, dat gebeurt alleen aan de buitenkant en overkomt slechts een klein deel van de atomen. Passeer het kookpunt, nu vliegt iedereen alle kanten op, snelheid beperkt nu de invloed van onderlinge aantrekkingskracht. Laat de temperatuur vervolgens weer afnemen. Beweging wordt wat langzamer, elkaar ontmoetende atomen kunnen aan elkaar blijven kleven of nog beter aan een koud oppervlak ("condensatie kern"). Nu hebben we weer die kluwen van atomen die elkaar aantrekken maar die geen vaste plek hebben. Verlaag de temperatuur nog wat en iedereen komt terug in het kristalrooster. Zorg voor voortdurende discussie en heen-en-weer denken tussen echte atomen/moleculen en dit model van dansende leerlingen: Temperatuur gaat omhoog, wat moeten we doen? Als niet alle leerlingen voor de klas passen, laat dan de achterblijvers de choreografen zijn die aangeven wat de dansende atomen moeten doen. Geef aan het eind ook aan waarin dit dansende leerlingen model verschilt van de atomen, bijvoorbeeld mensen verschillen van elkaar, atomen en moleculen niet\; het rollenspel is met een zeer klein aantal "deeltjes", bij atomen/moleculen heb je altijd met zeer grote aantallen te maken, en in het rollenspel komt elk deeltje weer terug bij condenseren terwijl in een open ruimte veel deeltjes al te ver weg zijn om gezamenlijk te condenseren.
-
-=== Afkoeling bij verdamping <afkoeling-bij-verdamping>
-
-Eén van de meisjes heeft vast zoiets als nail polish remover of deodorant. Laat een druppel daarvan op de rug van de hand vallen van een leerling voor de klas en die voelt het kouder worden. Ondertussen verdampt de vloeistof. Of probeer schoonmaak alcohol of aceton. Natuurlijk is het mooier als iedere leerling dit kan voelen. Breng daartoe een oogdruppelaar en een flesje schoonmaak alkohol mee in je broekzak.
-
-=== Verdamping en condensatie <verdamping-en-condensatie>
-
-In de winter beslaan de ramen. Kijk eens naar buiten. Hoe komt dat? Neem een glas kraanwater en adem er op. Het glas beslaat. Geen glas aanwezig? Adem op het raam, ook bij dubbel glas is condensatie te zien. Of laat al je leerlingen uitademen op een glad oppervlak, liefst glas, maar metaal werkt natuurlijk ook goed. Als het oppervlak maar koeler is dan de adem en dat is in ons land bijna altijd het geval. Uitademen op een glas gevuld met water warmer dan 37 °C is natuurlijk ook interessant, waarom nu geen mist op de buitenkant van het glas?
-
-=== Verdamping en convectie, ijking/kalibratie <verdamping-en-convectie-ijking-kalibratie>
-
-Parfumflesje open maken in een hoek van het lokaal, na enige tijd is het op steeds grotere afstand te ruiken. Er is vast wel iemand die parfum of deodorant bij zich heeft. Je kunt leerlingen hun vinger op laten steken wanneer ze het ruiken en zo de verspreiding in kaart brengen. Dat is ook een mooie opstap naar ijking/kalibratie van sensoren, want de gevoeligheid van de neuzen van leerlingen zal enorm variëren.
-
-=== Sublimatie <sublimatie>
-
-Het bovenstaande experiment zou ook moeten werken met een vast stuk zeep, dat zou ergens op de school wel te vinden moeten zijn. Als dat niet zo is, kijk dan of de leerlingen vaste stoffen in hun tas hebben met een geur (voedsel, een sandwich?). Sublimatie! Of is het een vast materiaal waar een gas in zit dat we ruiken? Dan is het geen sublimatie.
+Keep objects made of different materials in the flame and compare conduction, for example a coin, a paperclip, a pencil. The experiments can be carried out by the teacher (with a big candle and preferably with a webcam), or synchronous by the teacher and the students on their table, or as a student lab exercise. If students do this on their table, obviously you are going to need more candles and matches or lighters and this is then no longer a pocket demo.
 
 #pagebreak()
 #box(
@@ -137,15 +108,28 @@ Het bovenstaande experiment zou ook moeten werken met een vast stuk zeep, dat zo
   inset: 5pt,
   radius: 1pt,
 )[
-  == Isoleren
+== Evaporate
 ]
-=== Water warm houden <water-warm-houden>
+=== Role play: Melting-boiling-condensing-solidifying <rollenspel-smelten-verdampen-koken-condenseren-bevriezen>
 
-Neem twee bekers met warm water, of nog beter, neem een volle thermosfles, twee bekers en nog wat materialen zoals schoteltjes, een handdoek en een oude krant. _Ik ga deze twee bekers vullen met warm water. Hoe kan ik ze zo lang mogelijk warm houden? Hoe voorkom ik warmteverlies door geleiding, hoe voorkom ik warmteverlies door stroming en verdamping, of door straling?_ Vraag de leerlingen om mee te denken en isoleer daarna een van de twee bekers, de andere gebruik je als controle voor vergelijking. Twee thermometers zouden hier helpen, anders kun je de vinger van een leerling gebruiken. Terwijl je wacht op het afkoelen kun je de leerlingen een paar vragen of een opdracht geven om over na te denken. Ed deed dit altijd als labactiviteit met zijn leerlingen, maar dan met thermometers. In de eerste ronde meten ze gewoon het afkoelen van twee open glazen om te oefenen met temperatuur-tijd metingen. In de tweede ronde isoleren ze een van de glazen hoe ze maar willen en vergelijken ze dat met het ongeïsoleerde glas. In de derde ronde leren ze eerst over energietransport door geleiding, stroming en straling, en herontwerpen ze daarna de isolatie. De derde ronde leverde best goede Joule meters op, goed genoeg om soortelijke warmte experimenten te doen #cite(<Berg1987>).
+Make a bit of space by moving chairs and tables and get a group of 15 students (actors) up front and make 3 rows of 5 facing the remaining audience. First arrange the actors neatly into a "crystal". The audience gets the role of choreographers, they have to tell the actors what to do. Start at the absolute zero Kelvin temperature, the actors are moving a little bit (there _is_ movement at the absolute zero, remember Heisenberg's uncertainty principle!). Then crank up the temperature (the teacher uses his/her hand to indicate temperature, the hand moves up then temperature goes up) and the actors start oscillating around their fixed spot more and more wildly. Pass the melting point and actors leave their fixed location but stay in a bunch. Pass the boiling point and the actors fly out all over the room. Call them back before they are too far and start the opposite process of condensation and eventually solidifying into a neat crystal. Throughout the activity ask the audience what the actors should do at the next step of increasing the temperature. When passing the melting point \... what should the actors do? Keep asking questions which force students to think back-and-forth between atoms/molecules and this people model. What is the difference between boiling and evaporation in this model? Evaporation can only happen on the outside, at the surface. So only an actor on the surface can "evaporate". With boiling, gas bubbles can form inside the liquid. The danger of this activity is a reinforcement of anthropomorphic thinking: assigning human characteristics to atoms. So conclude with a discussion of differences between atoms/molecules and this people model. And then go to another model, for example, a PhET applet. Can atoms escape from the solid phase? Yes, sublimation. It can be played in the role play, but in reality it is only one in zillions of atoms that can escape. Some solids have a smell, that clearly is an indication of sublimation. A toilet refreshener is based on sublimation and there it is so much that in the end most of the solid has evaporated or dissolved. But take iron, rightly or wrongly I think I can sometimes smell it, however, that seems to be due to chemical reactions of the iron surface with oil from our skin or other substances, thus not to sublimation of the iron itself.
 
-=== Water snel afkoelen <water-snel-afkoelen>
 
-Je zou ook het tegenovergestelde kunnen doen. Neem een heet kopje koffie mee van de lerarenkamer. _Dit is te warm om te drinken, maar wat zou ik kunnen doen om het snel af te koelen?_ Roeren? Over de bovenkant van het kopje heen blazen? Hoe verhoudt dit zich tot geleiding, stroming en verdamping? (Roeren stimuleert afkoelen aan het oppervlakte door stroming/verdamping. Over de bovenkant heen blazen haalt de verdampte en verzadigde koffie-/waterdamp weg en versnelt het afkoelen dus door verdamping).
+=== Evaporation and cooling <afkoeling-bij-verdamping>
+
+Certainly one of the girls has something like nail polish remover or deodorant. Let a drop fall on the back of the hand of one of the students and experience the cooling effect as the drop evaporates. Or try cleaning alcohol or aceton.  Of course it is better if all students can feel. Then take a bottle of cleaning alcohol and an eyedropper along in your pocket.
+
+=== Evaporation and condensation <verdamping-en-condensatie>
+
+In winter in cold countries look at the windows, why is there water on the inside of the window? The increasingly common double glass has decreased the effect. Better yet, do take a glass with cold water or a can of cold drink to class! If you forgot, take a glass of water from the faucet and breathe on it. It will get foggy on the outside as long as the water temperature in the glass is lower than your breath which should be near 37  $""^o$C when exhaling with the mouth wide open. Breathing on a glass with water warmer than 37 $""^o$C is also interesting. Why is there now no condensation on the outside of the glass, but possibly at the inside above the water level? 
+
+=== Evaporation and diffusion, calibration <verdamping-en-convectie-ijking-kalibratie>
+
+There must be a student with a bottle of perfume in her bag. Open it, and after a while we can smell it from a distance. Let students put up their hands the moment they smell it. So you can see diffusion happening. This can also start a discussion about calibration as the sensitivity of the noses of students might differ much, students at the same distance from the bottle might still sense their first smell at different times. 
+
+=== Sublimation <sublimatie>
+
+The above experiment will also work with a piece of solid soap, there should be a piece in the school somewhere. If not, see whether students have any solids in their bags that smell (food?). Sublimation! Or is it a solid material that contains some gas that we smell and is it not sublimation?
 
 #pagebreak()
 #box(
@@ -154,20 +138,37 @@ Je zou ook het tegenovergestelde kunnen doen. Neem een heet kopje koffie mee van
   inset: 5pt,
   radius: 1pt,
 )[
-== Kaarsen <kaarsen>
+  == Insulation
+]
+=== Keeping water warm <water-warm-houden>
+
+Take two beakers of hot water, or better, take a full thermos and two beakers and some additional material such as saucers, a towel, old newspaper. _I am going to fill the two beakers with hot water. How can I keep it warm longer? How do I prevent conduction, how convection and evaporation, how radiation?_ Take student suggestions, then insulate one beaker and use the other as control. Having two thermometers would be a great help, otherwise use the finger of one of the students. While waiting for the cooling, give students some questions or problem solving to chew on. I used to do this as a lab activity for all students but then with thermometers. In a first round they would just measure cooling of two open glasses to practice taking temperature-time measurements. In a second round they would insulate one glass in whichever way and compare with the uninsulated glass. In a third round they learned first about heat transfer through conduction, convection, and radiation and then redesigned the insulation. That third round resulted then in quite good Joule meters, good enough to do specific heat measurements #cite(<Berg1987>).
+
+=== Cooling water quickly <water-snel-afkoelen>
+
+One could also do the opposite. Bring a hot coffee from the teachers' room. _It is still too hot to drink, what can I do to cool it fast?_ Stirring? Blowing across the top of the cup or beaker? How does this relate to conduction, convection and evaporation? (Stirring stimulates cooling at the surface through convection in the liquid and evaporation at the surface. Blowing across keeps removing the evaporated and saturated coffee/water vapor thus accelerates cooling through evaporation).
+
+#pagebreak()
+#box(
+  width: 100%,
+  fill: rgb("#e2e1e1"),
+  inset: 5pt,
+  radius: 1pt,
+)[
+== Candles <kaarsen>
 ]
 
-=== Kaarsen en vlammen beschrijven en vragen formuleren <kaarsen-en-vlammen-beschrijven-en-vragen-formuleren>
+=== Describing candles and flames and formulating questions <kaarsen-en-vlammen-beschrijven-en-vragen-formuleren>
 
-Elke natuurkundeleraar zou standaard een kaars in zijn tas moeten hebben, net als een ballon, een liniaal en lucifers. Laat leerlingen beschrijven wat ze zien: \
-a. nog niet aangestoken kaars, \
-b. aangestoken kaars, \
-c. net uitgedoofde kaars. \
-Laat ze nadenken over wat er nu precies brandt en over verdere experimenten om hun uitleg te testen. Bijvoorbeeld: de nog niet aangestoken kaars bestaat uit was en een lont. Kan de was zelf worden aangestoken met een lucifer? (Nee) Wat is de functie van de lont? Kan vloeibare was worden aangestoken met een lucifer? (Nee) Teken een vlam, inclusief de kleuren. Er lijken drie delen te zijn: blauw, grijs-geel en helder geel. Welke vragen kun je daarbij stellen? Zie ook Faradays 1860 mooie en leesbare beschrijving van experimenten met kaarsen in #cite(<Hammack2016>, form: "prose").
+A candle should be a standard object in the bag of a physics teacher, just like a balloon, a ruler, and matches. Let students describe what they see: \
+a. unlighted candle, \
+b. lighted candle, \
+c. just extinguished candle. \
+Then let students think of explanations and follow-up experiments to test their explanations. For example, the unlighted candle consists of wax and a wick. Can the wax itself be made to burn with a match? (No) What is the function of the wick? Can liquid wax be ignited by a match? (No) Draw a flame, put in the colors. There seem to be three regions: blue, grayish-yellow, and bright yellow. What questions can be asked? See Faraday's 1860 beautiful and very readable description of candle experiments in #cite(<Hammack2016>, form: "prose").
 
-=== Kaars, wat brandt er? Gedoofde kaars op afstand aansteken. <kaars-wat-brandt-er-gedoofde-kaars-op-afstand-aansteken>
+=== Candle, what is it that burns? <kaars-wat-brandt-er-gedoofde-kaars-op-afstand-aansteken>
 
-Probeer de vaste was aan te steken, die brandt niet. Kijk naar de gesmolten was, die brandt ook niet. Keer de brandende kaars onderste boven en de vlam gaat uit, de drippende vloeibare was dooft de vlam! Wat is het dan dat brandt? Steek de kaars aan, doof hem uit en houdt snel een aangestoken lucifer ongeveer 5 - 10 cm van de kaars in de wit-achtige rook. Er is weer een vlam! Het was de _damp_ van de was die makkelijk kan worden aangestoken. Als de lont wordt aangestoken dan brandt deze, smelt hij de was, verwarmt hij de was totdat de damp omhoog komt langs de lont door de _capillaire werking_ en de damp is wat brandt. Er is een kleine afstand tussen de vloeibare was en de onderkant van de vlam, dus de damp brandt een paar millimeter boven de vloeibare was #cite(<Hammack2016>).
+Try lighting the solid wax, it does not burn. Look at the molten wax, as if it does not burn. Turn the candle upside down, the flame gets extinguished. The liquid wax kills the flame! What is it then that burns? Light the candle, then extinguish it, and then quickly hold a lighted match at some 5 - 10 cm from the candle in the resulting whitish smoke. Wow, a flame again. It was the wax *vapor* that can easily be ignited. When the wick is lighted, it burns, it melts the wax, it heats the wax until vapor creeps up the wick through *capillarity* and the vapor is what burns. There is a small distance between liquid wax and the bottom of the flame. So the vapor burns at a few millimeters above the liquid wax #cite(<Hammack2016>).
 
 
 
@@ -184,7 +185,7 @@ columns: 2,
 )
 ],
   caption: [
-Het aansteken van een lucifer met en zonder gaasje tussen de vlam en de lucifer. Door geleiding en daardoor spreiding van warmte gaat de lucifer niet aan. 
+Attempting to light a match with and without a piece of wire mesh placed between the flame and the match. Due to the conduction—and consequent dispersal—of heat, the match fails to ignite.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -192,50 +193,51 @@ Het aansteken van een lucifer met en zonder gaasje tussen de vlam en de lucifer.
 
 
 
-=== Het patroon van de temperatuur van de vlam ontdekken <het-patroon-van-de-temperatuur-van-de-vlam-ontdekken>
+=== Exploring the temperature profile around the candle flame <het-patroon-van-de-temperatuur-van-de-vlam-ontdekken>
 
-De uiteinden van nog niet brandende luficers kunnen gebruikt worden als temperatuursensoren. Als je ze langzaam steeds dichter bij een vlam houdt, zullen ze op een bepaalde afstand in brand vliegen. Dat is de afstand waar de termperatuur hetzelfde is als de ontstekingstemperatuur van het materiaal op het uiteinde van de lucifer. Probeer dit op verschillende plekken rond de vlam en je krijgt een "isotherm" van de ontstekingstemperatuur rond de vlam. Aan de onderkant van de vlam kan je redelijk dichtbij komen met een lucifer. Aan de bovenkant van de vlam ontsteekt de lucifer al bij een veel grotere afstand. Leg uit! #cite(<Liem1987>).
+The tips of unlighted matches can be used as temperature sensors. When approaching the flame slowly, at a certain distance it will ignite, that is where the temperature equals the ignition temperature of the material at the tip of the match. Now try this around the flame and that will produce an "isotherm" of the ignition temperature around the flame. Near the bottom of the flame one can come quite close with the match. Above the flame the match ignites at much greater distance from the flame. Explain! #cite(<Liem1987>).
 
-=== De producten van de vlam van een kaars <de-producten-van-de-vlam-van-een-kaars>
+=== Products of candle flames <de-producten-van-de-vlam-van-een-kaars>
 
-Wat zijn de producten van de vlammen van een kaars en hoe kun je ze zien? Brandende koolwaterstoffen zouden water en CO$""_2$ moeten produceren. Waterdamp kan makkelijk gecontroleerd worden. Gebruik een metalen of glazen voorwerp, maak het droog en houdt het in de buurt van de vlam. Er zouden druppels water moeten vormen op het voorwerp. Zie #link("https://engineerguy.com/faraday/pdf/faraday-chemical-history-complete.pdf")[Faraday]#footnote[#link("https://engineerguy.com/faraday/pdf/faraday-chemical-history-complete.pdf")[Faraday]]. Zie #link("https://www.candles.org/candle-science")[https://www.candles.org/candle-science]#footnote[#link("https://www.candles.org/candle-science")[https://www.candles.org/candle-science]] voor interessante wetenschap die te maken heeft met kaarsen.
+What are the products of candle flames and how can you see them? Burning hydrocarbons should produce water and CO$""_2$. Water vapor can be easily verified. Use a metal or glass object, wipe it dry, and hold it near or above the flame. Drops of water should form. See: #link("https://engineerguy.com/faraday/pdf/faraday-chemical-history-complete.pdf")[Faraday]#footnote[#link("https://engineerguy.com/faraday/pdf/faraday-chemical-history-complete.pdf")[Faraday]]. See #link("https://www.candles.org/candle-science")[https://www.candles.org/candle-science]#footnote[#link("https://www.candles.org/candle-science")[https://www.candles.org/candle-science]] for interesting candle science.
 
-=== Roetvorming, gloeien versus branden <roetvorming-gloeien-versus-branden>
+=== Soot formation and glowing versus burning <roetvorming-gloeien-versus-branden>
 
-Waar zit het roet in een kaarsvlam? Verken dit met een muntje dat je in de vlam houdt met een wasknijper of tang. Het gele deel van de vlam, dat is waar het roet zit. Je kunt ook een indexkaart nemen en die snel dwars op de vlam insteken, even stil in de vlam houden, en dan snel er weer uit halen. De kaart laat een ring van roet zien (even oefenen). Roet zit in het gele deel van de vlam. Volgens Faraday is het gloeiende roet die de gele kleur geeft. Hij liet dit ook zien met een brander, die heeft een gele vlam (onvolledige verbranding) die blauw wordt als er meer lucht of zuurstof wordt toegevoerd. Faraday benadrukte ook het verschil tussen gloeien (fysisch) en verbranden (een chemisch proces).
+Where is the soot in a candle flame? Explore this with a coin that you hold in the flame using a clothes peg or pliers. The soot is in the yellow part of the flame. You can also take an index card, rapidly insert it horizontally into the flame, hold it for few seconds and pull it out rapidly before it can ignite. A ring of soot will show on the paper. This takes a bit of exercise. It can be repeated at different locations in the flame. According to Faraday the yellow flame is because of glowing soot (carbon particles), the sooth shows incomplete burning, not all wax reacts completely with oxygen, some is converted to carbon particles. Faraday followed this up with a Bunsen burner which has a yellow flame (incomplete oxidation) which becomes blue when more air or oxygen is added to the flame (complete oxidation). Faraday emphasized the difference between glowing (a physics process) and burning (a chemical process).
 
-=== Een kaarsenwip <een-kaarsenwip>
+=== A candle see-saw <een-kaarsenwip>
 
-Neem twee kaarsen, plaats ze met de onderkanten tegen elkaar en wikkel er een strip aluminiumfolie of gewoon papier strak omheen (@fig_kaarsenwip). Steek daar een naald doorheen als as, ietsje boven het zwaartepunt. Plaats de as op de randen tussen twee glazen. Indien nodig een kaars ietsje uit de huls trekken totdat de kaarsen in evenwicht zijn. Dan beide kaarsen aansteken en we hebben een wip. Leerlingen bedenken een verklaring. De naar beneden wijzende kaars smelt het hardst, totdat deze kaars lichter wordt door het drippen van kaarsvet en naar boven wipt. Dan gaat het proces door aan de andere kant. Kijk ook of the frequentie van de wip verandert. Onderzoekjes zijn mogelijk van basisschool tot universitair niveau. #cite(<tjossem2019candle>, form: "prose") rapporteerden indrukwekkend onderzoek in de _American Journal of Physics_ en uitvoerbaar met relatief simpele middelen (gevonden door Ruud Brouwer).
+Take two candles, place them with the bottoms touching and wind a piece of aluminum foil tightly around the bottoms to keep the candles together (@fig_kaarsenwip). Stick a needle through the tiny opening between the bottoms, just a bit above the joint center of mass. Let the ends of the needles rest on the rim of two glasses, light the candles and we have a see-saw. Let students discuss and formulate an explanation. The candle pointing downwards drips most, so the downward candle looses mass and moves in upward position, and the same process continues with the other candle. Does the frequency of the see-saw change? #cite(<tjossem2019candle>, form: "prose") reported impressive research on see-sawing candles in the _American Journal of Physics_, research that can be executed with simple means. 
 
 #figure(
   image("files/kaarsenwip.jpg", width: 65%),
-  caption: [Een kaarsenwip is eenvoudig te maken.],
+  caption: [A candle see-saw is made in a minute.],
   kind: "figure",
   supplement: [Figure],
 )<fig_kaarsenwip>
 
-=== Voorkomen dat zuurstof bij de vlam van een kaars komt <voorkomen-dat-zuurstof-bij-de-vlam-van-een-kaars-komt>
+=== Preventing oxygen to reach the candle flame <voorkomen-dat-zuurstof-bij-de-vlam-van-een-kaars-komt>
 
-Steek de kaars aan en zet een groot glas ondersteboven over de vlam heen. Wat gebeurt er? De vlam dooft uit, er is geen zuurstof meer. Gebruik als dat mogelijk is drie dezelfde kaarsen met drie glazen met verschillende grootte. Welke vlam zal als eerste uitdoven? Er is dus iets in de lucht dat de vlam nodig heeft. Meer lucht zorgt voor meer van dat bestandsdeel (zuurstof).
+Light the candle, put a big glass upside down over the flame. What will happen? The flame goes out, no more oxygen. If available, use 3 identical candles with three glasses of different size. Which flame will go out first? So there is something in the air which is needed by the flame. More air, then also more of that stuff (oxygen).
 
-=== Stijgend water <stijgend-water>
+=== Rising water <stijgend-water>
 
-Laat een theelichtje drijven op water in een kom, steek de vlam aan en zet er een omgekeerd glas overheen. Als de vlam uitdooft, zal het water in het glas stijgen. Er zijn meerdere mogelijk oorzaken voor het stijgende water. De eerste is de zuurstof die opgebruikt is en maar gedeeltelijk vervangen is door CO$""_2$. De andere is het uitzetten van lucht wanneer de vlam aan is, er zal zelfs wat lucht onder het glas vandaan ontsnappen. Wanneer de vlam uitdooft, zal de lucht weer krimpen. Een derde mogelijkheid is dat er waterdamp geproduceerd wordt. Als de vlam dooft condenseert de waterdamp. Dit resulteert in een lage druk onder het glas, dus zal de luchtdruk buiten het glas het water naar binnen duwen. Je kunt een aardige discussie met leerlingen uitlokken tussen de drie mogelijke verklaringen, maar wij stemmen voor condensatie.
+Let the candle float on water in a bowl, light the flame and invert a glass over it. See the set-up in figure 11.79. When the flame extinguishes, the water rises into the glass. There are several alternative explanations for the rising water. The first is the oxygen that is used up but partly replaced by CO$""_2$. Another is the expansion of air while the flame is on, some air even escapes from under the glass and contraction when the flame stops. Yet another is that water vapour is formed during the burning which condenses when the flame stops. The result is low pressure under the glass so the air pressure outside the glass pushes the water inside. One can have interesting discussion with students about these three causes, but we vote for condensation as the main cause.
+
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/candle_water-94175a4b463bd0aea7c607f6cf51b1af.jpg", width: 70%),
   caption: [
-Wat is de juiste verklaring voor het stijgende water?
+What is the correct explanation for the rising water?
 ],
   kind: "figure",
   supplement: [Figure],
 )
 
-=== Stroming rond de vlam van een kaars <stroming-rond-de-vlam-van-een-kaars>
+=== Convection around candle flames <stroming-rond-de-vlam-van-een-kaars>
 
-Wat heeft een vlam nodig? Zuurstof en brandstof. Wat zou er gebeuren als er geen stroming is rond de vlam? De vlam dooft dan uit. Hoe kunnen we de stroming van lucht zichtbaar maken voor onze leerlingen? Je zou kunnen zeggen dat de vlam een soort windvaantje is, kijk maar naar de vorm. Een andere indicator is de beweging van de rook na het uitdoven van de vlam. De rook gaat naar boven. Je zou ook kunnen proberen om de stroming op verschillende manieren tegen te houden en te kijken welke invloed dat heeft op de vlam.
+What does a flame need? Oxygen and fuel. Now what would happen to a flame when there would be no convection around the flame? The flame would go out. How can we make the flow of air visible to our students? One could say the flame is its own windvane, just look at the shape of the flame. Another indicator is the movement of the smoke when the flame is extinguished. The smoke goes up. One could also try to obstruct the flow outside the flame in different ways and see how it affects the flame.
 
 #pagebreak()
 #box(
@@ -244,33 +246,32 @@ Wat heeft een vlam nodig? Zuurstof en brandstof. Wat zou er gebeuren als er geen
   inset: 5pt,
   radius: 1pt,
 )[
-== Anders 
+== Miscellaneous 
 ]
 
-=== Stroming: Theezakjesraket <stroming-theezakjesraket>
+=== Convection: Tea bag rocket <stroming-theezakjesraket>
 
-Haal een theezakje uit de lerarenkamer, maak het open aan twee kanten, haal de thee eruit, en maak van het theezakje een cilinder die je rechtop zet. Zorg dat er niets brandbaars in de buurt is en steek de cilinder aan van de bovenkant. Warme lucht zal naar boven toe bewegen (stroming). Op een gegeven moment zal het niet verbrandde deel van het theezakje licht genoeg zijn om met de lucht mee naar boven te bewegen. Zie #cite(<Liem1987>, form: "prose")  voor goede vragen om te stellen en uitleg om te geven. Er zijn veel #link("https://www.youtube.com/watch?v=z8evo1jr5Nk")[filmpjes]#footnote[#link("https://www.youtube.com/watch?v=z8evo1jr5Nk")[https://www.youtube.com/watch?v=z8evo1jr5Nk]].
+Take a tea bag from the teacher room, open it on two sides, take the tea out, and make the teabag into a cylinder and set it upright. Make sure there is nothing flammable nearby and then light the cylinder from the top. Hot air will start moving upward (convection). At a certain point the yet unburned part of the tea bag will be light enough to move upward with the moving air. For good questions and explanations see  #cite(<Liem1987>, form: "prose"). There are many #link("https://www.youtube.com/watch?v=z8evo1jr5Nk")[movie clips]#footnote[#link("https://www.youtube.com/watch?v=z8evo1jr5Nk")[https://www.youtube.com/watch?v=z8evo1jr5Nk]].
 
-=== Geld overleeft het vuur <geld-overleeft-het-vuur>
+=== Money surviving the flames <geld-overleeft-het-vuur>
 
-Sinds de pandemie hebben mensen vaak kleine flesjes met alcohol in hun tas. Ed heeft dit vooral veel gezien in de Filippijnen, daar hadden vrouwen ze zelfs aan hun tas hangen. Dit maakt het beroemde experiment waarin je geld verbrandt mogelijk in een leeg klaslokaal. Neem een glas of beker, voeg een beetje water toe (voordat de leerlingen het lokaal binnen komen), voeg evenveel alcohol toe (wanneer de leerlingen al in het lokaal zijn). Meng de twee vloeistoffen. Een klein beetje zout erbij om de typische blauwe alkoholvlam oranje te kleuren.
-
-_Wie heeft er een briefje geld?_ (Of gebruik je eigen geld). Week het briefje in het vloeistofmengsel. Gebruik een pincet, wasknijper, of een geïmproviseerde pincet (twee potloden met het geld ertussen) om het briefje vast te houden en steek het vervolgens aan met een lucifer. Ondanks de vlam zal het geld niet branden. De alcohol brandt, terwijl het water de temperatuur van het papier lager houdt dan 100°C tot al het water is verdampt. De 100 °C is veel lager dan de ontbrandingstemperatuur van papier, die typisch meer dan 200 °C is. In een 50-50 mengsel van alcohol en water zal de ontbrandingstemperatuur niet bereikt worden want niet al het water verdampt. Dit experiment wordt veel spannender als het als een toneelstukje wordt opgevoerd, geld lenen van een leerling kan het spannender maken. Een klein beetje zout verandert de kleur van de vlam van blauw naar oranje doordat daar natrium in zit. Onze huidige briefjes Euros absorberen niet goed, dan maar dollars gebruiken, of gewoon papier.
+Post-pandemic more people have small bottles of alcohol in their bags. I saw this especially in the Philippines, even in special small bottles which dangle from women's bags. That makes the famous money burning experiment possible in a bare classroom. Take a glass or cup, add a little water (before students enter the room), add a similar amount of cleaning alcohol (in the presence of students). Mix the two. A little bit of salt would be nice to color the flame. _Who has a dollar or Peso bill or whatever currency?_ (Or use your own). Soak the dollar bill into the mixture. Use a big tweezers, a laundry clip, or an improvised tweezer (two pencils with the paper money in between) to hold the bill and then ignite it with a match. In spite of the flame, the money does not burn. It is the alcohol that burns while the water keeps the temperature of the paper below 100  $""^o$ C until all the water has evaporated. The 100  $""^o$C is way below the ignition temperature of paper which is typically above 200  $""^o$C. In a 50-50 mixture of alcohol and water, the ignition temperature will not be reached. Theatrics can greatly increase the suspense, borrowing money from a student can make it more fun. Just a bit of salt turns the alcohol blue flame into bright orange through the presence of sodium. Some modern money is too glossy to absorb much fluid, then just use any paper.
 
 
-=== Smelten en plaattectoniek <smelten-en-plaattectoniek>
+=== Melting and plate tectonics <smelten-en-plaattectoniek>
 
-_Heeft iemand chocolade in zijn tas? Haal de verpakking eraf en houd de chocolade in je hand terwijl iedereen werkt aan deze opdracht_ (geef ze een opdracht). Na een paar minuten: _Laat je hand zien aan de klas, wat is er gebeurd? Ja, de chocolade is gesmolten. Dit is hoe smelten eruit ziet. Wat denk je dat de smelttemperatuur van chocolade ongeveer is?_ Chocolade smelt toevallig ergens tussen 33 en 37 °C, net onder de lichaamstemperatuur. Dus stop geen chocolade in je broekzak. Het langzame proces van het smelten van chocolade is leuk om te bekijken. Denk daarbij aan de asthenosfeer, de 3000 km dikke laag om de vaste kern van onze planeet. De asthenosfeer bestaat uit warme half-vloeibare steen onder de tectonische platen die bestaan uit vaste steen. Ik vergelijk het materiaal van de asthenosfeer altijd met boter of halfgesmolten chocolade. Zo kan het stromen en de tectonische platen een paar cm per jaar doen meebewegen.
+_Anybody's got some chocolate in his bag?_ Take the wrapper off and hold it in your hand while all of you work on this little assignment (give them a task). After a few minutes: show your hand to the class, _what happened?_ Yes, the chocolate melted. This is what melting looks like. _What do you think the approximate melting temperature of chocolate is?_ Chocolate happens to melt somewhere between 33 and 37 $""^o$C, just a bit below body temperature. So do not put chocolate in your pockets. The gradual process of melting chocolate is nice to observe. Think of the asthenosphere, the earth's 3000 km thick layer of hot semi-fluid rock under the tectonic plates of rock. I always think of it like butter or partly molten chocolate. So it can flow and take the tectonic plates along with it, several cm per year.
 
-=== Afkoelingseffect van kleine openingen <afkoelingseffect-van-kleine-openingen>
 
-Adem uit met de mond wijd open en voel dat op je hand (warm), blaas vervolgens door een kleine opening van de mond (koud). Alle leerlingen even zelf laten doen en voelen #cite(<Hewitt2015>). Expanderende lucht koelt af. Lucht die samengeperst wordt, warmt op (voel onderaan fietspomp, laat een leerling even een fietspompje halen). Een student wees ons op een alternatieve uitleg: #link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[entrainment]#footnote[#link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[https://www.youtube.com/shorts/Fnx9Dhpsw1Q]], dat de door een kleine opening uitgeademde lucht mengt met omgevingslucht en daardoor kouder voelt. Een toets daarvoor zou zijn om de temperatuur van die uitgeademde lucht te meten. Indien boven omgevingstemperatuur, dan entrainment, indien zelfs beneden omgevings temperatuur, dan is er een nozzle en expansie effect.
+=== Cooling effect of narrow nozzles  <afkoelingseffect-van-kleine-openingen>
+
+Exhaling with mouth wide open (warm), exhaling through small opening in lips (cold) #cite(<Hewitt2015>). Expanding air cools down. Air that is compressed heats up (feel the bottom of a bicycle pump—perhaps have a student fetch one). A student pointed out an alternative explanation: #link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[entrainment]#footnote[#link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[https://www.youtube.com/shorts/Fnx9Dhpsw1Q]]—the idea that air exhaled through a small opening mixes with the surrounding air, making it feel colder. A way to test this would be to measure the temperature of the exhaled air. If it is above the ambient temperature, then entrainment is at play; if it is actually below the ambient temperature, then a nozzle and expansion effect is occurring.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/blowopen-254ca4089ff204f89ceb3e76ee9d4af1.jpg", width: 50%),
   caption: [
-Blazen door een mond met grote opening, wat voel je?
+Blowing through an opening with a large aperture. What do you feel?
 ],
   kind: "figure",
   supplement: [Figure],

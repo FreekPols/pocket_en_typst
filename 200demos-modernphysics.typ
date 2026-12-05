@@ -41,7 +41,7 @@ Imagine the situation of shooting microscopic bullets through a double slit. Tha
 
 === Rutherford experiment <rutherford-experiment>
 
-Rutherford scattering is difficult to visualize for students. Let one student in the classroom (=the atom) hold up a bag...the Gold nucleus. Then the instructor (or a student) takes some small pieces of chalk and is blindfolded (or closes the eyes). From random positions in front of the class the instructor throws electrons in the general direction of the back of the class. The chances that the chalk hits the bag are relatively small. The smaller the bag, the smaller the number of hits. So the number of chalk pieces being bounced back says something about the size of the bag. In Rutherford's experiment, very few electrons are bounced back meaning that the nucleus only occupies a very small part of the atom. Actually, Rutherford had expected a large and soft nucleus so all electrons would get kind of stuck inside and none would bounce back. So he commented "as if you shoot bullets at a piece of paper and some bounce back!" And if that nucleus is so very small, then the repelling Coulomb force is very big due to the one over R-square term.
+Rutherford scattering is difficult to visualize for students. Let one student in the classroom (=the atom) hold up a bag...the Gold nucleus. Then the instructor (or a student) takes some small pieces of chalk and is blindfolded (or closes the eyes). From random positions in front of the class the instructor throws electrons in the general direction of the back of the class. The chances that the chalk hits the bag are relatively small. The smaller the bag, the smaller the number of hits. So the number of chalk pieces being bounced back says something about the size of the bag. In Rutherford's experiment, very few electrons bounce back meaning that the nucleus only occupies a very small part of the atom. Actually, Rutherford had expected a large and soft nucleus so all electrons would get kind of stuck inside and none would bounce back. So he commented "as if you shoot bullets at a piece of paper and some bounce back!" And if that nucleus is so very small, then the repelling Coulomb force is very big due to the one over R-square term.
 
 #pagebreak()
 #box(
@@ -76,6 +76,10 @@ Some theories of space-time such as in string theories propose more than 3 (spac
 
 You can easily visualize the concept of two merging black holes. Attach two sets of keys to the ends of a piece of string. Hold the string in the middle, and also hold one of the two ends. Ideally, you should have a small but heavy ring—such as a metal nut—threaded onto the string. Now, swing the sets of keys around so that they orbit each other; the nut will cause the distance between the two sets of keys to decrease rapidly.
 
+
 Just as with actual merging black holes, the distance between the objects shrinks while their orbital speed increases. Consequently, the frequency of the gravitational waves rises—right up until the two sets of keys merge. This makes the diagram of the gravitational waves detected by LIGO suddenly much easier to understand!
+
+
+FIGURE NEEDED
 
 #pagebreak()

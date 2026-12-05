@@ -26,7 +26,7 @@ Make an inventory of where we encounter magnets. Does anybody have something wit
 
 === Magnetizing a needle <magnetiseren-van-een-naald>
 
-Once there is a magnet in the classroom, there would also be a needle or paperclip that can be magnetized. Just rub with the magnet along the tip of the needle and then try whether the needle can now also attract or be attracted to iron objects.
+Once there is a magnet in the classroom, there would also be a needle or paperclip that can be magnetized. Just rub with the magnet in a fixed direction along the tip of the needle and then try whether the needle can now also attract or be attracted to iron objects.
 
 === Demagnetizing a needle in a flame <ontmagnetiseren-van-een-naald-in-een-vlam>
 
@@ -102,7 +102,7 @@ Let a student in front of the class hold a rope or string horizontally. Imagine 
 
 === Visualizing the Lorentz force <lorentzkracht-visualiseren>
 
-Same situation as above, let a student use the right hand to illustrate the direction of Lorentz force on each wire, both in the parallel case (attraction!) and the anti-parallel case (repulsion). Let students in their seats participate in the hand movements. If you do have the equipment, then show the attraction and repulsion of wires!
+Same situation as above, let a student use the right hand to illustrate the direction of Lorentz force on each wire due to the other wire, both in the parallel case (attraction!) and the anti-parallel case (repulsion). Let students in their seats participate in the hand movements. If you do have the equipment, then show the attraction and repulsion of wires!
 
 === Lorentz force in a coil <lorentzkracht-in-een-spoel>
 

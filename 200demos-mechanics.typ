@@ -170,7 +170,7 @@ Take two students of unequal size next to each other facing the other students i
 
   [ === Hammer and ruler <hamer-en-liniaal>
 
-Borrow a hammer and a stick and some rope or rubber bands and make the set-up of @fig_david. Teacher education student David from UTwente constructed and explained it perfectly. Can students point out the location of the center of mass?
+Borrow a hammer and a stick and some rope or rubber bands and make the setup of @fig_david. Teacher education student David from UTwente constructed and explained it perfectly. Can students point out the location of the center of mass?
 
 === Rotation, center of mass and stability <rotatie-zwaartepunt-stabiliteit>
 
@@ -258,6 +258,18 @@ Friction depends on the number of sheets.
 
 When students really need a time-out, let them interleave the pages of two books. The books cannot be pulled apart. Well-known is of course the ideal version of this experiment where two traditional telephone directories are interleaved and handles are attached to the books. Two strong people cannot pull them apart, that is not a pocket demo anymore, but it would fit in 2 minutes if the teacher shows a YouTube version.
 
+#show figure: set block(breakable: breakableDefault)
+#figure(
+  image("files/phonebook.jpg", width: 80%),
+  caption: [
+Interleaving the pages of two books makes it impossible to pull them apart.
+],
+  kind: "figure",
+  supplement: [Figure],
+) <fig_phonebook>
+
+
+
 === Friction and normal force <wrijving-en-normaalkracht>
 
 Paul Hewitt's question (see @fig_hewit) can be answered with a beautiful demonstration of a half full glass of water on the slanting surface of a table lifted a bit on one side, such that the glass just does not start sliding down. Show carefully that the glass will slide if you lift the table just a bit more. In the previous position, ask students what will happen if you will add water to the glass (for example, let them choose from the options in  @fig_hewit). Then add water, the glass remains at rest! 
@@ -279,7 +291,7 @@ Paul Hewitt's question (see @fig_hewit) can be answered with a beautiful demonst
     supplement: [Grid],
   ), 
   caption: [
-    Hewitt publishes a figure in The Physics Teacher every month. 
+    Hewitt publishes a Figuring Physics question in The Physics Teacher every month. 
     Illustration placed with permission. 
     (https://pubs.aip.org/aapt/pte/article-abstract/47/7/410/275716/BUCKET-ON-THE-ROOF?redirectedFrom=PDF)
   ],
@@ -312,9 +324,9 @@ Students rub their hands and feel the heat. Work converted into heat, or in a pe
 
 To point out the relevant forces and show what is meant by action = - reaction, not to proof it: a rubber band or piece of elastic band can always be found even in a bare classroom. A student may have a rubber band around a lunch box. Stretch it with your finger. The force of the finger on the elastic band equals the force of the elastic band on the finger. Point out that action and reaction always work on different objects. That's why we want students to properly name forces as $F_("finger on elastic band")$ and $F_("elastic band on finger")$. The teacher can also put two students in front of the class, each with one hand pushing the hand of the other student but not moving. Then one student will push so hard that the other has to move back. Is now still $"action" = - "reaction"$ or $F _("student_A on student_B") = -F_("student_B on student_A")$? Yes it is, but to understand why student B is moving backwards, one has to add the forces on student B only: $F_("student_A on student_B") + F_("friction floor on student_B")$  Remember that $F_("friction floor on student_B")$ has a direction opposite to $F_("student_B on student_A")$. But if student A cannot hold on and is displaced, it is often a matter of being pushed over, thus of moments of force (torque).
 
-As a 14 year-old Ed once won a tug of war from boys who were stronger and heavier. By keeping his center of mass close to the ground he could not be pulled over easily and could use both hands and feet to increase friction. 
+As a 14 year-old Ed once won a tug of war from boys who were stronger and heavier. By keeping his center of mass close to the ground he could not be pulled over easily and could use both hands and feet to increase friction. Freek has done the above demo with students standing on skateboards.
 \
-
+\
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
@@ -324,6 +336,10 @@ As a 14 year-old Ed once won a tug of war from boys who were stronger and heavie
 === Normal force <normaalkracht>
 
 Put a book on the table, try to push it across the table. Have a student try. Then make a pile of books (borrowed from students) and try to push. It is much more difficult; the pushing force has to be greater. So friction has something to do with the total mass of the books, or, if the normal force has been discussed, friction is proportional to the normal force exerted by the table on the books. One can have students participate and feel it themselves by having them make their own pile of notebooks or textbooks on their tables or on the writing boards of their seats.
+
+=== Friction and normal force <met-boeken-2>
+
+Take four textbooks and pile them flat on your hand and hold them up. 
   ],
 
   [
@@ -341,9 +357,7 @@ Put a book on the table, try to push it across the table. Have a student try. Th
 
 
 
-=== Friction and normal force <met-boeken-2>
-
-Take four textbooks and pile them flat on your hand and hold them up. Then with a finger of the other hand you are going to push the top book. Ask for a prediction, if you push the top book, will only the top book slide, or will two or three books slide along? Why? Then show, only the top book will slide. Friction between the second and third book is 2x friction between the first (top) and second,as friction is proportional to the normal force.
+Then with a finger of the other hand you are going to push the top book. Ask for a prediction, if you push the top book, will only the top book slide, or will two or three books slide along? Why? Then show, only the top book will slide. Friction between the second and third book is 2x friction between the first (top) and second,as friction is proportional to the normal force.
 
 
 === Friction and inclined plane <met-helling>
@@ -415,7 +429,7 @@ These two principles spread the braking force in space and time thus reducing th
 
 === Breaking or not? Protecting delicate objects<breken-of-niet-beschermen-van-fragiele-dingen>
 
-Look around for something that can break if dropped on a stone floor. Then look for things that can prevent that using the two principles. For example, pillows, not part of a bare classroom, but perhaps available in the school. Or make a pile of some student coats or other clothing. There may be some foam somewhere. Then drop a glass or an egg. How are breakable objects usually packaged in stores? Students will give examples and even may have some in their bags. How do girls make sure their cosmetic flasks do not break in their bags?
+Look around for something that can break if dropped on a stone floor. Then look for things that can prevent that using the two principles. For example, pillows, not part of a bare classroom, but perhaps available in the school. Or make a pile of some student coats or other clothing. There may be some foam somewhere. Then drop the object. How are breakable objects usually packaged in stores? Students will give examples and even may have some in their bags. How do girls make sure their cosmetic flasks do not break in their bags?
 
 
 
@@ -432,7 +446,8 @@ Look around for something that can break if dropped on a stone floor. Then look 
 ]
 
 === Visualizing motion
-Of course you should have prepared a motion sensor and computer, but you were too late. No problem, letting your students graph the teacher's motions in front of them and with immediate teacher diagnostic assessment and feedback will do equally well or better.
+Of course you should have connected a motion sensor with the computer and tested it, but you were too late. No problem, letting your students graph the teacher's motions in front of them and with immediate teacher diagnostic assessment and feedback will do equally well or even better.
+
 Walk across the front of the room and let students sketch distance vs. time graphs for each motion.
 
 + at constant speed, 
@@ -442,17 +457,16 @@ Walk across the front of the room and let students sketch distance vs. time grap
 + walking forward and backward,
 + etc.  
 
-
-As soon as students are sketching, walk around the classroom. Make sure to look at the resulting student graphs, discover conceptual errors, and react individually or in plenary, and give students a chance to do it correctly in the next walking exercise. This is very enjoyable for teacher and students as progress is very visible. Typical student mistakes are well known and useful to confront #cite(<Berg2000a>). For example, in walking forward and backward students want to go back along the same graph, but that is going back in the time! One can also reverse the exercise, give students a graph, ask one student to perform the motion in front with instructions of classmates.
+As soon as students are sketching, walk around the classroom. Make sure to look at the resulting graphs, discover conceptual errors, and provide individually or in plenary feedback. Give students a chance to do it correctly in the next walking exercise. This is very enjoyable for teacher and students as progress is very visible. Typical student mistakes are well known and useful to confront #cite(<Berg2000a>). For example, in walking forward and backward students want to go back along the same graph, but that is going back in the time! One can also reverse the exercise, give students a graph, ask one student to perform the motion in front with instructions of classmates.
 
 #tipBlock[
 Students should right away start sketching the graphs and not waste time on drawing and perfecting the axes of the coordinate system.
 ]
 
 === Relative motion <relatieve-beweging>
-Student *A* walks with a low constant velocity in front of the class from left to right. student *B* starts later, walks faster and overtakes student *A*. #emph[At the moment that *B* is next to *A*, are the velocities the same or different?] 
+Student *A* walks with a low constant velocity in front of the class from left to right. Student *B* starts later, walks faster and overtakes student *A*. #emph[At the moment that *B* is next to *A*, are the velocities the same or different?] 
 
-Strange question you will think, but some people will answer equal (misconception). In a traffic court case in the USA this opinion was even espoused by a judge. If none of your students go wrong here, then never do this demo again. Also have your students draw position time diagrams for A and B in the same graph (see the previous demo).
+Strange question you will think, but some people will answer equal (misconception). In a traffic court case in the USA this opinion was even espoused by a judge. If none of your students go wrong here, then never do this demo again. Also have your students draw position time diagrams for *A* and *B* in the same graph (see the previous demo).
 
 #pagebreak()
 
@@ -466,7 +480,7 @@ Strange question you will think, but some people will answer equal (misconceptio
 ]
 === Free fall independent of mass  <vrije-val-onafhankelijk-van-massa>
 
-Take a big and a small pebble or a 5 cent and a Euro 2 coin, or break a piece of chalk into a small and a big piece and keep them between thumb and index finger such that the lowest ends are at the same level. Ask students to predict which one will hit the floor first if released simultaneously. Discuss predictions and reasons. Then let go, repeat until all observers agree. Explain. Alternatively use big and small coins or stones on your flat hand and pull your hand away from under the stones. For a moredetailed description, see #cite(<showdefysica1>, supplement: [p16-18], form: "prose").
+Take a big and a small pebble or a 5 cent and a Euro 2 coin, or break a piece of chalk into a small and a big piece and keep them between thumb and index finger such that the lowest ends are at the same level. Ask students to predict which one will hit the floor first if released simultaneously. Discuss predictions and reasons. Then let go, repeat until all observers agree. Explain. Alternatively use big and small coins or stones on your flat hand and pull your hand away from under the stones. For a more detailed description, see #cite(<showdefysica1>, supplement: [p16-18], form: "prose").
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -490,12 +504,12 @@ Can we accelerate our hands more than g?
 
 === Can we accelerate our hands more than g? Show!? Laat zien! <kunnen-we-onze-handen-versnellen-met-meer-dan-g-laat-zien>
 
-Ask the question, let students answer, good chance they come up with a matching experiment. Easy actually, hold your hand flat with a stone or anything on it, then move the hand quickly down. The stone or other objects will be slower, there will be space between the objects and your hand. Students can do this in their seats. Make sure the hands are only accelerated down and not first up.
+Ask the question stated in the title, let students answer, good chance they come up with a matching experiment. Easy actually, hold your hand flat with a stone or anything on it, then move the hand quickly down. The stone or other objects will be slower, there will be space between the objects and your hand. Students can do this in their seats. Make sure the hands are only accelerated down and not first up.
 
 
 #v(1em)
 
-=== Fall and Air Drag  <val-en-luchtweerstand>
+=== Fall and air drag  <val-en-luchtweerstand>
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
@@ -520,19 +534,19 @@ Now let a sheet of paper drop. It swirls and drops slowly. Then crumple it, it d
 
 === Friction in liquids <vloeistof-wrijving>
 
-In air small and big pebbles usually fall with the same acceleration g. Over short distances air friction can be neglected. Would that also be the case when stones fall in water? Could you investigate that in an aquarium or a pale of water? Take stones with a different surface to mass ratio.
+In air, small and big pebbles usually fall with the same acceleration $g$. Over short distances air friction can be neglected. Would that also be the case when stones fall in water? Could you investigate that in an aquarium or a pale of water? Take stones with a different surface to mass ratio. Let students discuss the differences between this motion with the motion in air.
 
 === Investigating fall with friction with paper baskets   <papieren-bakjes>
 
 #let fig = [#figure(
-image("files/qrcode_ELDJPqVrRZQ-50103670c9253f03265bc2fb0f890cf4.svg", width: 3cm) ,
+image("files/qrcode_ELDJPqVrRZQ-50103670c9253f03265bc2fb0f890cf4.svg", width: 2.8cm) ,
 
 ) <vid_2>
 ]
 #let body = [From one half A4, it is easy to fold a rectangular basket and staple it and add unused parts of the half A4 into the basket. A sheet of paper swirls down. However, the basket falls with an almost constant velocity. It is possible to convert this demonstration into a laboratory investigation in which students could investigate the influence of area and mass of the paper basket on the time it needs to fall from a certain height.]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-A first approximation could be the formula $t = frac(h dot.op A, m)$. , so one would predict that doubling height $h$ or doubling area $A$ would result in doubling the fall time $t$. These predictions can be checked by holding an area $2A$ basket at half the height of the area $A$ basket, release them and they should reach the floor at about the same time if the model is correct. For area it appears to fit, or would the air friction scale with $v^2$ rather than $v$? However, for mass $t$ scales with $m^(-frac(1,2))$. No stopwatch needed. An early version of this experiment can be found in #cite(<rogers2011physics>, supplement: [pg.167]).
+A first approximation could be the formula $t = frac(h dot.op A, m)$, so one would predict that doubling height $h$ or doubling area $A$ would result in doubling the fall time $t$. These predictions can be checked by holding an area $2A$ basket at half the height of the area $A$ basket, release them and they should reach the floor at about the same time if the model is correct. For area it appears to fit, or would the air friction scale with $v^2$ rather than $v$? However, for mass $t$ scales with $m^(-frac(1,2))$. No stopwatch needed. An early version of this experiment can be found in #cite(<rogers2011physics>, supplement: [pg.167]).
 
 #show figure: set block(breakable: false)
 #figure([
@@ -596,11 +610,11 @@ A falling balloon offers many possibilities to investigate air friction. You can
 
 === With water <met-water>
 
-Throw anything away from you, its path looks like a parabola. Now display it all at the same time, ask a plastic water bottle from one of the students, make a hole near the bottom on the side and squeeze it, nice parabola. Better visible if you use ice tea or other colored drinks instead of plain water. Compensate the student for the loss of the bottle and clean up if you forgot to bring a basin.
+Throw anything away from you, its path looks like a parabola. Now display the full trajectory at the same time, ask a plastic water bottle from one of the students, make a hole near the bottom on the side and squeeze it, nice parabola. Better visible if you use ice tea or other colored drinks instead of plain water. Compensate the student for the loss of the bottle and clean up if you forgot to bring a basin.
 
 === Independence of horizontal and vertical motion <onafhankelijkheid-van-verticale-en-horizontale-beweging>
 
-Ed's wife Daday, also a physics teacher, made a clever device ( @fig_1462) to show that the vertical motion and the parabolic motion of a projectile experience the same vertical acceleration. A free-falling coin and a simultaneously horizontally launched coin from the same height, will reach the floor at the same time. Just listen. To construct the launcher, just fold a piece of thin metal from a can over the end of a ruler.
+Ed's wife Daday, also a physics teacher, made a clever device (@fig_1462) to show that the vertical motion and the parabolic motion of a projectile experience the same vertical acceleration. A free-falling coin and a simultaneously horizontally launched coin from the same height, will reach the floor at the same time. Just listen. To construct the launcher, just fold a piece of thin metal from a can over the end of a ruler.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -614,7 +628,7 @@ Bending the ruler and letting it go launches one coin horizontally and causes th
 
 === Relative motion <en-relatieve-beweging>
 
-Walk with constant velocity while throwing a piece of chalk or a coin or a tennis ball straight up. It lands in your hand, *not* behind you. So it had the same horizontal velocity as you when launched! In sports with balls the magnitude of the starting velocity plays a big role, for example, with a soccer player who tries to kick the ball into the goal directly without stopping the ball first.
+Walk with constant velocity while throwing a piece of chalk or a coin or a tennis ball straight up. It lands in your hand, _not_ behind you. So it had the same horizontal velocity as you when launched! In sports with balls, the magnitude of the starting velocity plays a big role. Consider for instance a soccer player who tries to kick the ball into the goal directly without stopping the ball first.
 
 #pagebreak()
 
@@ -630,22 +644,17 @@ Walk with constant velocity while throwing a piece of chalk or a coin or a tenni
 === With sticks, brooms, or a hammer <met-stokken-een-bezem-en-een-hamer>
 
 #let fig = figure(
-image("files/qrcode_Ft9UD_xbqxQ-a35efe5066cbbd6bcff954bbc6d41724.svg", width: 3cm),
+image("files/qrcode_Ft9UD_xbqxQ-a35efe5066cbbd6bcff954bbc6d41724.svg", width: 2.8cm),
 
 )
 #let body = [Start with #link(<met-een-glas-water>)[demo 4.1.1 about linear inertia with a glass of water]. Inertia is resistance against acceleration. Then put a ballpoint straight up on your hand and try to balance it. You may invite the students to do the same. It is impossible, it will tip over immediately. Now find somewhere in the classroom a meter stick, or a broom, or any stick longer than the ballpoint. Put it straight up on the hand and try to balance it. That works quite well. The object resists rotational acceleration ..... _rotational inertia!_]
-
 
 #grid(
   columns: (1fr, auto),
   gutter: 1em,
   align: top,
 
-  [#wrap-content(fig, body, align: left, column-gutter: 1em)
-       
-The longer the object, the greater the rotational inertia, the easier it is to balance it. If then on top of the object there is an extra weight, like with a broom upside down, then it becomes easier yet. If you can find a hammer, you can show that it is easy to balance if the weight is up and difficult if the weight is down (metal top part on your finger). The taller the object and the farther the center of mass is from the pivot point on the hand, the greater the rotational inertia. Rotational inertia is rarely included in high school physics, but that is no reason not to demonstrate it! \ Source: my late former student Alfredo Guirit, from Tagbilaran, Bohol, Philippines.
-
-  ],
+  [#wrap-content(fig, body, align: left, column-gutter: 1em) The longer the object, the greater the rotational inertia, the easier it is to balance it. If then on top of the object there is an extra weight, like with a broom upside down, then it becomes easier yet. If you can find a hammer, you can show that it is easy to balance if the weight is up and difficult if the weight is down (metal top part on your finger). The taller the object and the farther the center of mass is from the pivot point on the hand, the greater the rotational inertia. Rotational inertia is rarely included in high school physics, but that is no reason not to demonstrate it! \ Source: my late former student Alfredo Guirit, from Tagbilaran, Bohol, Philippines.  ],
 
   [
     #align(right)[
@@ -696,7 +705,7 @@ Now that you have two rolls of toilet paper .... put them on a slope, for exampl
   gutter: 1em,
   align: top,
 
-  [ Make the set-up of @fig_ri3, preferably with a breakable object on one side of the string such as a porcelain cup, but any object will do. At the other end of the string put another object such as a bolt or a screw or a set of keys, whatever. There is a pen or pencil in the left hand as a kind of pulley. Then let students predict, _If I let go of the string, what will happen?_ The teacher feigns some uncertainty or even fear, would this go alright? Let go! The weight will be greatly accelerated and wind itself very quickly around the pencil. 
+  [ Make the setup of @fig_ri3, preferably with a breakable object on one side of the string such as a porcelain cup, but any object will do. At the other end of the string put another object such as a bolt or a screw or a set of keys, whatever. There is a pen or pencil in the left hand as a kind of pulley. Then let students predict, _If I let go of the string, what will happen?_ The teacher feigns some uncertainty or even fear, would this go alright? Let go! The weight will be greatly accelerated and wind itself very quickly around the pencil. 
   ],
 
   [
@@ -746,13 +755,13 @@ For safety measures, cover the floor.
 
 #let fig = [#figure(
   image("files/02-15CircularMotionE-47c1efb68bf14a96578a9bf2af94ef8c.jpg", width: 5cm),
-  caption: [Demonstrating circular motion using \ a rope, pvc tube and some small weights.],
+  caption: [Demonstrating circular motion using \ a string, pvc tube and some small weights.],
   kind: "figure",
   supplement: [Figure],
 )<fig_cmen>
 ]
     
-#let body = [Now that we have the nice set-up of  @fig_cmen, we better also use it to investigate properties of circular motion. While the stopper is moving, you will cut the string with scissors just above the weight. Draw a circle on the board and let students predict whether the stopper will fly off radially or tangentially (draw the two possibilities). Let students write a prediction with a reason. Then cut the string when the stopper is moving away from the students.]
+#let body = [Using the setup of  @fig_cmen we can investigate properties of circular motion. While the stopper is moving, you will cut the string with scissors just above the weight. Draw a circle on the board and let students predict whether the stopper will fly off radially or tangentially (draw the two possibilities). Let students write a prediction with a reason. Then cut the string when the stopper is moving away from the students.]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
@@ -765,11 +774,11 @@ For safety measures, cover the floor.
 
   [=== With string and stopper 2 <met-draadje-en-rubberen-dop>
 
-Just like in the earlier rotational inertia experiment, show what happens to the velocity of the stopper when reducing or increasing the radius by pulling or releasing the string in the set-up of @fig_cmen. Show also what happens to the velocity when you add weights while trying to keep the radius constant. You may want to link this to a video of a spinning figure skater with arms wide or next to the body.
+Just like in the earlier rotational inertia experiment, show what happens to the velocity of the stopper when reducing or increasing the radius by pulling or releasing the string in the setup of @fig_cmen. Show also what happens to the velocity when you add weights while trying to keep the radius constant. You may want to link this to a video of a spinning figure skater with arms wide or next to the body.
     
 === Quantitative <kwantitatief>
 
-It is possible to make this into a quantitative demonstration supporting the formula  $F = frac(m v^2, r)$by computing the velocity from measurement of the period $T$ with a stopwatch or video from a mobile phone. Make sure to independently vary $F$ and $r$ while controlling for respectively $r$ and $F$.
+It is possible to make this into a quantitative demonstration supporting the formula  $F = frac(m v^2, r)$ by computing the velocity from measurement of the period $T$ with a stopwatch or video from a mobile phone. Make sure to independently vary $F$ and $r$ while controlling for respectively $r$ and $F$.
 
 === With water
 
@@ -839,7 +848,7 @@ Take a student's bag with books, hold it at arm's length and then hold it next t
   supplement: [Grid],
 )
 ],
-  caption: [Feel the torque.],
+  caption: [Feel the torque (on the right).],
   kind: "figure",
   supplement: [Figure],
 ) <fig_gesterkt_arm>
@@ -861,7 +870,7 @@ Drop anything and you get conversion from potential into kinetic energy, rub you
 
 === Work and kinetic energy <arbeid-en-kinetische-energie>
 
-There are rulers with a gutter. Let a marble roll down and investigate the relationship between initial height of the marble and the displacement of a cup (@fig_ruler_marb) or wedge of carton that is placed on a piece of graph paper. The demo can also be executed as a cheap but very useful lab activity in a bare classroom. Qualitatively this is a nice example of the relationship between potential energy, kinetic energy, and work. Qualitatively there is still a little problem, does the rotation of the marble have influence on the results? #cite(<Kruit2018>, form: "prose") used this experiment to measure investigation skills of students in grades 5 and 6. See also #cite(<Farmer2012>, form: "prose").
+There are rulers with a gutter. Let a marble roll down and investigate the relationship between initial height of the marble and the displacement of a cup (@fig_ruler_marb) or wedge of carton that is placed on a piece of graph paper. The demo can also be executed as a cheap but very useful lab activity in a bare classroom. Qualitatively this is a nice example of the relationship between potential energy, kinetic energy, and work. Quantitatively there is still a little problem, does the rotation of the marble have influence on the results? #cite(<Kruit2018>, form: "prose") used this experiment to measure investigation skills of students in grades 5 and 6. See also #cite(<Farmer2012>, form: "prose").
 
 #show figure: set block(breakable: breakableDefault)
 #figure(

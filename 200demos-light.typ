@@ -13,7 +13,7 @@
 ]]
 In the bare classroom there is scattered light from outside, sometimes direct sunlight. There are lamps in the ceiling and there are the little flashlights on the mobile telephones of students as well as light from the telephone screens. The teacher may even have a laser pointer in his/her pocket. It should be possible to show many optics phenomena with those different sources of light.
 
-The nicest start of lessons on optics is in a totally dark room with at most a lighted candle. But a bare classroom is unlikely to have the necessary thick black curtains. Well, improvise with a candle, _let there be light!_ I strongly suggest you go through some very basics that rarely make it into an optics lesson and try to assess some preconceptions of your students. Why not use some multiple-choice questions like the following #cite(<van1990student> ):
+The nicest start of lessons on optics is in a totally dark room with at most a lighted candle. But a bare classroom is unlikely to have the necessary thick black curtains. Well, improvise with a candle, _let there be light!_ We strongly suggest you go through some very basics that rarely make it into an optics lesson and try to assess some preconceptions of your students. Why not use some multiple-choice questions like the following #cite(<van1990student> ):
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -25,11 +25,17 @@ Figures from #cite(<stead1980exploring>), with permission.
   supplement: [Figure],
 )
 
-+ A candle is burning in day light. The light of the candle: 
-A. stays on the candle, \
-B. comes out halfway towards you, \
-C. comes out until you,\
-D. moves away from the candle until obstructed.
+#set enum(numbering: "1.")
+
++ A candle is burning in day light. The light of the candle:
+  #enum(
+    numbering: "A.",
+    indent: 1em,
+    [stays on the candle,],
+    [comes out halfway towards you,],
+    [comes out until you,],
+    [moves away from the candle until obstructed.]
+  )
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -43,10 +49,16 @@ D. moves away from the candle until obstructed.
 
 #set enum(start: 2)
 + Now there is a power outage in the evening, and you are using a candle. The light from the candle: \
-A. Stays on the candle \
-B. Spreads until about halfway to you \
-C. Spreads to you \
-D. Spreads until it hits something
+  #enum(
+    numbering: "A.",
+    start: 1,
+    indent: 1em,
+    [stays on the candle,],
+    [spreads until about halfway to you,],
+    [spreads to you,],
+    [spreads until it hits something.]
+  )
+
 #set enum(start: 1)
 
 #pagebreak()
@@ -62,20 +74,41 @@ D. Spreads until it hits something
 
 #set enum(start: 3)
 + Now there is a lamp. The light from the lamp: \
-A. Stays on the lamp \
-B. Spreads until about halfway to you \
-C. Spreads to you \
-D. Spreads until it hits something
+  #enum(
+    numbering: "A.",
+    start: 1,
+    indent: 1em,
+    [stays on the lamp,],
+    [spreads until about halfway to you,],
+    [spreads to you,],
+    [spreads until it hits something.]
+  )
 #v(1em)
 #set enum(start: 4)
 + Next, it is evening. Light from the lamp: \
-A. Stays on the lamp \
-B. Spreads until about halfway to you \
-C. Spreads to you \
-D. Spreads until it hits something
+  #enum(
+    numbering: "A.",
+    start: 1,
+    indent: 1em,
+    [stays on the lamp,],
+    [spreads until about halfway to you,],
+    [spreads to you,],
+    [spreads until it hits something.]
+  )
 \
-\
-A light source (such as a candle or a lamp) emits light in all directions. Light is not something that simply hovers or remains stationary above a candle or around a lamp; rather, new light is constantly being emitted and travels outward at great speed until it strikes something—for instance, our eye. If you place a lit candle outdoors, its light propagates over vast distances. By using binoculars—which collect light via a lens much larger than the human pupil—you can see the candle from a great distance. At night we can see stars from light years away, with big telescopes even way beyond that.
+A light source emits light in all directions. Light is not something that simply hovers or remains stationary above a candle or around a lamp; rather, new light is constantly being emitted and travels outward at great speed until it strikes something—for instance, our eye. If you place a lit candle outdoors, its light propagates over vast distances. By using binoculars—which collect light via a lens much larger than the human pupil—you can see the candle from a great distance. At night we can see stars from light years away, with big telescopes even way beyond that.
+
+
+#show figure: set block(breakable: breakableDefault)
+#figure(
+  image("files/rainbow.jpg", width: 100%),
+  caption: [
+If you are lucky, you don't need any equipment to see and discuss spectacular light phenomena.
+],
+  kind: "figure",
+  supplement: [Figure],
+) <fig_rainbow>
+
 
 #set enum(start: 1)
 

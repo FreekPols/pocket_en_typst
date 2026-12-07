@@ -21,7 +21,7 @@
   [*Cover design*], [Freek Pols],
   [],
   [],
-  [*ISBN/EAN:*], [XXXX],
+  [*ISBN/EAN:*], [9789087970239],
   [*Order:*], [
     You can order the book via\
     https://www.nvonwebshop.nl/
@@ -29,7 +29,7 @@
   [],
   [],
   [*NVON-secretariat*  ], [secretariaat\@nvon.nl],
-  [*Reference*], [van den Berg, E. \& Pols, F. (2026). Pocketdemos. NVON.]
+  [*Reference*], [van den Berg, E. \& Pols, F. (2027). Pocketdemos. NVON.]
 )
 
 
@@ -56,7 +56,7 @@ grid(
   ],
 
   [
-    *REEKS 22* \
+    *REEKS 24* \
    
   ]
 ) + [

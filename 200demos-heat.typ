@@ -21,7 +21,7 @@
 ]
 === Hand as thermometer <temperatuurgevoel>
 
-Some classrooms have hot and cold water. If yours does not have, then send a student to quickly to get 3 beakers of water, one hot, one lukewarm, and one cold. Then let some (or all!) students put one finger in hot water and one in cold and then transfer both fingers to lukewarm. What do you feel?
+Some classrooms have hot and cold water. If yours does not have, then send a student to quickly to get 3 beakers of water, one hot, one lukewarm, and one cold. Then let some (or all!) students put one finger in hot water and one in cold and then transfer both fingers to lukewarm. What do you feel? Or let a few students feel and suggest the rest to do this at home.
 
 === Adding temperatures or not? Intensive versus extensive variables <temperatuur-optellen-of-niet-intensieve-versus-extensieve-variabelen>
 
@@ -45,7 +45,7 @@ A. 20  $""^o$C,
 B. 40  $""^o$C, or  
 
 C. just a bit less than 40  $""^o$C? \
-Nobody will get that wrong? Well, take a blind vote (students close their eyes and raise their hands with one finger for A, two for B, and 3 for C). You can check by having a student put the finger in a single glass and in the container with the contents of two glasses together.
+Nobody will get that wrong? Well, take a blind vote (students close their eyes and raise their hands with one finger for A, two for B, and 3 for C). You can check by having a student put the finger in a single glass and in the container with the contents of two glasses together. The finger is a poor sensor of temperature, but here sufficient.
 
 #pagebreak()
 #figure(
@@ -68,7 +68,7 @@ Here quite a few students will go wrong. One could ask similar questions about o
 
 === Heat and friction <warmte-en-wrijving>
 
-Rub your hands, what do you feel? Stretch a rubber band several times and hold it on your upper lip to feel the rise in temperature. Stretch a rubber band several times and then hold it just above your upper lip to feel the increased temperature, mechanical energy is converted into thermal energy.
+Rub your hands, what do you feel? Stretch a rubber band several times and then hold it just above your upper lip to feel the increased temperature, mechanical energy is converted into thermal energy.
 
 #pagebreak()
 #box(
@@ -86,7 +86,7 @@ Metals take up heat easily from fingers/hands because that heat energy spreads d
 
 === Convection <stroming>
 
-What are the hot spots of our body and what are the cold spots, for example when we are outside in winter? How do we explain that? Blood circulation, distance to the main arteries, convection! How is that for birds that stand with their legs in cold water for a long time, for example herons? The blood flow downwards is right next to the blood flow upwards. Cold blood that flows back up from the lower part of the legs is warmed by heat from the blood flow downwards. This way, the temperature difference between the legs and the cold water is smaller and less heat is "lost".
+What are the hot spots of our body and what are the cold spots, for example when we are outside in winter? How do we explain that? Blood circulation, distance to the main arteries, convection! How is that for birds that stand with their legs in cold water for a long time, for example herons? The blood flow downwards is right next to the blood flow upwards. Cold blood that flows back up from the lower part of the legs is warmed by heat from the blood flow downwards. This way, the temperature difference between the legs and the cold water is smaller and less heat is "lost" to the cold water.
 
 === Energy transport: conduction, convection, evaporation, radiation <energietransport-geleiding-stroming-straling>
 
@@ -95,7 +95,7 @@ Remember that "heat transport" can take place through conduction, convection, ra
 
 === Conduction, convection, radiation with a match or lighter  <geleiding-stroming-straling-met-een-kaars>
 
-Approach the flame of a candle from above. What you feel is heat from conduction, convection, or radiation? Now from the side, can you get closer? Is that heat from conduction, convection, or radiation? Above the flame is mainly convection of hot air although there will also be radiation, you can make that convection visible by projecting the flame onto a screen (an A4). The shape of the flame (elongated) indicates convection. The heat at some distance to the side is mainly from radiation.
+Approach the flame of a candle from above. What you feel is that heat from conduction, convection, or radiation? Now from the side, can you get closer? Is that heat from conduction, convection, or radiation? Above the flame is mainly convection of hot air although there will also be radiation, you can make that convection visible by projecting the flame onto a screen (an A4). The shape of the flame (elongated) indicates convection. The heat at some distance to the side is mainly from radiation. To feel conduction, hold a coin or tea spoon partly in the flame
 
 === Conduction with a candle <geleiding-met-een-kaars>
 
@@ -125,7 +125,7 @@ In winter in cold countries look at the windows, why is there water on the insid
 
 === Evaporation and diffusion, calibration <verdamping-en-convectie-ijking-kalibratie>
 
-There must be a student with a bottle of perfume in her bag. Open it, and after a while we can smell it from a distance. Let students put up their hands the moment they smell it. So you can see diffusion happening. This can also start a discussion about calibration as the sensitivity of the noses of students might differ much, students at the same distance from the bottle might still sense their first smell at different times. 
+There must be a student with a bottle of perfume in her bag. Open it, and after a while we can smell it from a distance. Let students put up their hands the moment they smell it. So you can see diffusion propagating. This can also start a discussion about calibration as the sensitivity of the noses of students might differ much, students at the same distance from the bottle might still sense their first smell at different times. 
 
 === Sublimation <sublimatie>
 
@@ -142,7 +142,7 @@ The above experiment will also work with a piece of solid soap, there should be 
 ]
 === Keeping water warm <water-warm-houden>
 
-Take two beakers of hot water, or better, take a full thermos and two beakers and some additional material such as saucers, a towel, old newspaper. _I am going to fill the two beakers with hot water. How can I keep it warm longer? How do I prevent conduction, how convection and evaporation, how radiation?_ Take student suggestions, then insulate one beaker and use the other as control. Having two thermometers would be a great help, otherwise use the finger of one of the students. While waiting for the cooling, give students some questions or problem solving to chew on. I used to do this as a lab activity for all students but then with thermometers. In a first round they would just measure cooling of two open glasses to practice taking temperature-time measurements. In a second round they would insulate one glass in whichever way and compare with the uninsulated glass. In a third round they learned first about heat transfer through conduction, convection, and radiation and then redesigned the insulation. That third round resulted then in quite good Joule meters, good enough to do specific heat measurements #cite(<Berg1987>).
+Take two beakers of hot water, or better, take a full thermos and two beakers and some additional material such as saucers, a towel, old newspaper. _I am going to fill the two beakers with hot water. How can I keep it warm longer? How do I prevent conduction, how convection and evaporation, how radiation?_ Take student suggestions, then insulate one beaker and use the other as control. Having two thermometers would be a great help, otherwise use the finger of one of the students. While waiting for the cooling, give students some questions or problem solving to chew on. I used to do this as a lab activity for all students but then with thermometers. In a first round they would just measure cooling of two open glasses to practice taking temperature-time measurements and drawing graphs. In a second round they would insulate one glass in whichever way and compare with the uninsulated glass. In a third round they learned first about heat transfer through conduction, convection, and radiation and then redesigned the insulation. That third round resulted then in quite good Joule meters, good enough to do specific heat measurements with these improvised Joule meters #cite(<Berg1987>).
 
 === Cooling water quickly <water-snel-afkoelen>
 
@@ -168,7 +168,7 @@ Then let students think of explanations and follow-up experiments to test their 
 
 === Candle, what is it that burns? <kaars-wat-brandt-er-gedoofde-kaars-op-afstand-aansteken>
 
-Try lighting the solid wax, it does not burn. Look at the molten wax, as if it does not burn. Turn the candle upside down, the flame gets extinguished. The liquid wax kills the flame! What is it then that burns? Light the candle, then extinguish it, and then quickly hold a lighted match at some 5 - 10 cm from the candle in the resulting whitish smoke. Wow, a flame again. It was the wax *vapor* that can easily be ignited. When the wick is lighted, it burns, it melts the wax, it heats the wax until vapor creeps up the wick through *capillarity* and the vapor is what burns. There is a small distance between liquid wax and the bottom of the flame. So the vapor burns at a few millimeters above the liquid wax #cite(<Hammack2016>).
+Try lighting the solid wax, it does not burn. Look at the molten wax, as if it does not burn. Turn the candle upside down, the flame gets extinguished. The liquid wax kills the flame! What is it then that burns? Light the candle, then extinguish it, and then quickly hold a lighted match at some 5 - 10 cm from the candle in the resulting whitish smoke. Wow, a flame again. It was the wax *vapor* that can easily be ignited. When the wick is lighted, it burns, it melts the wax, it heats the wax until liquid creeps up the wick through *capillarity* and becomes vapor that burns. There is a small distance between liquid wax and the bottom of the flame. So the vapor burns at a few millimeters above the liquid wax #cite(<Hammack2016>).
 
 
 
@@ -185,7 +185,7 @@ columns: 2,
 )
 ],
   caption: [
-Attempting to light a match with and without a piece of wire mesh placed between the flame and the match. Due to the conduction—and consequent dispersal—of heat, the match fails to ignite.
+Attempting to light a match with (left) and without (right) a piece of wire mesh placed between the flame and the match. Due to the conduction—and subsequent dispersal—of heat by the wire mesh, the match fails to ignite.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -207,7 +207,7 @@ Where is the soot in a candle flame? Explore this with a coin that you hold in t
 
 === A candle see-saw <een-kaarsenwip>
 
-Take two candles, place them with the bottoms touching and wind a piece of aluminum foil tightly around the bottoms to keep the candles together (@fig_kaarsenwip). Stick a needle through the tiny opening between the bottoms, just a bit above the joint center of mass. Let the ends of the needles rest on the rim of two glasses, light the candles and we have a see-saw. Let students discuss and formulate an explanation. The candle pointing downwards drips most, so the downward candle looses mass and moves in upward position, and the same process continues with the other candle. Does the frequency of the see-saw change? #cite(<tjossem2019candle>, form: "prose") reported impressive research on see-sawing candles in the _American Journal of Physics_, research that can be executed with simple means. 
+Take two candles, place them with the bottoms touching and wind a piece of aluminum foil tightly around the bottoms to keep the candles together (@fig_kaarsenwip). Stick a needle through the tiny opening between the bottoms, just a bit above the joint center of mass. Let the ends of the needles rest on the rims of two glasses, light the candles and we have a see-saw. Let students discuss and formulate an explanation. The candle pointing downwards drips most, so the downward candle looses mass and moves in upward position, and the same process continues with the other candle. Does the frequency of the see-saw change? #cite(<tjossem2019candle>, form: "prose") reported impressive research on see-sawing candles in the _American Journal of Physics_, research that can be executed with simple means. 
 
 #figure(
   image("files/kaarsenwip.jpg", width: 65%),
@@ -222,7 +222,7 @@ Light the candle, put a big glass upside down over the flame. What will happen? 
 
 === Rising water <stijgend-water>
 
-Let the candle float on water in a bowl, light the flame and invert a glass over it. See the set-up in figure 11.79. When the flame extinguishes, the water rises into the glass. There are several alternative explanations for the rising water. The first is the oxygen that is used up but partly replaced by CO$""_2$. Another is the expansion of air while the flame is on, some air even escapes from under the glass and contraction when the flame stops. Yet another is that water vapour is formed during the burning which condenses when the flame stops. The result is low pressure under the glass so the air pressure outside the glass pushes the water inside. One can have interesting discussion with students about these three causes, but we vote for condensation as the main cause.
+Let the candle float on water in a bowl, light the flame and invert a glass over it. See the set-up in figure 11.79. When the flame extinguishes, the water rises into the glass. There are several alternative explanations for the rising water. The first is the oxygen that is used up but partly replaced by water vapor and CO$""_2$. Another is the expansion of air while the flame is on, some air even escapes from under the glass and then there is contraction of air when the flame stops. Yet another is that water vapour is formed during the burning which condenses when the flame stops. The result is low pressure under the glass so the air pressure outside the glass pushes the water inside. One can have interesting discussion with students about these three causes, but we vote for condensation as the main cause.
 
 
 #show figure: set block(breakable: breakableDefault)
@@ -265,7 +265,7 @@ _Anybody's got some chocolate in his bag?_ Take the wrapper off and hold it in y
 
 === Cooling effect of narrow nozzles  <afkoelingseffect-van-kleine-openingen>
 
-Exhaling with mouth wide open (warm), exhaling through small opening in lips (cold) #cite(<Hewitt2015>). Expanding air cools down. Air that is compressed heats up (feel the bottom of a bicycle pump—perhaps have a student fetch one). A student pointed out an alternative explanation: #link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[entrainment]#footnote[#link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[https://www.youtube.com/shorts/Fnx9Dhpsw1Q]]—the idea that air exhaled through a small opening mixes with the surrounding air, making it feel colder. A way to test this would be to measure the temperature of the exhaled air. If it is above the ambient temperature, then entrainment is at play; if it is actually below the ambient temperature, then a nozzle and expansion effect is occurring.
+Exhaling with mouth wide open (warm), exhaling through small opening in lips (cold) #cite(<Hewitt2015>). Expanding air cools down. Air that is compressed heats up (feel the bottom of a bicycle pump—perhaps have a student fetch one). A university student pointed out an alternative explanation: #link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[entrainment]#footnote[#link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[https://www.youtube.com/shorts/Fnx9Dhpsw1Q]]—the idea that air exhaled through a small opening mixes with the surrounding air, making it feel colder. A way to test this would be to measure the temperature of the exhaled air. If it is above the ambient temperature, then entrainment is at play; if it is actually below the ambient temperature, then a nozzle and expansion effect is occurring.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(

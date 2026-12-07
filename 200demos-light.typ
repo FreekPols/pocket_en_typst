@@ -42,7 +42,7 @@ D. moves away from the candle until obstructed.
 )
 
 #set enum(start: 2)
-+ Now there is a power outage in the evening, and you are using a candle. The light from the candle \
++ Now there is a power outage in the evening, and you are using a candle. The light from the candle: \
 A. Stays on the candle \
 B. Spreads until about halfway to you \
 C. Spreads to you \
@@ -61,7 +61,7 @@ D. Spreads until it hits something
 )
 
 #set enum(start: 3)
-+ There is a lamp. Now there is a lamp. The light from the lamp: \
++ Now there is a lamp. The light from the lamp: \
 A. Stays on the lamp \
 B. Spreads until about halfway to you \
 C. Spreads to you \
@@ -75,7 +75,7 @@ C. Spreads to you \
 D. Spreads until it hits something
 \
 \
-A light source (such as a candle or a lamp) emits light in all directions. Light is not something that simply hovers or remains stationary above a candle or around a lamp; rather, new light is constantly being emitted and travels outward at great speed until it strikes something—for instance, our eye. If you place a lit candle outdoors, its light propagates over vast distances. By using binoculars—which collect light via a lens much larger than the human pupil—you can see the candle from a great distance. In theory, you could even see the candle from a spacecraft, provided that the telescope’s lens or mirror is large enough to capture a sufficient amount of light.
+A light source (such as a candle or a lamp) emits light in all directions. Light is not something that simply hovers or remains stationary above a candle or around a lamp; rather, new light is constantly being emitted and travels outward at great speed until it strikes something—for instance, our eye. If you place a lit candle outdoors, its light propagates over vast distances. By using binoculars—which collect light via a lens much larger than the human pupil—you can see the candle from a great distance. At night we can see stars from light years away, with big telescopes even way beyond that.
 
 #set enum(start: 1)
 
@@ -89,7 +89,7 @@ A light source (such as a candle or a lamp) emits light in all directions. Light
 == Colors <kleuren>
 ]
 === Transparant versus opaque <transparant-versus-ondoorzichtig>
-Subject jargon can often easily be illustrated through a visual image. For example, "transparant", take a glass of water, we can look through it, or better light can pass through it. What else is transparent in the classroom? The windows, glass objects, liquids like water. Now put some drops of milk in a glass of water. Now the water is not transparent anymore, it has become "opaque". This way the jargon in the brains of students get linked to images in the brain.
+Subject jargon can often easily be illustrated through a visual image. For example, "transparant", take a glass of water, we can look through it, or better light can pass through it. What else is transparent in the classroom? The windows, glass objects, liquids like water. Put some drops of milk in a glass of water. Now the water is not transparent anymore, it has become "opaque". This way the jargon in the brains of students get linked to images in the brain.
 
 === White light and spectra with everyday objects <wit-licht-en-kleuren-met-alledaagse-voorwerpen>
 
@@ -117,7 +117,7 @@ Anybody with transparent, colored candy wrappers? Use a flashlight or the light 
 
 === Mixing paints, color subtraction <mengen-van-kleurstoffen-of-verf-in-water>
 
-You probably did not bring different color paints to class unless you remembered to bring the paint box of your daughter or son. Never mind, all your students have experienced the water of their water color paintbrush getting darker and darker every time the paintbrush is cleaned after using yet another color. The teacher can show this in a demonstration or recall this common experience. Why does the water get darker and darker? If you first use red paint and rins your brush, the water will color red. It will absorb green and blue and reflect red. If next you use blue paint and rinse the brush, also red will be absorbed. With every new color rinse, absorption will increase and the water solution will turn more black.
+You probably did not bring different color paints to class unless you remembered to bring the paint box of your daughter or son. Never mind, all your students have experienced the water of their water color paintbrush getting darker and darker every time the paintbrush is cleaned after using yet another color. The teacher can show this in a demonstration or recall this common experience. Why does the water get darker and darker? If you first use red paint and rins your brush, the water will color red. It will absorb green and blue and reflect red. If next you use blue paint and rinse the brush, also red will be absorbed. With every new color rinse, absorption will increase and the water solution will turn more black. Rinsing brushes with different colors is like piling differently colored candywrappers on top of each other.
 
 === Color addition <kleuren-optellen>
 
@@ -129,7 +129,7 @@ You probably did not bring different color paints to class unless you remembered
 )<fig_stapel>
 ]
     
-#let body = [Perhaps you have a Newton color disk on a spinning top. By spinning colors you can add them up to a white appearance. Or use a string through one hole in the center and one off center to make the disk spin. Of course #link("https://phet.colorado.edu/en/simulations/color-vision")[PhET has a very nice simulation]#footnote[#link("https://phet.colorado.edu/en/simulations/color-vision")[https://phet.colorado.edu/en/simulations/color-vision]] vfor color addition which shows how with primary colors all other colors can be produced.]
+#let body = [Perhaps you have a Newton color disk on a spinning top. By spinning colors you can add them up to a white appearance. Or use a string through one hole in the center and one off center to make the disk spin. Of course #link("https://phet.colorado.edu/en/simulations/color-vision")[PhET has a very nice simulation]#footnote[#link("https://phet.colorado.edu/en/simulations/color-vision")[https://phet.colorado.edu/en/simulations/color-vision]] for color addition which shows how with primary colors all other colors can be produced.]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
@@ -138,7 +138,7 @@ You probably did not bring different color paints to class unless you remembered
 
 === Bright versus dark background <felle-versus-donkere-achtergrond>
 
-Switch off the classroom lights. The teacher or a student stands against the wall opposite of the windows. The face is clearly visible as more light is reflected from the face than from the background. Then the teacher or student stands in front of the windows with the face towards the class. Now the face looks dark and unclear as the reflected light from the face is very little compared to the light coming through the windows. Then turn on the lights in the classroom and the face is better visible again. The same effect is visible in @fig_tulip.
+Switch off the classroom lights. The teacher or a student stands against the wall opposite of the windows. The face is clearly visible as enough light is reflected from the face compared to the background. Then the teacher or student stands in front of the windows with the face towards the class. Now the face looks dark and unclear as the reflected light from the face is very little compared to the light coming through the windows. Now turn on the lights in the classroom and the face is better visible again. The same effect is visible in @fig_tulip.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -162,7 +162,7 @@ Has the tulip changed color?
 === Seeing your body in a mirror <snellius>
 There must be students in class with a mirror in their bag. Other reflecting objects might be windows, metals, spoons, etc. One can easily imagine many demonstrations. 
 
-A spectacular demo is to tell your class that your whole body will be visible in any mirror as long as you increase your distance to the mirror. Then you *disprove*, using a mirror taken from outside the classroom, or borrowing a mirror from one of the girls. Beware of convex and concave mirrors for this particular demo, the mirror should be flat.
+A spectacular demo is to tell your class that your whole body will be visible in any mirror as long as you increase your distance to the mirror. Then you *disprove*, using a mirror taken from outside the classroom, or borrowing a mirror from one of your students. Beware of convex and concave mirrors for this particular demo, the mirror should be flat.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -174,18 +174,18 @@ Does more of the body become visible when moving away from the mirror?
   supplement: [Figure],
 )
 
-=== Visualization of Snell’s Reflection in three dimensions <visualisatie-van-snells-terugkaatsingswet-in-drie-dimensies>
+=== Visualization of Snell’s reflection law in three dimensions <visualisatie-van-snells-terugkaatsingswet-in-drie-dimensies>
 
 We rarely demonstrate what it means that incident and reflected (or refracted) light rays should be in one plane. Take three meter-sticks, or rulers, or pieces of pipe, or broom sticks, or pencils (too small). One meter-stick becomes the normal, the other two become incident and reflected or refracted rays respectively. Emphasize their orientation in one plane and show examples of orientations, which are not possible (not in one plane). Alternatively, you could ask students in their seats to demonstrate Snell's law to you using ballpoints and pencils. You can easily check 10 students in 1 minute. If you have a laser pointer and a mirror, you could also easily add a demonstration to this visualization (next demo).
 
 === Snell's reflection Law with a laser pointer <snells-terugkaatsingswet-met-een-laserpointer>
 
-If there is a laser pointer in the room, then get a mirror from one of the girls, put it on the table, and show that the incoming and reflected rays are in one plane with the normal. Watch out that you get a flat mirror and not a concave or convex one. Some smoke or dust from chalk will help to make the light rays visible.
+If there is a laser pointer in the room, then get a mirror from one of the students, put it on the table, and show that the incoming and reflected rays are in one plane with the normal. Watch out that you get a flat mirror and not a concave or convex one. Some smoke or dust from chalk will help to make the light rays visible or intercept them with a piece of paper.
 
 
 === Snell's reflection Law: constructing light rays with pins <snells-terugkaatsingswet-met-spelden>
 
-If you do have pins, then you can use a pencil standing straight up and construct light rays going towards and reflected away from a small vertical mirror standing up from several viewpoints and by extension find the location of the virtual image. See a nice series of simple and useful experiments in #cite(<McDermott1996>, form: "prose").
+If you do have pins, then you can use a pencil standing straight up and construct light rays going towards and reflected away from a small fixed vertical mirror, tracing light rays to different positions of the observer and by extension find the location of the virtual image. See a nice series of simple and useful experiments in #cite(<McDermott1996>, form: "prose").
 
 #pagebreak()
 #box(
@@ -200,7 +200,7 @@ If you do have pins, then you can use a pencil standing straight up and construc
 
 === Physics is Fun in the swimming pool <natuurkunde-is-leuk-in-het-zwembad>
 
-Ask students to draw the light ray diagram requested in @fig_pool. Walk around to identify frequent errors. Discuss, and then ask students how they could create an analog situation with a Lego mini-doll or a pencil and follow their instructions to demonstrate.
+Ask students to draw the light ray diagram requested in @fig_pool. Walk around to identify frequent errors. Discuss, and then ask students how they could create an analog situation with a Lego mini-doll or a pencil in a transparent rectangular basin such as a small foodbox and follow their instructions to demonstrate.
 
 #figure(
 subpar.grid(
@@ -214,7 +214,7 @@ subpar.grid(
     kind: "grid",
     supplement: [Grid],
   ),  
-  caption: [Fun physics in the pool, with permission from The Physics Teacher.],
+  caption: [Fun physics in the pool, with permission from The Physics Teacher and the author.],
   kind: "figure",
   supplement: [Figure],
 )<fig_pool>
@@ -249,13 +249,13 @@ subpar.grid(
   gutter: 1em,
   align: top,
 
-  [ === Pencil slanted in glass of water <potlood-schuin-in-een-glas-water>
+  [ === Marker or pencil slanted in glass of water <potlood-schuin-in-een-glas-water>
 
 Walk around the classroom with a pencil slanted in a glass of water, or better, in rectangular transparent container. 
 
 === Pencil straight up in glass of water <potlood-rechtop-in-een-glas-water>
 
-Stick your finger or a pencil straight up in a (round) glass of water. Move through the classroom while moving your finger forward and backward. No need for talking, many students seem surprised at this everyday observation of a "swollen" finger. Explaining can be quick by stating that the water in a glass acts  
+Stick your finger or a marker straight up in a (round) glass of water. Move through the classroom while moving your finger forward and backward. No need for talking, many students seem surprised at this everyday observation of a "swollen" finger. Explaining can be quick by stating that the water in a glass acts  
   ],
 
   [
@@ -276,7 +276,7 @@ as a lens. A better explanation with refraction of light rays and diagrams might
 #figure(
   image("files/pencil-816d600b118656c1c0de6e2c80047b5a.jpg", width: 60%),
   caption: [
-Move the pencil back and forth and describe what you see.
+Move the marker back and forth and describe what you see.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -328,7 +328,7 @@ Draw parallel arrows on a piece of paper (the object), hold that behind a glass 
     #align(right)[
       #figure(
         image("files/04-15ReflectionTrans-fc5d30a17bb5f696489e30c091529da4.jpg", width: 7.6cm),
-        caption: [De natte plek ziet er licht uit, transmissie.],
+        caption: [The wet spot looks bright, transmission.],
         kind: "figure",
         supplement: [Figure],
       ) <fig_trans>
@@ -355,7 +355,7 @@ Draw parallel arrows on a piece of paper (the object), hold that behind a glass 
 
 A source such as a lamp or a flame or the Sun emits light rays which arrive directly in our eyes and make these sources visible. Other objects become visible because of diffuse reflection (that is reflection in all directions) of the light rays of the Sun or another source, or because of a change of direction.  An object is invisible if it does nothing to the light rays, no absorption or reflection or refraction. This is a very essential idea in light and seeing which usually does not get attention in teaching.
 
-Put gel grains in the water the evening before teaching and let them swell nicely. Take the resulting gel balls in a bottle to school. Put them in a glass and walk around the classroom. What do students see (@fig_gelballetjes left)? Then add water, what do students see now (@fig_gelballetjes right)? On the right only one ball is visible, that is a colored one that absorbs and reflects certain colors. The other gel balls are invisible as they have the same refraction index as the surrounding water. Exercise with students how they "see" objects in the classroom. The finger of the teacher: light from outside or from the ceiling lamps is reflected by the finger to all directions (diffuse reflection) and therefore visible by all students. And a red pencil? Light from the surroundings hit the pencil, only red light is reflected, other colors are absorbed, reflection is in all directions so all students can see. Etc.
+Put gel grains in the water the evening before teaching and let them swell nicely. Take the resulting gel balls in a bottle to school. Put them in a glass and walk around the classroom. What do students see (@fig_gelballetjes left)? Then add water, what do students see now (@fig_gelballetjes right)? On the right only one ball is visible, that is a colored one that absorbs certain colors and reflects other colors. The other gel balls are invisible as they have the same refraction index as the surrounding water. Exercise with students how they "see" objects in the classroom. The finger of the teacher: light from outside or from the ceiling lamps is reflected by the finger to all directions (diffuse reflection) and therefore visible by all students. And a red pencil? Light from the surroundings hit the pencil, only red light is reflected, other colors are absorbed, reflection is in all directions so all students can see. Etc.
 
 
 #figure(
@@ -376,12 +376,12 @@ Let your students hold a pen or pencil or finger near the eye. Nearer and nearer
 
 === Depth of field <scherpte-diepte>
 
-The previous experiment also shows the camera concept of depth of field. But students can also try with their own camera's. Let them focus on something farther away and then let them move their index finger back-and-forth in front of the lens. See how the background is sharp and the finger in the foreground is not. Also try with written words in the foreground and background. The camera's nowadays have a surprising depth of field. Perhaps have some example photographs ready on the beamer in your classroom. This also works well with telephone cameras, focus on written text and then move your hand back and forth in between text and telephone. 
+The previous experiment also shows the camera concept of depth of field. But students can also try with their own mobile phone camera's. Let them focus on something farther away and then let them move their index finger back-and-forth in front of the lens. See how the background is sharp and the finger in the foreground is not. Also try with written words in the foreground and background. The camera's nowadays have a surprising depth of field. Perhaps have some example photographs ready on the beamer in your classroom. This also works well with telephone cameras, focus on written text and then move your hand back and forth in between text and telephone. 
 
 
 #let fig = [#figure(
 image("files/plusglas.jpeg", width: 6.6cm) ,
-caption: [Has someone a pair of glasses with \ plus lenses? Project the TL tube on the table.],
+caption: [Has someone a pair of glasses with \ plus lenses? Project the ceiling lights onto the table.],
 kind: "figure",
 supplement: [Figure],
 ) <fig_brilg>
@@ -399,7 +399,7 @@ Did any student bring a lens, perhaps with a pocket knife? Or bring some lenses 
 
 === Narrow slit diffraction or refraction? <diffractie-van-een-kleine-spleet-of-toch-gewoon-breking>
 
-Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous Minnaert1954 explained the stripes of light through differential *refraction* by little dykes of liquid along the edge of the eyelid #cite(<Minnaert1954>, supplement: [p122]). So no refraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
+Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous Minnaert1954 explained the rays of light through differential *refraction* by little dykes of liquid along the edge of the eyelid #cite(<Minnaert1954>, supplement: [p122]). So no diffraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
 
 === Mouche volante <mouche-volante>
 
@@ -407,13 +407,13 @@ There is more to see in the eye itself. Look into the beautiful blue sky or anot
 
 === Parallax <parallax>
 
-Have students close their right eye and stick up their pen at arm's length such that it is in line with a mark on the black board. Have them then close the right eye and open the left one. The pen is no longer in line with the mark on the board as we look at it from just a different angle. That is parallax. The farther the distance from pen to the mark on the board, the smaller the difference. So parallax can be used for distance measurement. See @fig_paral for the apparent shift of the pen against a background.
+Have students close their right eye and stick up their pen at arm's length such that it is in line with a mark on the black board. Have them then close the right eye and open the left one. The pen is no longer in line with the mark on the board as we look at it from a slightly different angle. That is parallax. The farther the distance from pen to the mark on the board, the smaller the difference. So parallax can be used for distance measurement. See @fig_paral for the apparent shift of the pen against a background.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
   image("files/Parallax-6e90d92068e9c551cdc4ed11de1fff41.jpg", width: 100%),
   caption: [
-The pen at arms’ length from the camera (the eye), is exactly aligned with the edge of the batik. When the camera has been shifted 5 cm to the left which is the distance between the eyes. The pen did not shift. The closer the pen to the batik, the smaller the apparent shift in position.
+The pen at arms’ length from the camera (the eye), is exactly aligned with the edge of the batik. When the camera has been shifted 5 cm to the left which is the distance between the eyes. The pen did not shift but appears shifted. The closer the pen to the batik, the smaller the apparent shift in position.
 ],
   kind: "figure",
   supplement: [Figure],
@@ -429,7 +429,7 @@ With two eyes open keep the pen at arm's length and aligned with a mark on the b
 
 === Seeing depth 1 <diepte-zien-1>
 
-Two eyes are better than one, especially in seeing depth and estimating distances. Let students take a pen or pencil in the left hand and another one in the right hand(@fig_depth). Move both hands around a bit and then let all students close one eye and move the pens toward one another until the tips touch. With one eye closed that is difficult, with two eyes open it is easy. The experiment can also be done with the two index fingers, but with pens it is more dramatic.
+Two eyes are better than one, especially in seeing depth and estimating distances. Let students take a pen or pencil in the left hand and another one in the right hand (@fig_depth). Move both hands around a bit and then let all students close one eye and move the pens toward one another until the tips touch. With one eye closed that is difficult, with two eyes open it is easy. The experiment can also be done with the two index fingers, but with pens it is more dramatic.
 
 
 #show figure: set block(breakable: breakableDefault)

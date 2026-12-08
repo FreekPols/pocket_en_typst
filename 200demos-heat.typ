@@ -21,11 +21,11 @@
 ]
 === Hand as thermometer <temperatuurgevoel>
 
-Some classrooms have hot and cold water. If yours does not have, then send a student to quickly to get 3 beakers of water, one hot, one lukewarm, and one cold. Then let some (or all!) students put one finger in hot water and one in cold and then transfer both fingers to lukewarm. What do you feel? Or let a few students feel and suggest the rest to do this at home.
+Some classrooms have a tap with hot and cold water. If yours does not have, then send a student to quickly to get 3 beakers of water, one hot, one lukewarm, and one cold. Then let some (or all!) students put one finger in hot water and one in cold and then transfer both fingers to lukewarm. What does each finger feel? Are fingers good thermometers? 
 
 === Adding temperatures or not? Intensive versus extensive variables <temperatuur-optellen-of-niet-intensieve-versus-extensieve-variabelen>
 
-You have two half full glasses of water each at the environment temperature of 20 $""^o$C. Now you put them together, will the temperature then be 20 $""^o$C, 40 $""^o$C, or just a bit less than 40 $""^o$C?  There are students who choose 40 $""^o$C and who add the temperatures. Good to confront them with their automatic tendency to add. If temperatures could be added, then you could boil water by adding the water of 5 glasses of 20 $""^o$C together. Heating without energy! This demo could be the start of a discussion about intensive and extensive variables.
+You have two half full glasses of water each at the environment temperature of 20 $""^o$C. Now you put them together, will the temperature then be 20$""^o$C, 40$""^o$C, or just a bit less than 40$""^o$C?  There are students who choose 40$""^o$C and who add the temperatures. Good to confront them with their automatic tendency to add. If temperatures could be added, then you could boil water by adding the water of 5 glasses of 20$""^o$C together. Heating without energy! This demo could be the start of a discussion about intensive and extensive variables.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -77,10 +77,10 @@ Rub your hands, what do you feel? Stretch a rubber band several times and then h
   inset: 5pt,
   radius: 1pt,
 )[
-== Heattransport <warmtetransport>
+== Transport of heat <warmtetransport>
 ]
 === Conduction <geleiding>
-Let students feel different materials, for example the metal of chairs, wood, plastics, textiles. How warm does it feel? Is it possible that these materials in the same classroom have a different temperature? If the temperature is really the same, the classroom environmental temperature, how come materials feel differently, metals feel cold, textile materials feel warm? The answer is conduction!
+Let students feel different materials, for example the metal of chairs, wood, plastics, textiles. Do they feel all warm? Is it possible that these materials have a different temperature? If the temperature is really the same, the classroom environmental temperature, how come materials feel differently, metals feel cold, textile materials feel warm? The answer is conduction!
 
 Metals take up heat easily from fingers/hands because that heat energy spreads directly over the entire metal object. If you touch the metal with the same fingers and then touch the top of your other hand, it feels cold. The surface of the fingers is clearly cooled by touching metal. Touching wood does not feel cold, wood conducts poorly so there is little energy transport from finger to wood.
 
@@ -90,8 +90,7 @@ What are the hot spots of our body and what are the cold spots, for example when
 
 === Energy transport: conduction, convection, evaporation, radiation <energietransport-geleiding-stroming-straling>
 
-Remember that "heat transport" can take place through conduction, convection, radiation, and evaporation (which is a special form of convection). Actually, heat transport is a wrong term as heat is defined as energy moving between systems, thus energy in transport. A better term might be transport of thermal energy. Anyway, a trivial experiment, bring your hot cup of coffee from the teachers' room to class. How does the coffee cool? _What is conduction? How can I feel that?_ Touch the sides of the cup. _What is convection? How can I feel that?_ Hold your hand above the cup. _What about evaporation?_ _How can I show that?_ Put a cold object (like a saucer) right above the cup, drops will form under it from evaporated coffee which condenses on the colder object. _What is radiation? How can I feel that?_ Put your hand a bit away from the cup, but perhaps better, borrow a water cooker from the teacher room.
-
+Bring a hot cup of coffee. How does the coffee cool? _What is conduction? How can I feel that?_ Touch the sides of the cup. _What is convection? How can I feel that?_ Hold your hand above the cup. _What about evaporation? How can I show that?_ Put a cold object right above the cup, drops will form under it from evaporated coffee which condenses on the colder object. _What is radiation? How can I feel that?_ 
 
 === Conduction, convection, radiation with a match or lighter  <geleiding-stroming-straling-met-een-kaars>
 

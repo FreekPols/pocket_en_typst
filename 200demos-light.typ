@@ -409,7 +409,7 @@ Let your students hold a pen or pencil or finger near the eye. Nearer and nearer
 
 === Depth of field <scherpte-diepte>
 
-The previous experiment also shows the camera concept of depth of field. But students can also try with their own mobile phone camera's. Let them focus on something farther away and then let them move their index finger back-and-forth in front of the lens. See how the background is sharp and the finger in the foreground is not. Also try with written words in the foreground and background. The camera's nowadays have a surprising depth of field. Perhaps have some example photographs ready on the beamer in your classroom. This also works well with telephone cameras, focus on written text and then move your hand back and forth in between text and telephone. 
+The previous experiment also shows the camera concept of depth of field. But students can also try with their own mobile phone camera's. Let them focus on something farther away and then let them move their index finger back-and-forth in front of the lens. See how the background is sharp and the finger in the foreground is not. Also try with written words in the foreground and background. The camera's nowadays have a surprising depth of field. Perhaps have some example photographs ready on the beamer in your classroom. This also works well with telephone cameras, focus on written text and then move your hand back-and-forth in between text and telephone. 
 
 
 #let fig = [#figure(
@@ -491,7 +491,7 @@ Think of something to illustrate the different nature of eye cells in the center
 
 === Optical illusions <optische-illusies>
 
-Photocopy the famous pictures of parallel lines which do not seem parallel, Escher's art work, Gestalt pictures, etc. onto transparencies and that are ten little demo's right there. Or google on optical illusions and put them on your classroom beamer. See for instance #link("https://www.optics4kids.org/optical-illusions")[optics4kids]#footnote[#link("https://www.optics4kids.org/optical-illusions")[https://www.optics4kids.org/optical-illusions]]. 
+Photocopy the famous pictures of parallel lines which do not seem parallel, Escher's art work, Gestalt pictures, etc. onto transparencies and that are ten little demos right there. Or google on optical illusions and put them on your classroom beamer. See for instance #link("https://www.optics4kids.org/optical-illusions")[optics4kids]#footnote[#link("https://www.optics4kids.org/optical-illusions")[https://www.optics4kids.org/optical-illusions]]. 
 
 #pagebreak()
 #box(
@@ -504,7 +504,7 @@ Photocopy the famous pictures of parallel lines which do not seem parallel, Esch
 ]
 === Diffraction <diffractie>
 
-If you or your classroom has a laser pointer, then possibilities for experiments are endless: hairs, holes, slits, reflection, refraction, diffraction, scattering from dust #cite(<Deneva_2017>).
+If you or one in your classroom has a laser pointer, then possibilities for experiments are endless: hairs, holes, slits, reflection, refraction, diffraction, scattering from dust #cite(<Deneva_2017>).
 
 === OHP <beamer>
 

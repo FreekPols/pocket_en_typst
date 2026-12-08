@@ -48,10 +48,10 @@ Show the compass on a mobile phone. Students can use their own telephones. When 
 
 === Compass <kompas>
 
-Show inclination and declination. What is the geographic  north pole? What is the magnetic north pole? Use a blown balloon as model of the Earth or a globe if there is one within reach.  Point out the difference between the location of the magnetic and the geographic north pole. The magnetic pole is somewhere between Greenland and Canada. You could put strings on the globe or balloon to make the declination visible on the surface of the globe, one string from your location to the geographic North pole, and one from your location to the magnetic pole. The difference in direction, the declination, is the angle between the strings. *Can you point to a location on the globe for which the declination is 180 degrees? And a location for which declination is 0 degrees?* 
+Show inclination and declination. What is the geographic  north pole? What is the magnetic north pole? Use a blown balloon as model of the Earth or a globe if there is one within reach.  Point out the difference between the location of the magnetic and the geographic north pole. The magnetic pole is somewhere between Greenland and Canada. You could put strings on the globe or balloon to make the declination visible on the surface of the globe, one string from your location to the geographic North pole, and one from your location to the magnetic pole. The difference in direction, the declination, is the angle between the strings. _Can you point to a location on the globe for which the declination is 180 degrees? And a location for which declination is 0 degrees?_ 
 
 
-
+#pagebreak()
 
 #box(
   width: 100%,
@@ -71,7 +71,7 @@ You surely have the right equipment to put on a demonstration using a generator 
 
 === Electric motor <elektrische-motor>
 
-One of my teacher education students made a functioning electric motor using one battery, some Neodymium magnets and a copper wire bent in a clever way (Figure 1). A more reliable design is shown in #link("https://www.google.com/search?client=safari\&rls=en\&q=simplest+electromotor\&ie=UTF-8\&oe=UTF-8\#fpstate=ive\&vld=cid:0bd621c8,vid:OKpmp7R6vBU")[deze simpele video]#footnote[#link("https://tinyurl.com/ebjnbv6t")[https://tinyurl.com/ebjnbv6t]].  Yet more clear instructions can be found #link("https://www.google.com/search?client=safari\&rls=en\&q=simplest+electromotor\&ie=UTF-8\&oe=UTF-8\#fpstate=ive\&vld=cid:d9ecaaf6,vid:WI0pGk0MMhg")[here]#footnote[#link("https://tinyurl.com/3ea523jx")[https://tinyurl.com/3ea523jx]].
+One of my teacher education students made a functioning electric motor using one battery, some Neodymium magnets and a copper wire bent in a clever way (@fig_elekm). A more reliable design is shown in #link("https://www.google.com/search?client=safari\&rls=en\&q=simplest+electromotor\&ie=UTF-8\&oe=UTF-8\#fpstate=ive\&vld=cid:0bd621c8,vid:OKpmp7R6vBU")[deze simpele video]#footnote[#link("https://tinyurl.com/ebjnbv6t")[https://tinyurl.com/ebjnbv6t]].  Yet more clear instructions can be found #link("https://www.google.com/search?client=safari\&rls=en\&q=simplest+electromotor\&ie=UTF-8\&oe=UTF-8\#fpstate=ive\&vld=cid:d9ecaaf6,vid:WI0pGk0MMhg")[here]#footnote[#link("https://tinyurl.com/3ea523jx")[https://tinyurl.com/3ea523jx]].
 
 #show figure: set block(breakable: breakableDefault)
 #figure(

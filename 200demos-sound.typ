@@ -37,6 +37,13 @@ Take a drinking straw. Flatten the end of the straw and cut out a triangle. Plac
 
 One can take another straw, cut the triangle at the end, and cut holes at 1 -- 1.5 cm distance from each other. While blowing open and close the holes with your fingers. What did we learn? Which musical instruments work like that?
 
+=== Pitch and length 3: with a PVC pipe <pvc-buis-lengte-en-toon>
+
+Take a PVC pipes in various lengths and show again the link between pitch and length. One could make something similar to a pan flute using pieces of PVC pipe. You could assign students the task of figuring out the proper lengths given the desired frequencies.
+
+See also #link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[ShowthePhysics]#footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html]] for a more extensive version of this demo.
+
+
 === Measuring pitch with a telephone <toonhoogte-meten-met-een-telefoon>
 
 It would be handy to bring a toy flute to class. Can students measure the frequencies of the tones? Do different telephones or apps give the same result? 
@@ -44,13 +51,6 @@ It would be handy to bring a toy flute to class. Can students measure the freque
 === The sound of cappuccino  <het-geluid-van-cappucino>
 
 When you just made cappuccino, stir well so the foam mixes with the coffee. Tap with a spoon on the bottom of the cup. What do you hear? The pitch increases: the air bubbles in the cup change the speed of sound inside the liquid/bubble mix. Because the air bubbles disappear at the surface, the speed of sound in the coffee and therefore the pitch will change, less air then higher pitch. Sound propagates faster in liquids compared to gases, and faster yet in solids.
-
-#pagebreak()
-=== PVC pipe length and pitch <pvc-buis-lengte-en-toon>
-
-Then take the longer pipe and show again the link between pitch and length. One could make something similar to a pan flute using pieces of PVC pipe. You could assign students the task of figuring out the proper lengths given the desired frequencies.
-
-See also #link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[ShowthePhysics]#footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo79/demo79.html]] for a more extensive version of this demo.
 
 === $v_(s o u n d) = f λ$ but velocity is independent of frequency and wave length! <v-geluid-f-maar-snelheid-is-onafhankelijk-van-frequentie-en-golflengte>
 
@@ -67,21 +67,16 @@ Find some objects in the room, which can help you to simultaneously make a high 
 ]
 
 
-
-
-=== Natural frequencies <natuurlijke-frequenties>
-
-Tap against various objects in the room to show that every object has its own sound. Compare big and small wooden objects (or another material) and listen to the difference in pitch. Ask students whether the sound of the next object will be higher or lower and why. Be careful with the windows, but also these have their own specific sound.
-
 === Resonance in a bottle <resonantie-in-een-fles>
 
-Does somebody in class have a bottle? Some water in it yet? Or some soft drink? The instructor (or the owner) will drink a little bit at a time, then blow over the bottleneck to produce a sound and tick against the side of the bottle (hopefully glass). By the time the instructor gets through drinking the soft drink, one pitch has gone down consistently, the other has gone up. Now explain.
+You brought a bottle. Some water in it yet? Drink a little bit at a time, then blow over the bottleneck to produce a sound and tick against the side of the bottle (hopefully glass). By the time you empty the bottle, you will have gotten a change in pitch. One pitch has gone down consistently, the other has gone up. Now explain.
 
 === Resonance in a tea or coffee cup with ear <resonantie-in-een-koffie-of-theekopje-met-het-oor>
 
-The teacher entered the classroom with a (ceramic) cup of coffee and a (metal) spoon. Hit the outside of the cup with the spoon at different places. The pitch will be different, for example near the ear of the cup, or 90 or 180 degrees away from it, under and above the level of coffee. Drink some of the coffee and repeat. How do you explain the differences in pitch and type of sound? Different resonance modes are activated as well as different lengths of the liquid column. For more information see Show*de*Fysica 3 p56.
+The teacher entered the classroom with a (ceramic) cup of coffee and a (metal) spoon. Hit the outside of the cup with the spoon at different places. The pitch will be different, for example near the ear of the cup, or 90 or 180 degrees away from it, under and above the level of coffee. Drink some of the coffee and repeat. How do you explain the differences in pitch and type of sound? Different resonance modes are activated as well as different lengths of the liquid column. For more information see #cite(<showdefysica3>, form: "prose", supplement: [p.56])
 
-#warningBlock(heading: [Warning])[this works with some cups and not with others.]
+
+#warningBlock(heading: [Warning])[This works with some cups and not with others.]
 
 === Standing waves in a PVC tube open and closed <staande-golven-in-een-open-en-afgesloten-pvc-buis>
 

@@ -51,7 +51,7 @@ To further develop _images_, teaching-learning techniques such as back-and-forth
 The essence of natural science is thinking back-and-forth between phenomena and theory and models for describing and explaining those phenomena. In his lecture series on the candle, Faraday (1860) beautifully shows how this back-and-forth process can be used in teaching. 
 #set quote(block: true)
 #quote()[We see a burning candle (the phenomenon). What is actually burning? Solid candle wax? Try to light it, it doesn't work. Liquid candle wax? Hold the burning candle upside down, the flame goes out because the liquid candle wax flows over it. What is the purpose of the wick then? It is lit, causing the candle wax to melt and evaporate, and the evaporated candle wax can burn and burns a few millimeters away from the liquid candle wax. ]
-And so the process goes back and forth from observations to theory and reflection and then with new questions back to the phenomenon. In this way, knowledge is constructed iteratively.
+And so the process goes back-and-forth from observations to theory and reflection and then with new questions back to the phenomenon. In this way, knowledge is constructed iteratively.
 
 Generally, we can say that in the natural sciences there are two worlds, a World of Phenomena and a World of Ideas (concepts, theories, models). As seen in @tweewerelden, n the left is a _World of Phenomena_ where we observe, measure, and conduct experiments. On the right is a _World of Ideas_ where we describe phenomena and reason with concepts and models to explain and predict the phenomena. The connections between the two worlds are the processes of explaining, concluding, formulating questions, designing experiments, and predicting outcomes.
 

@@ -11,7 +11,7 @@
 )[#align(center)[
 = Liquids and gases
 ]]
-An article with 30 demonstrations with a glass of water is available from the author and in proceedings of the 2019 GIREP conference #cite(<Berg2021>). These demo's cover mechanics, liquids, optics, waves, and even electricity.
+An article with 30 demonstrations with a glass of water is available from the author and in proceedings of the 2019 GIREP conference #cite(<Berg2021>). These demos cover mechanics, liquids, optics, waves, and even electricity.
 
 #box(
   width: 100%,
@@ -33,7 +33,7 @@ Whatever container or bottle is there, use it to show that the liquid surface is
 
 === Floating and sinking 1 <id-1>
 
-Take all kinds of materials and objects and see whether they float or sink in a glass of water. Students would have lots of objects in their pockets. Some materials like clay or aluminum foil would sink, but if folded in a boat shape might float #cite(<Pols2012>). From aluminum foil (lunch packaging of students) one could fold boats that can carry a load and still float. A Kindergarten class tried to fold pieces of foil of fixed area such that they would hold the maximum number of tiny St. Nicholas presents (tiny blocks or Lego pieces). This could be a teacher led demonstration, but also a brief activity by student pairs.
+Take all kinds of materials and objects and see whether they float or sink in a glass of water. Students would have lots of objects in their pockets. Some materials like clay or aluminum foil would sink, but if folded in a boat shape might float. From aluminum foil (lunch packaging of students) one could fold boats that can carry a load and still float. Let students try to fold pieces of foil of fixed area such that they would hold the maximum number of tiny blocks or Lego pieces #cite(<Pols2012>). This could be a teacher led demonstration, but also a brief activity by student pairs.
 
 
 #pagebreak()
@@ -95,7 +95,7 @@ Water stays in the straw when \ your finger closes the lid.
 ]
 
 
-#let body = [Take a straw and a glass of water or better tea for visibility. Dip the straw in the water or tea, take it out and it will be empty. Now dip the straw in again and then close the top with a wet finger. Then lift the straw out of the water while keeping the top closed. Why does water remain in the straw? This is a way to transfer small amounts of water. It is even possible to measure the amounts by making markings for a scale on the straw, especially when using a glass "straw".
+#let body = [Take a straw and a glass of water or, better, tea for visibility. Dip the straw in the water or tea, take it out and it will be empty. Now dip the straw in again and then close the top with a wet finger. Then lift the straw out of the water while keeping the top closed. Why does water remain in the straw? This is a way to transfer small amounts of water. It is even possible to measure the amounts by making markings for a scale on the straw, especially when using a glass "straw".
 
 === Air takes up space <lucht-neemt-ruimte-in>
 
@@ -118,7 +118,7 @@ Put one table upside down on top of another table. Put some still empty balloons
 
 === Small and big balloon <kleine-en-grote-ballon>
 
-Take two balloons, one blown up, the other still small and new. Ask assistance from students to keep the ends of the balloons closed. Then connect them with a glass tube, for example a glass straw while keeping the ends of the balloons closed. Let students predict what will happen when the balloons are opened up and air can flow through the glass straw. Which balloon will get bigger? Why that one? Predict - Explain. Now open the ends and let the air flow. The air moves surprisingly from the small balloon to the big one and not the other way around. Then let students discuss (Observe - Explain). The explanation is in the previous demo. When blowing up a balloon, one has to blow much harder at the start. So the pressure in the small balloon will be bigger than in the big balloon. You can even feel that when blowing up the balloon. There are also handy glass connection pieces which can be opened and closed, ask your chemistry colleague.  
+Take two balloons, one blown up, the other still small and new. Ask assistance from students to keep the ends of the balloons closed. Then connect them with a glass tube, for example a glass straw while keeping the ends of the balloons closed. Let students predict what will happen when the balloons are opened up and air can flow through the glass straw. Which balloon will get bigger? Why that one? Predict - Explain. Now open the ends and let the air flow. The air moves surprisingly from the small balloon to the big one and not the other way around. Then let students discuss (Observe - Explain). The explanation is in the previous demo. When blowing up a balloon, one has to blow much harder at the start. So the pressure in the small balloon will be bigger than in the big balloon. There are also handy glass connection pieces which can be opened and closed, ask your chemistry colleague.  
 
 
 #show figure: set block(breakable: breakableDefault)
@@ -133,21 +133,20 @@ Two balloons connected to each other with a BIC pen and two rubber bands.
 
 === Pressure, bubbles, straws <spanning-bubbels-rietjes>
 
-At the 1998 GIREP meeting Leon Jablko (1998) presented a series of pressure experiments with straws and glasses of water. The series could be teacher demo's, or synchronized teacher and student demo's, or it could be a student lab investigation. For example, take a shorter and a longer straw, blow with slowly increasing pressure through the two straws. At a certain pressure bubbles will emerge from the short straw and not from the long straw. Deeper in the water higher pressure prevents the air bubbles from coming out, until we blow harder yet. 
+At the 1998 GIREP meeting Leon Jablko (1998) presented a series of pressure experiments with straws and glasses of water. The series could be teacher demos, or synchronized teacher and student demos, or it could be a student lab investigation. For example, take a shorter and a longer straw, blow with slowly increasing pressure through the two straws. At a certain pressure bubbles will emerge from the short straw and not from the long straw. Deeper in the water higher pressure prevents the air bubbles from coming out, until we blow harder yet. 
 
 === Keeping a handkerchief dry under water <drooghouden-van-papier-onder-water>
 
-Take a basin with water and an empty glass with a piece of paper handkerchief at the bottom. I will put the glass under water, can I keep the paper dry? Turn the glass upside down and push it into the basin (figure 7). What prevents the paper from getting wet?
+Take a basin with water and an empty glass with a piece of paper handkerchief at the bottom. I will put the glass under water, can I keep the paper dry? Turn the glass upside down and push it into the basin. What prevents the paper from getting wet?
 
 #let body = [
   === Knitting needle through ballon <breinaald-door-opgeblazen-ballon>
 
-Blow a balloon and put a knot so it will remain blown up. Take a knitting needle and put a bit of fat at the tip. Then stick it slowly through the bottom and top of the balloon where the rubber is a bit thicker and also some fat or petroleum jelly is added. Act a bit frightened as if you expect that the balloon will burst any time, but to the amazement of everybody, it does not. The rubber closes neatly around the needle (figure 9.66) and the balloon does not leak. Beware, some plastic knitting needles are not sharp enough to easily perforate the rubber.
+Blow a balloon and put a knot so it will remain blown up. Take a knitting needle and put a bit of fat at the tip. Stick it slowly through the bottom and top of the balloon where the rubber is a bit thicker and also some fat or petroleum jelly is added. Act a bit frightened as if you expect that the balloon will burst any time, but to the amazement of everybody, it does not. The rubber closes neatly around the needle (figure 9.66) and the balloon does not leak. Beware, some plastic knitting needles are not sharp enough to easily perforate the rubber.
 
 === Transferring air bubbles under water <luchtbellen-transporteren-onder-water>
 
-Take two glasses under water in a basin. One is filled with water, the other is pushed upside down into the water thus is filled with air (see previous demo). Try to transfer the air to the other glass. How would you do that? Play around a bit with the air bubbles, it is fun.]
-
+Take two glasses under water in a basin. One is filled with water, the other is pushed upside down into the water thus is filled with air (see previous ]
 #let fig = [#figure(
   image("files/kebabballon.JPG", width: 90%),
   caption: [
@@ -159,10 +158,7 @@ A knitting needle with some fat on it, through a blown-up balloon.
 ]
 
 #wrap-content(fig, body, align: right, column-gutter: 1em)
-
-
-
-
+demo). Try to transfer the air to the other glass. How would you do that? Play around a bit with the air bubbles, it is fun.
 
 === Carbonated drinks <dampspanning-en-koolzuurhoudende-frisdrank>
 There always is a student with a carbonated drink in the bag. At the factory the CO$""_2$ is mixed with the drink. As CO$""_2$ has a lower density than water or whatever drink, it will tend to escape from the liquid and from the bottle. When opened, the pressure releases. When put in a glass we see bubbles rising. Why don't bubbles rise when the bottle is still closed? There seems to be an equilibrium between the CO$""_2$ gas above the liquid and the dissolved CO$""_2$. Once opened the pressure in the top of the bottle is reduced and more of the dissolved CO$""_2$ rises to the surface.
@@ -170,7 +166,7 @@ There always is a student with a carbonated drink in the bag. At the factory the
 
 
 === What is in your breath? <wat-zit-er-in-je-adem>
-Light  candle and cover it with a large glass or an empty bottle with a wide opening. Count together with the class how long it takes to extinguish the flame. Light the candle again. Now swipe the glass or bottle back and forth through the air while holding your breath, then exhale into the glass or the bottle and cover the flame. Again count until the flame extinguishes. That will be much faster than earlier. The exhaled air must have much less oxygen.
+Light a candle and cover it with a large glass or an empty bottle with a wide opening. Count together with the class how long it takes to extinguish the flame. Light the candle again. Now swipe the glass or bottle back and forth through the air while holding your breath, then exhale into the glass or the bottle and cover the flame. Again count until the flame extinguishes. The flame will die much faster than earlier. The exhaled air must have much less oxygen.
 
 === Evaporation and condensation <verdamping-en-condensatie>
 
@@ -183,11 +179,11 @@ Take two identical bottles of water, one with a top and one without and put them
   inset: 5pt,
   radius: 1pt,
 )[
-== Waterpressure <waterdruk>
+== Water pressure <waterdruk>
 ]
 === Atmospheric and liquid pressure, cohesion and surface tension <luchtdruk-en-waterdruk-cohesie-en-oppervlaktespanning>
 
-Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread and hold your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (@vid_13). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. I have done it with a strainer also, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
+Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread and hold your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (@vid_13). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. You could do it with a strainer as well, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
 
 #show figure: set block(breakable: breakableDefault)
 #figure([
@@ -195,7 +191,7 @@ Shouldn't there always be a glass of water in the room? If so, then first have s
 #subpar.grid(
   image("files/qrcode_jJiqY82KmPo-b1db00edd037f496c292a51eadaf83d9.svg", width: 70%),
 
-  image("files/7b3a1e0ffcb6a339d3480d981bce7401.jpeg", width: 90%),
+  image("files/GlasWaterDruk.jpg", width: 90%),
 columns: 2,
 
   kind: "grid",
@@ -226,7 +222,7 @@ This experiment requires a basin unless you hold the bottle outside an open clas
 
 === Liquid pressure and free fall <waterdruk-en-vrije-val>
 
-Bottle without top but with the hole. Water will come out, now drop the bottle. Did water come out while the bottle was falling? Why not? Repeat with the lid on (same result). What will happen in the space station if you turn a bottle upside down with the lid off? Does water come out? Why or why not? You could use a phone with a high-speed recording feature to capture and show a video. #link("https://www.smartprix.com/bytes/best-phones-to-capture-slow-motion-videos/")[Many mobile phones]#footnote[#link("https://www.smartprix.com/bytes/best-phones-to-capture-slow-motion-videos/")[https://www.smartprix.com/bytes/best-phones-to-capture-slow-motion-videos/]] have 120 frames per second or more (you can set a lower pixel density if needed), but filming at a high frame rate works best in bright outdoor light.
+Reuse the bottle but now without the top. Water will come out, now drop the bottle. Did water come out while the bottle was falling? Why not? Repeat with the lid on (same result). What will happen in the space station if you turn a bottle upside down with the lid off? Does water come out? Why or why not? You could use a phone with a high-speed recording feature to capture and show a video. #link("https://www.smartprix.com/bytes/best-phones-to-capture-slow-motion-videos/")[Many mobile phones]#footnote[#link("https://www.smartprix.com/bytes/best-phones-to-capture-slow-motion-videos/")[https://www.smartprix.com/bytes/best-phones-to-capture-slow-motion-videos/]] have 120 frames per second or more (you can set a lower pixel density if needed), but filming at a high frame rate works best in bright outdoor light.
 
 
 #pagebreak()
@@ -263,7 +259,7 @@ Another example is picking up crumbs of cookies or bread from a plate, we lick o
 === Adhesion and cohesion
 Use a straw or other means to make a drop of water on the table. Use different materials as surface (glass, wood, metal, plastic, paper). Rub some fat or wax on the table. Does that make a difference in the shape of the drop? Add some soap or detergent to the water. Does it make a difference in the shape of the drop? On which kind of surface is cohesion at a maximum? At what kind of surface is cohesion at a minimum?
 
-Why is a drop of water round and the surface of a lake flat? This is the contest between surface forces and gravity. Think of a cube with side $a$, surface area 6$a^2$, and volume $a^3$. Let $a$ increase, then the surface area thus also surface forces scale as $a^2$. The volume thus also volume forces like weight scale as $a^3$! With large amounts of water the volume forces dominate and so the surface of a lake is flat. With small amounts (a drop and smaller) the surface forces dominate such as with surface tension and capillary phenomena. A beautiful discussion can be found in #cite(<rogers2011physics>, supplement: [p92]).
+Why is a drop of water round and the surface of a lake flat? This is the contest between surface forces and gravity. Think of a cube with side $a$, surface area 6$a^2$, and volume $a^3$. Let $a$ increase, then the surface area thus also surface forces scale as $a^2$. The volume thus also volume forces like weight scale as $a^3$! With large amounts of water the volume forces dominate and so the surface of a lake is flat. With small amounts (a drop and smaller) the surface forces dominate such as with surface tension and capillary phenomena. A beautiful discussion can be found in #cite(<rogers2011physics>, supplement: [p92], form: "prose").
 
 === Adhesion and weighing <adhesie-en-wegen>
 
@@ -293,7 +289,7 @@ supplement: [Figure],
 ) <fig_munten>
 ]
 
-#let body = [Fill a glass all the way to the top with water but such that the surface of the water is still concave. Then collect coins from your students. How many coins can I add without letting the water overflow? Then carefully insert the coins. Lots of them can be inserted in the water. In the end the water will bulge higher than the rim of the glass but it will still not LEAK down along the sides of the glass: cohesion!]
+#let body = [Fill a glass all the way to the top with water but such that the surface of the water is still concave. Then collect coins from your students. _How many coins can I add without letting the water overflow?_ Then carefully insert the coins. Lots of them can be inserted in the water. In the end the water will bulge higher than the rim of the glass but it will still not LEAK down along the sides of the glass: cohesion!]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
 
@@ -359,7 +355,7 @@ Fold a triangular piece of paper or card into a triangle of 1 or 2 cm, put it on
 ]
 === Bernoulli and a candle flame <bernoulli-en-de-vlam-van-een-kaars>
 
-Light a candle, why does the flame point upwards? The heated air above the flame expands and becomes less dense. The burning gases along the wick move towards the location with the lowest density (lowest pressure). When I blow softly at the flame without extinguishing it, which way does the flame go? In the direction of the blow. And when I blow through a straw on one side of the candle? Then surprisingly the flame bends towards that side, as there is the lowest pressure, a nice illustration of the Bernoulli effect. Explanation for a younger audience: I blow some air away, the burning gas is then pushed to the place with least air.
+Light a candle, why does the flame point upwards? The heated air above the flame expands and becomes less dense. The burning gases along the wick move towards the location with the lowest density (lowest pressure). When I blow softly at the flame without extinguishing it, which way does the flame go? In the direction of the blow. And when I blow through a straw on one side of the candle? Then surprisingly the flame bends towards that side, as there is the lowest pressure, a nice illustration of the Bernoulli effect. Explanation for a younger audience: _I blow some air away, the burning gas is then pushed to the place with least air._
 
 
 
@@ -395,7 +391,7 @@ image("files/07-27-2FlamePressure-3b5573ba73e4059b599f334a85e9404a.jpg", width: 
 )
 
 
-=== Met twee vellen papier <met-twee-vellen-papier>
+=== With two sheets of paper <met-twee-vellen-papier>
 Continuing with the previous demonstration, take another sheet of A4 paper—or tear another page from one of the students' notebooks if you have run out of paper. Hold the two pages by their sides, oriented toward the students. Ask the students to predict what will happen if you blow between the two pages, and why (using the PEOE model). Gather some of their ideas. Then, blow between them; the pages will move toward each other, contrary to the expectation that they might move further apart. As a grand finale to your Bernoulli demonstrations, you could also bring along a toy helicopter—though be careful: it is not solely the Bernoulli principle that keeps aircraft in the air. More significant is the reaction force exerted on the wings as air flows horizontally against them and is deflected downward #cite(<Weltner1990a>) #cite(<Weltner1990b>). The wing is always positioned at a slight angle relative to the direction of flight (the angle of attack). The fact that stunt planes can fly upside down demonstrates that this reaction force on the wing is the primary factor.
 
 

@@ -10,6 +10,7 @@
 = Electricity
 ]]
 
+== Basic Circuits
 Rather than mainly describing 2-minute demonstrations, we start this chapter with some more suggestions for teaching. We propose two series of diagnostic questions and demonstrations: series 1 with diagnostic questions 1 – 5 and demo 1 and series 2 with diagnostic questions 6 – 8 and demo 2. Series 1 is suitable for a first lesson on circuits. Series 2 can be inserted in the 2nd or 3rd lesson on circuits.
 
 For the topic of electrical circuits, we depart from the book’s general approach—which is otherwise limited to 2-minute demonstrations of everyday phenomena, leaving the specific pedagogical strategy up to the teacher. In addition to these "pocket demos," we present two sets of diagnostic questions and simple demonstrations. The first set can serve as an introduction to an initial lesson on circuits, while the second set can be incorporated into a second or third lesson. We are well aware of the persistent preconceptions and misconceptions that students hold regarding electrical circuits—notions often formed well before they encounter formal instruction on electricity. The purpose of these two sets is to help both students and teachers become aware of the ideas (preconceptions) that students bring with them, and to begin the process of addressing and correcting these misconceptions.
@@ -39,10 +40,8 @@ Circuits composed of a light bulb and a battery..
 
 The figures show a light bulb and a battery and a connection with a wire. Which circuit(s) will the light bulb? 
 \
-*Question 1:*	Circuit 1.     Why yes/no?\
-*Question 2:*	Circuit 2.     Why yes/no?\
-*Question 3:*	Circuit 3.     Why yes/no?\
-*Question 4:*	Circuit 4.     Why yes/no?\
+*Question 1:*	Circuit 1.     Why yes/no? #h(2em) *Question 3:*	Circuit 3.     Why yes/no?\
+*Question 2:*	Circuit 2.     Why yes/no? #h(2em) *Question 4:*	Circuit 4.     Why yes/no?\
 *Question 5:*	Below are four statements about the way a battery can make a light bulb shine. Which one do you think is correct:
 
 +	 One wire delivers the current.

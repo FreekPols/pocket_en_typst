@@ -21,7 +21,7 @@
   [*Cover design*], [Freek Pols],
   [],
   [],
-  [*ISBN/EAN:*], [9789087970239],
+  [*ISBN/EAN:*], [978-90-8797-023-9],
   [*Order:*], [
     You can order the book via\
     https://www.nvonwebshop.nl/

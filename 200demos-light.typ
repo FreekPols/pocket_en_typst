@@ -11,6 +11,7 @@
 )[#align(center)[
 = Light
 ]]
+== Propagation
 In the bare classroom there is scattered light from outside, sometimes direct sunlight. There are lamps in the ceiling and there are the little flashlights on the mobile telephones of students as well as light from the telephone screens. The teacher may even have a laser pointer in his/her pocket. It should be possible to show many optics phenomena with those different sources of light.
 
 The nicest start of lessons on optics is in a totally dark room with at most a lighted candle. But a bare classroom is unlikely to have the necessary thick black curtains. Well, improvise with a candle, _let there be light!_ We strongly suggest you go through some very basics that rarely make it into an optics lesson and try to assess some preconceptions of your students. Why not use some multiple-choice questions like the following #cite(<van1990student> ):

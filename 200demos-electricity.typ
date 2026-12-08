@@ -39,10 +39,10 @@ Circuits composed of a light bulb and a battery..
 
 The figures show a light bulb and a battery and a connection with a wire. Which circuit(s) will the light bulb? 
 \
-*Question 1:*	Circuit 1     Why yes/no?\
-*Question 2:*	Circuit 2     Why yes/no?\
-*Question 3:*	Circuit 3     Why yes/no?\
-*Question 4:*	Circuit 4     Why yes/no?\
+*Question 1:*	Circuit 1.     Why yes/no?\
+*Question 2:*	Circuit 2.     Why yes/no?\
+*Question 3:*	Circuit 3.     Why yes/no?\
+*Question 4:*	Circuit 4.     Why yes/no?\
 *Question 5:*	Below are four statements about the way a battery can make a light bulb shine. Which one do you think is correct:
 
 +	 One wire delivers the current.
@@ -56,7 +56,7 @@ The figures show a light bulb and a battery and a connection with a wire. Which 
   inset: 5pt,
   radius: 1pt,
 )[
-*Subject pedagogy:* #cite(<Osborne1983>, form:"prose") found consistent misconceptions among 5th and 6th grade elementary children who had not yet been exposed to lessons about electricity. He encountered 4 models, see the answers to a, b, c, and d above. During a series of lessons on electricity these models are likely to surface. For example, Ed encountered a student in grade 9 who after 4 or 5 lessons on circuits suddenly proposed that in figure 3 protons go from + to – and electrons go from – to +. That looks very much like the clashing currents model b. 
+*Subject pedagogy:* #cite(<Osborne1983>, form:"prose") found consistent misconceptions among 5th and 6th grade elementary children who had not yet been exposed to lessons about electricity. He encountered 4 models, see the answers to a, b, c, and d above. During a series of lessons on electricity these models are likely to surface. For example, Ed encountered a student in grade 9 who after 4 or 5 lessons on circuits suddenly proposed that in a normal circuit protons go from + to – and electrons go from – to +.
 ]
 
 *Demo 1. Simple circuit 1*
@@ -71,7 +71,6 @@ The teacher shows which bulbs lights and which ones do not in circuits 1 – 4. 
 *Subject pedagogy:* Then the teacher might think that everything will be clear to the students, but students need a story to integrate this knowledge. That story is provided by the microscopic representation in the PhET simulation. Microscopic spheres (electrons) go through the wires. They pick up energy in the battery and deliver that to the light bulb and then return to the battery for another load of energy. There are many physics arguments against this microscopic representation, and these are very well formulated in an excellent article by #cite(<Sefton2002>, form:"prose").  However, the simple PhET carrier model works very well in a first encounter with electric circuits, it is a scaffold to be replaced later on by a more sophisticated model at the senior secondary or even tertiary level. So do show the PhET simulations and let students work with them.
 ]
 
-#v(2em)
 
 *Serie 2*
 
@@ -82,12 +81,12 @@ The teacher shows which bulbs lights and which ones do not in circuits 1 – 4. 
   supplement: [Figure],
 ) <elekschakelingen2>
 
-*Question 6:* @elekschakelingen2  shows a bulb connected by two wires with a battery. Which of the following statements is correct? 
+*Question 6:* @elekschakelingen2 (left) shows a bulb connected by two wires with a battery. Which of the following statements is correct? 
 +	The current through point X is greater than the current through point Y.
 +	The current through point X is smaller than the current through point Y.
 +	The current through both points is equal.
-\
-*Question 7:* @elekschakelingen2 shows two identical bulbs in series. Compare the brightness of bulb 1 in @elekschakelingen2 with the brightness of bulb 2 in @elekschakelingen2.
+
+*Question 7:* @elekschakelingen2 (right) shows two identical bulbs in series. Compare the brightness of bulb 1 with the brightness of bulb 2.
 
 +	Bulb 1 shines brighter than bulb 2. 
 + The brightness of both bulbs is the same.
@@ -98,13 +97,13 @@ The teacher shows which bulbs lights and which ones do not in circuits 1 – 4. 
 +	Bulb 2 shines brighter than bulb 3.
 +	Bulbs 2 & 3 shine equally bright.
 +	Bulb 3 shines brighter than bulb 2.
-\
-*Question 9* Compare current I2 through bulb 2 with I3 through bulb 3 in @elekschakelingen2 :
+
+*Question 9* Compare current $I_2$ through bulb 2 with $I_3$ through bulb 3 in @elekschakelingen2 :
 +	$I_2 > I_3$
 +	$I_2 = I_3$
 +	$I_2 < I_3$
 \
-*Demo 2. Simple circuits* Demonstrate the simple circuits of figures 4 & 5 to verify/falsify the student predictions. That can be done with loose wires and bulbs and assistance of students to hold them, but -of course- one can also use fittings and battery holders for convenience. Don’t forget to exchange the bulbs in figure 5 to show that this does not make a difference, a clear falsification of model C.
+*Demo 2. Simple circuits* Demonstrate the circuits to verify/falsify the student predictions. That can be done with loose wires and bulbs and assistance of students to hold them, but -of course- one can also use fittings and battery holders for convenience. Don’t forget to exchange the bulbs to show that this does not make a difference, a clear falsification of model C.
 
 Students have predicted the brightness of the bulbs in series. Now the teacher demonstrates the answers to questions 5 – 8. It is also possible to do this as a student laboratory with real bulbs, or in PhET simulations.
 
@@ -114,7 +113,7 @@ Students have predicted the brightness of the bulbs in series. Now the teacher d
   inset: 5pt,
   radius: 1pt,
 )[
-*Subject pedagogy:*  The answer to question 8 cannot be demonstrated without an ampere meter. But students with a subconscious model c might have predicted that one of the two bulbs (2 or 3) will be less bright. Whether that is bulb 2 or bulb 3 depends on the direction of the current in the student’s mind. If a student thinks from + to – then bulb 3 would be less bright, of the student thinks from – to + then a model c student would predict bulb 2 to be less bright. 
+*Subject pedagogy:*  The answer to question 6 cannot be demonstrated without an ampere meter. But students with a subconscious model c might have predicted that one of the two bulbs (2 or 3) will be less bright. Whether that is bulb 2 or bulb 3 depends on the direction of the current in the student’s mind. If a student thinks from + to – then bulb 3 would be less bright, of the student thinks from – to + then a model c student would predict bulb 2 to be less bright. 
 
 In the Annenberg Private Universe video series from the late 1980s MIT students during the procession to their Bachelor graduation were given a battery, two wires and a bulb. The question was to show how they would light the bulb. Students were confident they could do this, but but then turned out to have great difficulty.  One of them provided an excuse: “I am a mechanical engineer”.
 ]
@@ -122,10 +121,10 @@ In the Annenberg Private Universe video series from the late 1980s MIT students 
 Questions 7 and 8 can be demonstrated with the bulbs. Let a student help with holding the connections. Question 9 needs an ampèremeter.
 
 One could continue the lesson with PhET demo’s on the beamer (if available): 
-+ 2 identical bulbs in parallel
-+ 2 identical bulbs in series
++ Two identical bulbs in parallel
++ Two identical bulbs in series
 + Unequal bulbs parallel 
-+ 2 unequal bulbs in series 
++ Two unequal bulbs in series 
 
 #pagebreak()
 
@@ -166,8 +165,6 @@ In school cafeterias or in the faculty room one can find salt and pepper for the
     ]
   ],
 )
-
-
 
 
 
@@ -226,12 +223,12 @@ Pushing a paper clip from a distance.
 ]
 === Flow of electricity compared to water <stroming-van-elektriciteit-vergeleken-met-water>
 
-Switch on the light, the effect is immediate. Switch on the faucet....it takes some time. From this you may want to get into field driven (electricity) versus particle driven (water) motion. The water is like the traffic when a red light turns green. Electricity is not, it is immediate. Fluorescent lamps may spoil your demo as they can be slow to light but they are on the way out anyway. However, also in simple circuits incandescent bulbs may appear to be slow, see the beautiful slow bulbs demonstration where successively added conventional light bulbs in series need more and more time to light due to the slower heating of the filament by a smaller current #footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html]].
+Switch on the light, the effect is immediate. Switch on the faucet....it takes some time. From this you may want to get into field driven (electricity) versus particle driven (water) motion. The water is like the traffic when a red light turns green. Electricity is not, it is immediate. However, be aware that even in simple circuits incandescent bulbs may appear to be slow. See the beautiful slow bulbs demonstration where successively added conventional light bulbs in series need more and more time to light due to the slower heating of the filament #footnote[#link("https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html")[https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html]].
 
 
 === Conductors and insulators <geleiders-en-isolatoren>
 
-Bare classroom? Just bring a battery, a small bulb in a holder, and some wires (@elekschakelingen). They do fit in your pocket. Then in interaction with the class try out materials to see whether they conduct electricity or not. Kids may be surprised with the core of a pencil.
+Bring a battery, a small bulb in a holder, and some wires (@elekschakelingen). In interacting with the class try out materials to see whether they conduct electricity or not, e.g. the core of a pencil.
 
 Take away the bulb holder and just use loose wires, the battery, and a bulb. Who can make the bulb light? Challenge the students and let them first individually draw the connections. Walk around and see the results. Some students may draw a circuit with one wire only, others may have trouble where to connect the wires with the bulb. They are in good company, graduating students of the Massachusetts Institute of Technology (MIT) had trouble as documented in the Annenberg Private Universe video’s. Then get the one student who wanted to show his skill right away, but you did not let him/her. Let this student show and explain and draw the connections on the board.   
 

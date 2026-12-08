@@ -67,7 +67,7 @@ The head of the teacher becomes the Sun. A balloon becomes the Earth. With a mar
 
 
 
-=== Siderial versus synodical month <siderische-versus-synodische-maand>
+=== Sidereal versus synodical month <siderische-versus-synodische-maand>
 With the same balloon you can explain the difference between a sidereal (with respect to the stars) and synodic (with respect to the sun) month. Write an M on the side of the Moon that is facing Earth and Z on the side that is facing the sun when the Moon is between Earth and Sun. The teacher (Earth) walks around the table (Sun) with the balloon and just like in the previous demo, the letter M remains facing Earth. A student in the far corner of the classroom is Star. To complete a 360 degrees orbit, the Moon needs 27 days and almost 8 hours, that is with respect to Star (or stars). But then M is not yet exactly opposite the Sun because Earth-Moon system has meanwhile traveled a bit along an almost circle. The Moon still has to travel a bit more and needs a total of 29 days and almost 13 hours to reach the same orientation with respect to the Sun again, i.e. Z exactly opposite Sun. Show this also in a top view of the orbit in a drawing on the board. Thinking back-and-forth between different representations strengthens understanding.
 
 #pagebreak()

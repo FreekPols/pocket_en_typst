@@ -10,11 +10,11 @@
 )[#align(center)[
 = Why demonstrations?!
 ]]
-That is a trivial question, especially for readers of this book. Besides the fact that demonstrating is fun and inspiring for both teachers and students, there is a strong argument for doing demonstrations based on learning psychology. Richard White, a physics teacher and later professor of science education in Australia, studied elements of human memory with the well-known learning psychologist Robert Gagné. Of the seven elements they defined, three were specific to natural sciences: _propositions_, which are like textbook texts, _images_, and _episodes_. Images are impressions from the senses, including visual images as well as smells or sounds. Episodes are experiences or stories; you could think of these as video clips in memory. The cognitive effect of demonstrations and practicals is that students develop/place _pictures_ (images) and _experiences_ (episodes, video clips) in their memory associated with science concepts and texts.
+That is a trivial question, especially for readers of this book. Besides the fact that demonstrating is fun and inspiring for both teachers and students, there is a strong argument for doing demonstrations based on learning psychology. Richard White, a physics teacher and later professor of science education in Australia, studied elements of human memory with the well-known learning psychologist Robert Gagné. Of the seven elements they defined, three were specific to natural sciences: _propositions_, which are like textbook texts, _images_, and _episodes_. _Images_ are impressions from the senses, including visual images as well as smells or sounds. _Episodes_ are experiences or stories; you could think of these as video clips in memory. The cognitive effect of demonstrations and practicals is that students develop/place _pictures_ (images) and _experiences_ (episodes, video clips) in their memory associated with science concepts and texts.
 
 #v(1em)
 
-#let body = [ #h(1em) For example, in the case of a subject term like "transparent", the teacher provides an image of a window or a glass of water through which light passes unimpeded. In a textbook description of free fall, the teacher provides an episode of a large and a small stone falling from the same height (@vallende_steen) and yet landing at the same time, despite the human expectation that heavier objects will fall faster. Thus, we use demonstrations and practicals to create images and episodes and integrate them through smart teaching methodology and a clear distinction between main points and details in the demonstration, into the memories of students. These episodes can later be easily recalled when studying theory and solving problems.]
+#let body = [ #h(1em) For example, in the case of a subject term like _transparent_, the teacher provides an image of a window or a glass of water through which light passes unimpeded. In a textbook description of free fall, the teacher provides an episode of a large and a small stone falling from the same height (@vallende_steen) and yet landing at the same time, despite the human expectation that heavier objects will fall faster. Thus, we use demonstrations and practicals to create images and episodes and integrate them through smart teaching methodology and a clear distinction between main points and details in the demonstration, into the memories of students. These episodes can later be easily recalled when studying theory and solving problems.]
 
 #let fig = [#figure(
   image("files/valsteen.jpg", width: 100%),
@@ -36,7 +36,7 @@ That is a trivial question, especially for readers of this book. Besides the fac
 ) <stapelboeken>
 
 #v(1em)
-Many of these kinds of demonstrations take only two minutes and require little or no preparation, but they have great added value for understanding. _By far most of the demonstrations described here are of this type, just in two minutes pasting images and episodes with science concepts and textbook texts._
+Many of these kinds of demonstrations take only two minutes and require little or no preparation, but they have great added value for understanding. By far most of the demonstrations described here are of this type, just in two minutes pasting images and episodes with science concepts and textbook texts.
 
 To further develop _images_, teaching-learning techniques such as back-and-forth thinking, Predict-Explain-Observe-Explain (PEOE) demonstrations, and concept cartoons can be used.
 
@@ -53,7 +53,7 @@ The essence of natural science is thinking back-and-forth between phenomena and 
 #quote()[We see a burning candle (the phenomenon). What is actually burning? Solid candle wax? Try to light it, it doesn't work. Liquid candle wax? Hold the burning candle upside down, the flame goes out because the liquid candle wax flows over it. What is the purpose of the wick then? It is lit, causing the candle wax to melt and evaporate, and the evaporated candle wax can burn and burns a few millimeters away from the liquid candle wax. ]
 And so the process goes back-and-forth from observations to theory and reflection and then with new questions back to the phenomenon. In this way, knowledge is constructed iteratively.
 
-Generally, we can say that in the natural sciences there are two worlds, a World of Phenomena and a World of Ideas (concepts, theories, models). As seen in @tweewerelden, n the left is a _World of Phenomena_ where we observe, measure, and conduct experiments. On the right is a _World of Ideas_ where we describe phenomena and reason with concepts and models to explain and predict the phenomena. The connections between the two worlds are the processes of explaining, concluding, formulating questions, designing experiments, and predicting outcomes.
+Generally, we can say that in the natural sciences there are two worlds, a World of Phenomena and a World of Ideas (concepts, theories, models). As seen in @tweewerelden, at the left is a _World of Phenomena_ where we observe, measure, and conduct experiments. On the right is a _World of Ideas_ where we describe phenomena and reason with concepts and models to explain and predict the phenomena. The connections between the two worlds are the processes of explaining, concluding, formulating questions, designing experiments, and predicting outcomes.
 
 #figure(
   image("files/tweewerelden.png", width: 100%),
@@ -84,7 +84,7 @@ In explaining and concluding, we go from the _World of Phenomena_ to the _World 
 
 )
 
-Thinking back-and-forth can be made visible using a table presenting both worlds. See the table for the burning candle as an example. It is useful to do this occasionally during demonstration preparation. This forces the teacher to think more explicitly (for students) back-and-forth.
+Thinking back-and-forth can be made visible using a table presenting both worlds. See the table for the burning candle above for an example. It is useful to do this occasionally during demonstration preparation. This forces the teacher to think more explicitly (for students) back-and-forth.
 
 #pagebreak()
 
@@ -96,7 +96,6 @@ Thinking back-and-forth can be made visible using a table presenting both worlds
 )[
 == Predict-Explain-Observe-Explain (PEOE) <POE> 
 ]
-
 Students have a lot of prior knowledge based on experience with everyday phenomena and previous learning in school. It is important to always connect new knowledge with that prior knowledge. With demonstrations, this can be done by asking for predictions: what do you think we will see or measure and why do you think that (justification)? Ask students to first write down the prediction individually, or discuss it briefly with a partner. You want to activate the prior knowledge of _all_ students, not just the student who answers a class question.
 
 There are many phenomena where students have incorrect prior knowledge that they are quite sure of. Take, for example, the idea that heavy things fall faster than light ones - obviously incorrect in cases where air resistance does not play a role. Our intuition is often off... then it is doubly important to predict and make students aware of their tendency to predict incorrectly.
@@ -148,9 +147,9 @@ Only when students are truly aware of their own expectations or predictions will
 Mitchell provides in #cite(<Baird1992LearningFT>, form: "prose", supplement: [p231]) the following advice on the basis of his extensive P(E)OE practical experience:
 // #set enum(numbering: "a)")
 +	It is crucial for students to realize that they are not alone in their predictions. Therefore, it is important to summarize the ideas expressed by the class and report them back to the students. An effective way to do this is to have students write down their predictions in a convenient format, allowing the teacher to quickly take stock by simply walking around the room. 
-+ Students must feel safe to express their opinions. Therefore, never attach any form of assessment to a PEOE—not even praise for a correct answer. Emphasize to students that you are interested in their ideas, and that both incorrect and correct predictions are valuable for the reasoning process within the class, as well as for the students' own individual learning.
-+	A brief interpretive discussion following the prediction and preceding the observation—in which the various predictions are explained and discussed—often works well..
-+	At the end of the PEOE, emphasize that incorrect predictions are often quite understandable—or even “logical”—and that they are very useful in the learning process.
++ Students must feel safe to express their opinions. Therefore, never attach any form of assessment to a PEOE - not even praise for a correct answer. Emphasize to students that you are interested in their ideas, and that both incorrect and correct predictions are valuable for the reasoning process within the class, as well as for the students' own individual learning.
++	A brief interpretive discussion following the prediction and preceding the observation - in which the various predictions are explained and discussed - often works well.
++	At the end of the PEOE, emphasize that incorrect predictions are often quite understandable - or even “logical” - and that they are very useful in the learning process.
  
 See #cite(<White1992>, form: "prose") for a full description of the pedagogical approach, or search on “POE physics demonstrations” to find more examples. Liem's (#cite(<Liem1987>, form: "year")) _Invitations to Science Inquiry_ includes over 400 demonstrations with results that may come as a surprise to students.
 
@@ -162,7 +161,7 @@ See #cite(<White1992>, form: "prose") for a full description of the pedagogical 
 )[
 == Concept cartoons <concept-cartoons>
 ]
-The threshold for engaging in prediction and reasoning can be significantly lowered through the use of concept cartoons. A concept cartoon features thought-provoking and conflicting statements about natural phenomena that children encounter in their everyday environment. These statements—which are presented neutrally—could easily have been made by the children themselves, and, in fact, often are (@conceptcartoon). Concept cartoons can be found in #cite(<Naylor2000>, form: "prose"), on the internet, or can be made by oneself with or without AI. @conceptcartoon shows a concept cartoon which can be used in a discussion about falling with air resistance. See also #cite(<bergkruit2015>, form: "prose").
+The threshold for engaging in prediction and reasoning can be significantly lowered through the use of concept cartoons. A concept cartoon features thought-provoking and conflicting statements about natural phenomena that children encounter in their everyday environment. These statements - which are presented neutrally - could easily have been made by the children themselves, and, in fact, often are (@conceptcartoon). Concept cartoons can be found in #cite(<Naylor2000>, form: "prose"), on the internet, or can be made by oneself with or without AI. @conceptcartoon shows a concept cartoon which can be used in a discussion about falling with air resistance. See also #cite(<bergkruit2015>, form: "prose").
 
 #figure(
   image("files/conceptcartoon.png", width: 60%),
@@ -174,5 +173,5 @@ The threshold for engaging in prediction and reasoning can be significantly lowe
 #v(2em)
 
 #tipBlock[
-There are many more options to do experiments without equipment. Search for #link("https://www.experimentis.de/experimente-index/")[freihandversuche] for German literature, look in #cite(<Minnaert1968>) or see the 400+ demonstrations in #cite(<Liem1987>) which are largely carried out without special equipment. Freihandversuche requires some simple equipment, but that can sometimes amount to more than what you can just carry around in your pocket.
+There are many more options to do experiments without equipment. Search for #link("https://www.experimentis.de/experimente-index/")[freihandversuche] for German literature, look in #cite(<Minnaert1968>, form: "prose") or see the 400+ demonstrations in #cite(<Liem1987>, form: "prose") which are largely carried out without special equipment. Freihandversuche requires some simple equipment, but that can sometimes amount to more than what you can just carry around in your pocket.
 ] 

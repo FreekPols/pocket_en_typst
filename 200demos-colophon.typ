@@ -34,7 +34,7 @@
 
 
 #v(12em)
-*© 2026 NVON*  \
+*© 2027 NVON*  \
 *Nederlandse Vereniging voor het Onderwijs in de Natuurwetenschappen*\
 This book is published under a CC-BY license. Material from this publication may be reproduced, copied, and distributed, provided the source is acknowledged. The full text of the license can be found at https://creativecommons.org/licenses/by/4.0/legalcode.
 

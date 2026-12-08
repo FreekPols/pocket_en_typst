@@ -36,9 +36,9 @@ You only need a handful of materials to conduct a series of proper physics demos
 If you want to set up a demonstration properly, you need to keep a few things in mind. The pedagogical rules for demonstrations are, of course:
 
 - A clear learning objective, even if your main goal is entertainment, which is legitimate, the knowledge element must still be clearly articulated\;
-- Engagement, so activating didactics such as individually predicting what will happen, or students working in pairs looking for an explanation, or choosing a demo that students can do themselves as an activity on their own table\;
+- Engagement, so activating pedagogy such as individually predicting what will happen, or students working in pairs looking for an explanation, or choosing a demo that students can do themselves as an activity on their own table\;
 - Taking into account typical student misconceptions and using them productively in the teaching-learning conversation\;
-- Separating details and main points, for example by simply leaving out details or postponing them until after the main message\;
+- Separating details from main points, for example by simply leaving out details or postponing them until after the main message\;
 - Visibility (or audibility or other senses).
 
 One could wonder whether demonstrations and visualizations are still needed now that we have YouTube. I think that real demonstrations are still different from watching TV. It is important that students learn to recognize the physics phenomena in their own environment and realize that they themselves could actually perform the experiments.

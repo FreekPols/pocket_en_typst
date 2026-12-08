@@ -195,7 +195,7 @@ Has the tulip changed color?
 === Seeing your body in a mirror <snellius>
 There must be students in class with a mirror in their bag. Other reflecting objects might be windows, metals, spoons, etc. One can easily imagine many demonstrations. 
 
-A spectacular demo is to tell your class that your whole body will be visible in any mirror as long as you increase your distance to the mirror. Then you *disprove*, using a mirror taken from outside the classroom, or borrowing a mirror from one of your students. Beware of convex and concave mirrors for this particular demo, the mirror should be flat.
+A spectacular demo is to tell your class that your whole body will be visible in any mirror as long as you increase your distance to the mirror. Then you disprove, using a mirror taken from outside the classroom, or borrowing a mirror from one of your students. Beware of convex and concave mirrors for this particular demo, the mirror should be flat.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -233,7 +233,7 @@ If you do have pins, then you can use a pencil standing straight up and construc
 
 === Physics is Fun in the swimming pool <natuurkunde-is-leuk-in-het-zwembad>
 
-Ask students to draw the light ray diagram requested in @fig_pool. Walk around to identify frequent errors. Discuss, and then ask students how they could create an analog situation with a Lego mini-doll or a pencil in a transparent rectangular basin such as a small foodbox and follow their instructions to demonstrate.
+Ask students to draw the light ray diagram requested in @fig_pool. Walk around to identify frequent errors. Discuss, and then ask students how they could create an analog situation with a Lego mini-doll or a pencil in a transparent rectangular basin such as a small food storage box and follow their instructions to demonstrate.
 
 #figure(
 subpar.grid(
@@ -432,7 +432,7 @@ Did any student bring a lens, perhaps with a pocket knife? Or bring some lenses 
 
 === Narrow slit diffraction or refraction? <diffractie-van-een-kleine-spleet-of-toch-gewoon-breking>
 
-Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous Minnaert1954 explained the rays of light through differential *refraction* by little dykes of liquid along the edge of the eyelid #cite(<Minnaert1954>, supplement: [p122]). So no diffraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
+Look at the lights in the ceiling, close your eyes to a narrow slit, the beam widens perpendicular to the direction of the slit. The effect is better when using an incandescent light bulb up front, preferably with transparent glass and a straight filament. Could Huygens have seen this evidence of diffraction in the 17#super[th] century? Well, try tonight with a candle. With some lights even color fringes are clearly visible. However, the famous Minnaert1954 explained the rays of light through differential _refraction_ by little dykes of liquid along the edge of the eyelid #cite(<Minnaert1954>, supplement: [p122]). So no diffraction after all. But now pay attention to light falling through your eyelashes. Do you see colors? Now isn't that diffraction by hairs?
 
 === Mouche volante <mouche-volante>
 

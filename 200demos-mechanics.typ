@@ -121,7 +121,7 @@ A well known demo in which the knife goes deeper into the apple when you hit the
 
 #let fig = [#figure(image("files/qrcode_RYFsPy8mUbI-a47014a080d52dd06e777b7a106e080e.svg", width: 3cm, height: 2.8cm))]
 
-#let body = [Take a 1 m ruler or broom stick, or whatever. Balance it horizontally on your two index fingers wide apart, @vid_8). Then move the index fingers towards each other. Without any control of the teacher, (s)he could even be blind folded, at any time only one index finger moves, and then the other, they alternate while all the teacher does is moving the hands towards each other. Eventually the fingers meet right under the center of mass of the ruler or stick. The experiment could easily be repeated with the students. They probably have a ruler in their bags or another appropriate object. The explanation: when one finger moves in the direction of the center of mass, an increasing part of the weight of the stick rests on that finger. The friction on the moving finger increases while it decreases on the other finger. Then that finger starts moving and so they alternate until both fingers end up in the center of mass. 
+#let body = [Take a 1 m ruler or broom stick, or whatever. Balance it horizontally on your two index fingers wide apart, @vid_8. Then move the index fingers towards each other. Without any control of the teacher, (s)he could even be blind folded, at any time only one index finger moves, and then the other, they alternate while all the teacher does is moving the hands towards each other. Eventually the fingers meet right under the center of mass of the ruler or stick. The experiment could easily be repeated with the students. They probably have a ruler in their bags or another appropriate object. The explanation: when one finger moves in the direction of the center of mass, an increasing part of the weight of the stick rests on that finger. The friction on the moving finger increases while it decreases on the other finger. Then that finger starts moving and so they alternate until both fingers end up in the center of mass. 
 
 #cite(<ehrlich1994ruler>, form: "prose") described 34 experiments with rulers, both qualitative and quantitative experiments and varying in level from primary to higher education. ]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
@@ -322,7 +322,7 @@ Students rub their hands and feel the heat. Work converted into heat, or in a pe
 
 === Action versus reaction visualization exercise <actie-reactie-visualisatie-oefening>
 
-To point out the relevant forces and show what is meant by action = - reaction, not to proof it: a rubber band or piece of elastic band can always be found even in a bare classroom. A student may have a rubber band around a lunch box. Stretch it with your finger. The force of the finger on the elastic band equals the force of the elastic band on the finger. Point out that action and reaction always work on different objects. That's why we want students to properly name forces as $F_("finger on elastic band")$ and $F_("elastic band on finger")$. The teacher can also put two students in front of the class, each with one hand pushing the hand of the other student but not moving. Then one student will push so hard that the other has to move back. Is now still $"action" = - "reaction"$ or $F _("student_A on student_B") = -F_("student_B on student_A")$? Yes it is, but to understand why student B is moving backwards, one has to add the forces on student B only: $F_("student_A on student_B") + F_("friction floor on student_B")$  Remember that $F_("friction floor on student_B")$ has a direction opposite to $F_("student_B on student_A")$. But if student A cannot hold on and is displaced, it is often a matter of being pushed over, thus of moments of force (torque).
+To point out the relevant forces and show what is meant by action = - reaction, not to proof it: a rubber band or piece of elastic band can always be found even in a bare classroom. A student may have a rubber band around a lunch box. Stretch it with your finger. The force of the finger on the elastic band equals the force of the elastic band on the finger. Point out that action and reaction always work on different objects. That's why we want students to properly name forces as $F_("finger on elastic band")$ and $F_("elastic band on finger")$. The teacher can also put two students in front of the class, each with one hand pushing the hand of the other student but not moving. Then one student will push so hard that the other has to move back. Is now still $"action" = - "reaction"$ or $F _("student_A on student_B") = -F_("student_B on student_A")$? Yes it is, but to understand why student B is moving backwards, one has to add the forces on student B only: $F_("student_A on student_B") + F_("friction floor on student_B")$.  Remember that $F_("friction floor on student_B")$ has a direction opposite to $F_("student_B on student_A")$. But if student A cannot hold on and is displaced, it is often a matter of being pushed over, thus of moments of force (torque).
 
 As a 14 year-old Ed once won a tug of war from boys who were stronger and heavier. By keeping his center of mass close to the ground he could not be pulled over easily and could use both hands and feet to increase friction. Freek has done the above demo with students standing on skateboards.
 \
@@ -339,13 +339,13 @@ Put a book on the table, try to push it across the table. Have a student try. Th
 
 === Friction and normal force <met-boeken-2>
 
-Take four textbooks and pile them flat on your hand and hold them up. 
+Take four textbooks and pile them flat on your hand and hold them up. Then with a finger of the 
   ],
 
   [
     #align(right)[
       #figure(
-        image("files/booksstacked-7f795235ae59094e86acecdb508e3d7a.jpg", width: 6.3cm),
+        image("files/booksstacked-7f795235ae59094e86acecdb508e3d7a.jpg", width: 6.6cm),
         caption: [What happens if you push one of the books? \ Does it matter where it is in the pile?],
         kind: "figure",
         supplement: [Figure],
@@ -354,10 +354,7 @@ Take four textbooks and pile them flat on your hand and hold them up.
   ],
 )
 
-
-
-
-Then with a finger of the other hand you are going to push the top book. Ask for a prediction, if you push the top book, will only the top book slide, or will two or three books slide along? Why? Then show, only the top book will slide. Friction between the second and third book is 2x friction between the first (top) and second,as friction is proportional to the normal force.
+other hand you are going to push the top book. Ask for a prediction, if you push the top book, will only the top book slide, or will two or three books slide along? Why? Then show, only the top book will slide. Friction between the second and third book is 2x friction between the first (top) and second, as friction is proportional to the normal force.
 
 
 === Friction and inclined plane <met-helling>
@@ -382,7 +379,7 @@ Put a banknote on two markers. How can you fold the banknote such that it can ca
   [
     #align(right)[
       #figure(
-        image("files/02-31StrengthOfProfi-c725a33a5236d677876e1ada2d7774c7.jpg", width: 6cm),
+        image("files/02-31StrengthOfProfi-c725a33a5236d677876e1ada2d7774c7.jpg", width: 6.8cm),
         caption: [How can you fold the banknote such \ that it can carry a load of many coins?],
         kind: "figure",
         supplement: [Figure],
@@ -414,7 +411,7 @@ Take a pencil or ballpoint, press the tip (small surface area) on the inside of 
   [
     #align(right)[
       #figure(
-        image("files/02-45EggThrow-86a4fb7bb8f9e412414c3897fbc2c0df.jpg", width: 7.3cm),
+        image("files/02-45EggThrow-86a4fb7bb8f9e412414c3897fbc2c0df.jpg", width: 7.5cm),
         caption: [Throw an unboiled egg without breaking it.],
         kind: "figure",
         supplement: [Figure],
@@ -522,7 +519,7 @@ Now let a sheet of paper drop. It swirls and drops slowly. Then crumple it, it d
   [
     #align(right)[
       #figure(
-        image("files/boekval.jpg", width: 5.5cm),
+        image("files/boekval.jpg", width: 6.2cm),
         caption: [What will happen if you \ drop a book with a sheet of paper on top of it?],
         kind: "figure",
         supplement: [Figure],
@@ -546,7 +543,7 @@ image("files/qrcode_ELDJPqVrRZQ-50103670c9253f03265bc2fb0f890cf4.svg", width: 2.
 #let body = [From one half A4, it is easy to fold a rectangular basket and staple it and add unused parts of the half A4 into the basket. A sheet of paper swirls down. However, the basket falls with an almost constant velocity. It is possible to convert this demonstration into a laboratory investigation in which students could investigate the influence of area and mass of the paper basket on the time it needs to fall from a certain height.]
 #wrap-content(fig, body, align: right, column-gutter: 1em)
 
-A first approximation could be the formula $t = frac(h dot.op A, m)$, so one would predict that doubling height $h$ or doubling area $A$ would result in doubling the fall time $t$. These predictions can be checked by holding an area $2A$ basket at half the height of the area $A$ basket, release them and they should reach the floor at about the same time if the model is correct. For area it appears to fit, or would the air friction scale with $v^2$ rather than $v$? However, for mass $t$ scales with $m^(-frac(1,2))$. No stopwatch needed. An early version of this experiment can be found in #cite(<rogers2011physics>, supplement: [pg.167]).
+A first approximation could be the formula $t = frac(h dot.op A, m)$, so one would predict that doubling height $h$ or doubling area $A$ would result in doubling the fall time $t$. These predictions can be checked by holding an area $2A$ basket at half the height of the area $A$ basket, release them and they should reach the floor at about the same time if the model is correct. For area it appears to fit, or would the air friction scale with $v^2$ rather than $v$? However, for mass $t$ scales with $m^(-frac(1,2))$. No stopwatch needed. An early version of this experiment can be found in #cite(<rogers2011physics>, supplement: [pg.167], form: "prose").
 
 #show figure: set block(breakable: false)
 #figure([
@@ -654,7 +651,7 @@ image("files/qrcode_Ft9UD_xbqxQ-a35efe5066cbbd6bcff954bbc6d41724.svg", width: 2.
   gutter: 1em,
   align: top,
 
-  [#wrap-content(fig, body, align: left, column-gutter: 1em) The longer the object, the greater the rotational inertia, the easier it is to balance it. If then on top of the object there is an extra weight, like with a broom upside down, then it becomes easier yet. If you can find a hammer, you can show that it is easy to balance if the weight is up and difficult if the weight is down (metal top part on your finger). The taller the object and the farther the center of mass is from the pivot point on the hand, the greater the rotational inertia. Rotational inertia is rarely included in high school physics, but that is no reason not to demonstrate it! \ Source: my late former student Alfredo Guirit, from Tagbilaran, Bohol, Philippines.  ],
+  [#wrap-content(fig, body, align: left, column-gutter: 1em) The longer the object, the greater the rotational inertia, the easier it is to balance it. If then on top of the object there is an extra weight, like with a broom upside down, then it becomes easier yet. If you can find a hammer, you can show that it is easy to balance if the weight is up and difficult if the weight is down (metal top part on your finger). The taller the object and the farther the center of mass is from the pivot point on the hand, the greater the rotational inertia. Rotational inertia is rarely included in high school physics, but that is no reason not to demonstrate it! \ Source: Ed's late former student Alfredo Guirit, from Tagbilaran, Bohol, Philippines.  ],
 
   [
     #align(right)[

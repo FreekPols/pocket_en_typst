@@ -27,7 +27,7 @@ This book has been dedicated to Daday van den Berg-Aguilar#super[†], spouse, s
 
 
 #let fig = [#figure(
-image("files/auth_Ed-5e2e5ab8189f6f24e1c2089183933aeb.jpg", width: 3cm) ,
+image("files/auth_Ed-5e2e5ab8189f6f24e1c2089183933aeb.jpg", width: 3.4cm) ,
 ) 
 ]
 
@@ -38,7 +38,7 @@ image("files/auth_Ed-5e2e5ab8189f6f24e1c2089183933aeb.jpg", width: 3cm) ,
 #v(1em)
 
 #let fig = [#figure(
-image("files/auth_Freek-ee4cfa2db6b0b632f2f9c4ac94d142d1.jpg", width: 3cm) ,
+image("files/auth_Freek-ee4cfa2db6b0b632f2f9c4ac94d142d1.jpg", width: 3.4cm) ,
 ) 
 ]
 

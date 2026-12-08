@@ -28,7 +28,7 @@ Always take a slinky to class, but if you did not, then there is still the rich 
 
 Explore and demonstrate factors which influence the period of the "bag pendulums" by comparing the different bags, by changing lengths of straps, by taking things out or putting them inside (influence of mass), by redistributing objects in the bag (distribution of mass in torsion pendulum). This could also be a short class activity: finding out what affects the period of the "bag pendulums". Make a list of what influences the period of a simple pendulum and/or what influences the period of a torsion pendulum.
 
-=== Linialen en periodes <linialen-en-periodes>
+=== Rules and periods <linialen-en-periodes>
 
 Take a ruler, make it stick out a bit from the table @vid_12, let it vibrate and listen, change how much it sticks out, the pitch of the sound produced will change. Students can do this in their seats using their own rulers. What should we do to the ruler to double the frequency? Check the answer with a mobile phone. Take two equal rulers but now attach some coins to the end of one of them. See what happens to the pitch of the sound and the frequency of the oscillation.
 

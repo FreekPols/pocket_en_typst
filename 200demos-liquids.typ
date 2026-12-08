@@ -183,27 +183,22 @@ Take two identical bottles of water, one with a top and one without and put them
 ]
 === Atmospheric and liquid pressure, cohesion and surface tension <luchtdruk-en-waterdruk-cohesie-en-oppervlaktespanning>
 
-Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread and hold your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (@vid_13). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. You could do it with a strainer as well, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
 
-#show figure: set block(breakable: breakableDefault)
-#figure([
-#show figure: set block(breakable: breakableDefault)
-#subpar.grid(
-  image("files/qrcode_jJiqY82KmPo-b1db00edd037f496c292a51eadaf83d9.svg", width: 70%),
 
-  image("files/GlasWaterDruk.jpg", width: 90%),
-columns: 2,
+#let fig = [#figure(
+image("files/GlasWaterDruk.jpg", width: 6cm),
+caption: [A glass of water does not \ leak when you hold it upside down \ with a wet handkerchief over it...],
 
-  kind: "grid",
-  supplement: [Grid],
-)
-],
-  caption: [
-A glass of water does not leak when you hold it upside down with a wet handkerchief over it...
-],
-  kind: "figure",
-  supplement: [Figure],
 ) <vid_13>
+]
+
+#let body = [Shouldn't there always be a glass of water in the room? If so, then first have somebody help you to spread and hold your clean handkerchief horizontal and pour water from the glass through the handkerchief to water the plants. Then put the handkerchief over the top of the glass with the remaining water (have a refill up to ¾). Make sure the wet part of the handkerchief covers the open end of the glass. Then turn over (@vid_13). Surprise, a little water comes out, the rest stays. While the glass is upside down, walk around the room to show. Point to the shape of the part of the handkerchief that "supports" the water. Explain by applying Boyle's Law to the trapped air and by the need for the sum of pressures/forces on the handkerchief to be zero. $P_("air outside") = P_("air trapped") + ρ g h$ where $ρ$ is the density of water and $h$ is the height of the water column. The cohesion and surface tension of water help to make the handkerchief impenetrable. You could do it with a strainer as well, more spectacular but it requires more preparation as not all strainers work. Of course, if students bring any drinks to class, one could try which liquids work and which do not and the instructor can have a good time.
+]
+#wrap-content(fig, body, align: right, column-gutter: 1em)
+
+#figure([
+#image("files/qrcode_jJiqY82KmPo-b1db00edd037f496c292a51eadaf83d9.svg", width: 20%)
+], kind: "figure", supplement: [Figure])
 
 === Projectile motion with water <waterdruk-en-parabool>
 

@@ -1,5 +1,5 @@
 /* Written by MyST v1.8.2 */
-
+#import "@preview/wrap-it:0.1.1": wrap-content 
 #import "myst-imports.typ": *
 #box(
   width: 100%,
@@ -7,7 +7,7 @@
   inset: 8pt,
   radius: 3pt,
 )[#align(center)[
-= Magnetism, electro-magnetic induction
+= Magnetism, electromagnetic induction
 ]]
 
 #box(
@@ -24,9 +24,21 @@
 
 Make an inventory of where we encounter magnets. Does anybody have something with a magnet, to close a bag, or a telephone cover, whatever? It is unlikely that there is no magnet in a bare classroom with students. Then find out where are the poles, what are the shapes of the magnets, which materials are attracted and which are not, etc.
 
+
+
+#let fig = [#figure(
+  image("files/magnetism.jpg", width: 6.5cm),
+  caption: [Magnetising a needle with the \ magnet of the telephone case holder and \ subsequently using the magnet to show \ the working of a compass.],
+  kind: "figure",
+  supplement: [Figure],
+)<magnetisme>
+]
+    
+#let body = [
 === Magnetizing a needle <magnetiseren-van-een-naald>
 
 Once there is a magnet in the classroom, there would also be a needle or paperclip that can be magnetized. Just rub with the magnet in a fixed direction along the tip of the needle and then try whether the needle can now also attract or be attracted to iron objects.
+
 
 === Demagnetizing a needle in a flame <ontmagnetiseren-van-een-naald-in-een-vlam>
 
@@ -36,10 +48,18 @@ Put the magnetized needle or paperclip in the hottest part of a candle flame and
 
 The function is to sense when the phone is used and when it is closed in order to switch the screen on and off thus preserve battery charge. There are more magnets in the phone, such as in the microphone and in the speakers to convert sound into electric signals (microphone) and the other way around (speakers).
 
-
 === Magnetic brake <magnetische-rem>
 
-A neodymium magnet fits into your pocket, it might even get lost there as those magnets are so small. Tie a nail or paperclip to a string and attach the magnet to the nail. Let this pendulum swing above a small sheet of aluminum or copper. Good chance your bare classroom has some aluminum parts that could be turned to be horizontal. Show first that there is no attraction between the metals and the magnet when the swing is not moving. Then let the pendulum swing.  The magnet will slow down when it swings close to an aluminum or copper surface. The swinging magnet induces Eddy currents in the metal and those currents generate magnetic fields opposing their cause (Lenz Law). So we demonstrate a magnetic brake! The experiment becomes more convincing when a second pendulum with the same period is used without a magnet attached.
+A neodymium magnet fits into your pocket, it might even get lost there as those magnets are so small. Tie a nail or paperclip to a string and attach the magnet to the nail. Let this pendulum swing above a small sheet of aluminum or copper. Good chance your bare classroom has some aluminum parts that could be turned to be horizontal. Show first that there is no attraction between the metals and the magnet when the swing is not moving. Then let the pendulum swing.  The magnet will slow down when it swings close to an aluminum or copper surface. The swinging magnet induces Eddy currents in the metal and those currents generate magnetic fields opposing their cause (Lenz's law). So we demonstrate a magnetic brake! The experiment becomes more convincing when a second pendulum with the same period is used without a magnet attached.
+
+]
+
+#wrap-content(fig, body, align: right, column-gutter: 1em)
+
+
+
+
+
 
 
 === Compass on mobile phone <kompas-op-mobiele-telefoon>

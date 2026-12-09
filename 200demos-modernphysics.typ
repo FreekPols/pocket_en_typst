@@ -79,7 +79,12 @@ You can easily visualize the concept of two merging black holes. Attach two sets
 
 Just as with actual merging black holes, the distance between the objects shrinks while their orbital speed increases. Consequently, the frequency of the gravitational waves rises—right up until the two sets of keys merge. This makes the diagram of the gravitational waves detected by LIGO suddenly much easier to understand!
 
-
-FIGURE NEEDED
+#figure(
+  image("files/gravitationalwave.jpg", width: 30%),
+  caption: [The idea of the merger of black hole systems can be easily demonstrated.
+],
+  kind: "figure",
+  supplement: [Figure],
+) <grav_wave>
 
 #pagebreak()

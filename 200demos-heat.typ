@@ -1,6 +1,7 @@
 /* Written by MyST v1.8.2 */
 
 #import "myst-imports.typ": *
+#import "@preview/wrap-it:0.1.1": wrap-content 
 
 #box(
   width: 100%,
@@ -25,7 +26,7 @@ Some classrooms have a tap with hot and cold water. If yours does not have, then
 
 === Adding temperatures or not? Intensive versus extensive variables <temperatuur-optellen-of-niet-intensieve-versus-extensieve-variabelen>
 
-You have two half full glasses of water each at the environment temperature of 20 $""^o$C. Now you put them together, will the temperature then be 20$""^o$C, 40$""^o$C, or just a bit less than 40$""^o$C?  There are students who choose 40$""^o$C and who add the temperatures. Good to confront them with their automatic tendency to add. If temperatures could be added, then you could boil water by adding the water of 5 glasses of 20$""^o$C together. Heating without energy! This demo could be the start of a discussion about intensive and extensive variables.
+You have two half full glasses of water each at the environment temperature of 20°C. Now you put them together, will the temperature then be 20°C, 40°C, or just a bit less than 40°C?  There are students who choose 40°C and who add the temperatures. Good to confront them with their automatic tendency to add. If temperatures could be added, then you could boil water by adding the water of 5 glasses of 20°C together. Heating without energy! This demo could be the start of a discussion about intensive and extensive variables.
 
 #show figure: set block(breakable: breakableDefault)
 #figure(
@@ -38,13 +39,13 @@ What will be the volume and temperature?
 )
 
 
-*Question 1:* I have two half full glasses of water from the faucet, each at a temperature of 20  $""^o$C. When I put the two glasses together, what will the temperature be of the water? 
+*Question 1:* I have two half full glasses of water from the faucet, each at a temperature of 20  °C. When I put the two glasses together, what will the temperature be of the water? 
 
-A. 20  $""^o$C,  
+A. 20°C,  
 
-B. 40  $""^o$C, or  
+B. 40°C, or  
 
-C. just a bit less than 40  $""^o$C? \
+C. just a bit less than 40°C? \
 Nobody will get that wrong? Well, take a blind vote (students close their eyes and raise their hands with one finger for A, two for B, and 3 for C). You can check by having a student put the finger in a single glass and in the container with the contents of two glasses together. The finger is a poor sensor of temperature, but here sufficient.
 
 #pagebreak()
@@ -120,7 +121,7 @@ Certainly one of the girls has something like nail polish remover or deodorant. 
 
 === Evaporation and condensation <verdamping-en-condensatie>
 
-In winter in cold countries look at the windows, why is there water on the inside of the window? The increasingly common double glass has decreased the effect. Better yet, do take a glass with cold water or a can of cold drink to class! If you forgot, take a glass of water from the faucet and breathe on it. It will get foggy on the outside as long as the water temperature in the glass is lower than your breath which should be near 37  $""^o$C when exhaling with the mouth wide open. Breathing on a glass with water warmer than 37 $""^o$C is also interesting. Why is there now no condensation on the outside of the glass, but possibly at the inside above the water level? 
+In winter in cold countries look at the windows, why is there water on the inside of the window? The increasingly common double glass has decreased the effect. Better yet, do take a glass with cold water or a can of cold drink to class! If you forgot, take a glass of water from the faucet and breathe on it. It will get foggy on the outside as long as the water temperature in the glass is lower than your breath which should be near 37  °C when exhaling with the mouth wide open. Breathing on a glass with water warmer than 37 °C is also interesting. Why is there now no condensation on the outside of the glass, but possibly at the inside above the water level? 
 
 === Evaporation and diffusion, calibration <verdamping-en-convectie-ijking-kalibratie>
 
@@ -160,14 +161,14 @@ One could also do the opposite. Bring a hot coffee from the teachers' room. _It 
 === Describing candles and flames and formulating questions <kaarsen-en-vlammen-beschrijven-en-vragen-formuleren>
 
 A candle should be a standard object in the bag of a physics teacher, just like a balloon, a ruler, and matches. Let students describe what they see: \
-a. unlighted candle, \
-b. lighted candle, \
-c. just extinguished candle. \
++ unlighted candle, \
++ lighted candle, \
++ just extinguished candle. \
 Then let students think of explanations and follow-up experiments to test their explanations. For example, the unlighted candle consists of wax and a wick. Can the wax itself be made to burn with a match? (No) What is the function of the wick? Can liquid wax be ignited by a match? (No) Draw a flame, put in the colors. There seem to be three regions: blue, grayish-yellow, and bright yellow. What questions can be asked? See Faraday's 1860 beautiful and very readable description of candle experiments in #cite(<Hammack2016>, form: "prose").
 
 === Candle, what is it that burns? <kaars-wat-brandt-er-gedoofde-kaars-op-afstand-aansteken>
 
-Try lighting the solid wax, it does not burn. Look at the molten wax, as if it does not burn. Turn the candle upside down, the flame gets extinguished. The liquid wax kills the flame! What is it then that burns? Light the candle, then extinguish it, and then quickly hold a lighted match at some 5 - 10 cm from the candle in the resulting whitish smoke. Wow, a flame again. It was the wax *vapor* that can easily be ignited. When the wick is lighted, it burns, it melts the wax, it heats the wax until liquid creeps up the wick through *capillarity* and becomes vapor that burns. There is a small distance between liquid wax and the bottom of the flame. So the vapor burns at a few millimeters above the liquid wax #cite(<Hammack2016>).
+Try lighting the solid wax, it does not burn. Look at the molten wax, as if it does not burn. Turn the candle upside down, the flame gets extinguished. The liquid wax kills the flame! What is it then that burns? Light the candle, then extinguish it, and then quickly hold a lighted match at some 5 - 10 cm from the candle in the resulting whitish smoke. Wow, a flame again. It was the wax _vapor_ that can easily be ignited. When the wick is lighted, it burns, it melts the wax, it heats the wax until liquid creeps up the wick through _capillarity_ and becomes vapor that burns. There is a small distance between liquid wax and the bottom of the flame. So the vapor burns at a few millimeters above the liquid wax #cite(<Hammack2016>).
 
 
 
@@ -200,10 +201,6 @@ The tips of unlighted matches can be used as temperature sensors. When approachi
 
 What are the products of candle flames and how can you see them? Burning hydrocarbons should produce water and CO$""_2$. Water vapor can be easily verified. Use a metal or glass object, wipe it dry, and hold it near or above the flame. Drops of water should form. See: #link("https://engineerguy.com/faraday/pdf/faraday-chemical-history-complete.pdf")[Faraday]#footnote[#link("https://engineerguy.com/faraday/pdf/faraday-chemical-history-complete.pdf")[Faraday]]. See #link("https://www.candles.org/candle-science")[https://www.candles.org/candle-science]#footnote[#link("https://www.candles.org/candle-science")[https://www.candles.org/candle-science]] for interesting candle science.
 
-=== Soot formation and glowing versus burning <roetvorming-gloeien-versus-branden>
-
-Where is the soot in a candle flame? Explore this with a coin that you hold in the flame using a clothes peg or pliers. The soot is in the yellow part of the flame. You can also take an index card, rapidly insert it horizontally into the flame, hold it for few seconds and pull it out rapidly before it can ignite. A ring of soot will show on the paper. This takes a bit of exercise. It can be repeated at different locations in the flame. According to Faraday the yellow flame is because of glowing soot (carbon particles), the sooth shows incomplete burning, not all wax reacts completely with oxygen, some is converted to carbon particles. Faraday followed this up with a Bunsen burner which has a yellow flame (incomplete oxidation) which becomes blue when more air or oxygen is added to the flame (complete oxidation). Faraday emphasized the difference between glowing (a physics process) and burning (a chemical process).
-
 === A candle see-saw <een-kaarsenwip>
 
 Take two candles, place them with the bottoms touching and wind a piece of aluminum foil tightly around the bottoms to keep the candles together (@fig_kaarsenwip). Stick a needle through the tiny opening between the bottoms, just a bit above the joint center of mass. Let the ends of the needles rest on the rims of two glasses, light the candles and we have a see-saw. Let students discuss and formulate an explanation. The candle pointing downwards drips most, so the downward candle looses mass and moves in upward position, and the same process continues with the other candle. Does the frequency of the see-saw change? #cite(<tjossem2019candle>, form: "prose") reported impressive research on see-sawing candles in the _American Journal of Physics_, research that can be executed with simple means. 
@@ -215,24 +212,30 @@ Take two candles, place them with the bottoms touching and wind a piece of alumi
   supplement: [Figure],
 )<fig_kaarsenwip>
 
-=== Preventing oxygen to reach the candle flame <voorkomen-dat-zuurstof-bij-de-vlam-van-een-kaars-komt>
+=== Soot formation and glowing versus burning <roetvorming-gloeien-versus-branden>
 
-Light the candle, put a big glass upside down over the flame. What will happen? The flame goes out, no more oxygen. If available, use 3 identical candles with three glasses of different size. Which flame will go out first? So there is something in the air which is needed by the flame. More air, then also more of that stuff (oxygen).
+Where is the soot in a candle flame? Explore this with a coin that you hold in the flame using a clothes peg or pliers. The soot is in the yellow part of the flame. You can also take an index card, rapidly insert it horizontally into the flame, hold it for few seconds and pull it out rapidly before it can ignite. A ring of soot will show on the paper. This takes a bit of exercise. It can be repeated at different locations in the flame. According to Faraday the yellow flame is because of glowing soot (carbon particles), the sooth shows incomplete burning, not all wax reacts completely with oxygen, some is converted to carbon particles. Faraday followed this up with a Bunsen burner which has a yellow flame (incomplete oxidation) which becomes blue when more air or oxygen is added to the flame (complete oxidation). Faraday emphasized the difference between glowing (a physics process) and burning (a chemical process).
 
 === Rising water <stijgend-water>
 
-Let the candle float on water in a bowl, light the flame and invert a glass over it. See the set-up in figure 11.79. When the flame extinguishes, the water rises into the glass. There are several alternative explanations for the rising water. The first is the oxygen that is used up but partly replaced by water vapor and CO$""_2$. Another is the expansion of air while the flame is on, some air even escapes from under the glass and then there is contraction of air when the flame stops. Yet another is that water vapour is formed during the burning which condenses when the flame stops. The result is low pressure under the glass so the air pressure outside the glass pushes the water inside. One can have interesting discussion with students about these three causes, but we vote for condensation as the main cause.
-
-
-#show figure: set block(breakable: breakableDefault)
-#figure(
-  image("files/candle_water-94175a4b463bd0aea7c607f6cf51b1af.jpg", width: 70%),
+#let fig = [#figure(
+image("files/candle_water-94175a4b463bd0aea7c607f6cf51b1af.jpg", width: 100%),
   caption: [
 What is the correct explanation for the rising water?
 ],
   kind: "figure",
   supplement: [Figure],
-)
+
+) <rising_water>
+]
+#let body = [Let the candle float on water in a bowl, light the flame and invert a glass over it. See the set-up in figure 11.79. When the flame extinguishes, the water rises into the glass. There are several alternative explanations for the rising water. The first is the oxygen that is used up but partly replaced by water vapor and CO$""_2$. Another is the expansion of air while the flame is on, some air even escapes from under the glass and then there is contraction of air when the flame stops. Yet another is that water vapour is formed during the burning which condenses when the flame stops. The result is low pressure under the glass so the air pressure outside the glass pushes the water inside. One can ]
+#wrap-content(fig, body, align: right, column-gutter: 1em)
+have interesting discussion with students about these three causes, but we vote for condensation as the main cause.
+
+
+=== Preventing oxygen to reach the candle flame <voorkomen-dat-zuurstof-bij-de-vlam-van-een-kaars-komt>
+
+Light the candle, put a big glass upside down over the flame. What will happen? The flame goes out, no more oxygen. If available, use 3 identical candles with three glasses of different size. Which flame will go out first? So there is something in the air which is needed by the flame. More air, then also more of that stuff (oxygen).
 
 === Convection around candle flames <stroming-rond-de-vlam-van-een-kaars>
 
@@ -254,14 +257,14 @@ Take a tea bag from the teacher room, open it on two sides, take the tea out, an
 
 === Money surviving the flames <geld-overleeft-het-vuur>
 
-Post-pandemic more people have small bottles of alcohol in their bags. I saw this especially in the Philippines, even in special small bottles which dangle from women's bags. That makes the famous money burning experiment possible in a bare classroom. Take a glass or cup, add a little water (before students enter the room), add a similar amount of cleaning alcohol (in the presence of students). Mix the two. A little bit of salt would be nice to color the flame. _Who has a dollar or Peso bill or whatever currency?_ (Or use your own). Soak the dollar bill into the mixture. Use a big tweezers, a laundry clip, or an improvised tweezer (two pencils with the paper money in between) to hold the bill and then ignite it with a match. In spite of the flame, the money does not burn. It is the alcohol that burns while the water keeps the temperature of the paper below 100  $""^o$ C until all the water has evaporated. The 100  $""^o$C is way below the ignition temperature of paper which is typically above 200  $""^o$C. In a 50-50 mixture of alcohol and water, the ignition temperature will not be reached. Theatrics can greatly increase the suspense, borrowing money from a student can make it more fun. Just a bit of salt turns the alcohol blue flame into bright orange through the presence of sodium. Some modern money is too glossy to absorb much fluid, then just use any paper.
+Post-pandemic more people have small bottles of alcohol in their bags. I saw this especially in the Philippines, even in special small bottles which dangle from women's bags. That makes the famous money burning experiment possible in a bare classroom. Take a glass or cup, add a little water (before students enter the room), add a similar amount of cleaning alcohol (in the presence of students). Mix the two. A little bit of salt would be nice to color the flame. _Who has a dollar or Peso bill or whatever currency?_ (Or use your own). Soak the dollar bill into the mixture. Use a big tweezers, a laundry clip, or an improvised tweezer (two pencils with the paper money in between) to hold the bill and then ignite it with a match. In spite of the flame, the money does not burn. It is the alcohol that burns while the water keeps the temperature of the paper below 100°C until all the water has evaporated. The #box[100°C] is way below the ignition temperature of paper which is typically above 200°C. In a 50-50 mixture of alcohol and water, the ignition temperature will not be reached. Theatrics can greatly increase the suspense, borrowing money from a student can make it more fun. Just a bit of salt turns the alcohol blue flame into bright orange through the presence of sodium. Some modern money is too glossy to absorb much fluid, then just use any paper.
 
 
 === Melting and plate tectonics <smelten-en-plaattectoniek>
 
-_Anybody's got some chocolate in his bag?_ Take the wrapper off and hold it in your hand while all of you work on this little assignment (give them a task). After a few minutes: show your hand to the class, _what happened?_ Yes, the chocolate melted. This is what melting looks like. _What do you think the approximate melting temperature of chocolate is?_ Chocolate happens to melt somewhere between 33 and 37 $""^o$C, just a bit below body temperature. So do not put chocolate in your pockets. The gradual process of melting chocolate is nice to observe. Think of the asthenosphere, the earth's 3000 km thick layer of hot semi-fluid rock under the tectonic plates of rock. I always think of it like butter or partly molten chocolate. So it can flow and take the tectonic plates along with it, several cm per year.
+_Anybody's got some chocolate in his bag?_ Take the wrapper off and hold it in your hand while all of you work on this little assignment (give them a task). After a few minutes: show your hand to the class, _what happened?_ Yes, the chocolate melted. This is what melting looks like. _What do you think the approximate melting temperature of chocolate is?_ Chocolate happens to melt somewhere between 33 and 37 °C, just a bit below body temperature. So do not put chocolate in your pockets. The gradual process of melting chocolate is nice to observe. Think of the asthenosphere, the earth's 3000 km thick layer of hot semi-fluid rock under the tectonic plates of rock. I always think of it like butter or partly molten chocolate. So it can flow and take the tectonic plates along with it, several cm per year.
 
-
+#pagebreak()
 === Cooling effect of narrow nozzles  <afkoelingseffect-van-kleine-openingen>
 
 Exhaling with mouth wide open (warm), exhaling through small opening in lips (cold) #cite(<Hewitt2015>). Expanding air cools down. Air that is compressed heats up (feel the bottom of a bicycle pump—perhaps have a student fetch one). A university student pointed out an alternative explanation: #link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[entrainment]#footnote[#link("https://www.youtube.com/shorts/Fnx9Dhpsw1Q")[https://www.youtube.com/shorts/Fnx9Dhpsw1Q]]—the idea that air exhaled through a small opening mixes with the surrounding air, making it feel colder. A way to test this would be to measure the temperature of the exhaled air. If it is above the ambient temperature, then entrainment is at play; if it is actually below the ambient temperature, then a nozzle and expansion effect is occurring.

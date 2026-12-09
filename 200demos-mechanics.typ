@@ -477,34 +477,23 @@ Strange question you will think, but some people will answer equal (misconceptio
 ]
 === Free fall independent of mass  <vrije-val-onafhankelijk-van-massa>
 
-Take a big and a small pebble or a 5 cent and a Euro 2 coin, or break a piece of chalk into a small and a big piece and keep them between thumb and index finger such that the lowest ends are at the same level. Ask students to predict which one will hit the floor first if released simultaneously. Discuss predictions and reasons. Then let go, repeat until all observers agree. Explain. Alternatively use big and small coins or stones on your flat hand and pull your hand away from under the stones. For a more detailed description, see #cite(<showdefysica1>, supplement: [p16-18], form: "prose").
 
-#show figure: set block(breakable: breakableDefault)
-#figure([
-#show figure: set block(breakable: breakableDefault)
-#subpar.grid(
-  image("files/qrcode_NjCsFRE8HA0-73e8c3bdb2796e530e1c9cb5d7ed3030.svg", width: 70%),
-
-  image("files/valsteen.jpg", width: 70%),
-columns: 2,
-
-  kind: "grid",
-  supplement: [Grid],
-)
-],
-  caption: [
+#let fig = [#figure(
+image("files/valsteen.jpg", width: 7cm) ,
+ caption: [
 Can we accelerate our hands more than g? 
-],
-  kind: "figure",
-  supplement: [Figure],
-) <vid_1>
+]
 
-=== Can we accelerate our hands more than g? Show!? Laat zien! <kunnen-we-onze-handen-versnellen-met-meer-dan-g-laat-zien>
+) <vid_1>
+]
+#let body = [Take a big and a small pebble or a 5 cent and a Euro 2 coin, or break a piece of chalk into a small and a big piece and keep them between thumb and index finger such that the lowest ends are at the same level. Ask students to predict which one will hit the floor first if released simultaneously. Discuss predictions and reasons. Then let go, repeat until all observers agree. Explain. Alternatively use big and small coins or stones on your flat hand and pull your hand away from under the stones. For a more detailed description, see #cite(<showdefysica1>, supplement: [p16-18], form: "prose").   
+]
+#wrap-content(fig, body, align: right, column-gutter: 1em)
+
+
+=== Can we accelerate our hands more than g? Show!? <kunnen-we-onze-handen-versnellen-met-meer-dan-g-laat-zien>
 
 Ask the question stated in the title, let students answer, good chance they come up with a matching experiment. Easy actually, hold your hand flat with a stone or anything on it, then move the hand quickly down. The stone or other objects will be slower, there will be space between the objects and your hand. Students can do this in their seats. Make sure the hands are only accelerated down and not first up.
-
-
-#v(1em)
 
 === Fall and air drag  <val-en-luchtweerstand>
 #grid(
@@ -536,7 +525,7 @@ In air, small and big pebbles usually fall with the same acceleration $g$. Over 
 === Investigating fall with friction with paper baskets   <papieren-bakjes>
 
 #let fig = [#figure(
-image("files/qrcode_ELDJPqVrRZQ-50103670c9253f03265bc2fb0f890cf4.svg", width: 2.8cm) ,
+image("files/qrcode_ELDJPqVrRZQ-50103670c9253f03265bc2fb0f890cf4.svg", width: 2.3cm) ,
 
 ) <vid_2>
 ]

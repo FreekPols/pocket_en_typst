@@ -36,7 +36,7 @@ Take a ruler, make it stick out a bit from the table @vid_12, let it vibrate and
 #figure([
 #show figure: set block(breakable: breakableDefault)
 #subpar.grid(
-  image("files/qrcode_i__wDdiyqwo_s-e0fcd64070d200511aae8e67e56fb7cd.svg", width: 63%),
+  image("files/qrcode_i__wDdiyqwo_s-e0fcd64070d200511aae8e67e56fb7cd.svg", width: 48%),
 
   image("files/69b0be1985c8b0abb8f789434a875d78.jpeg", width: 81%),
 columns: 2,
@@ -46,7 +46,7 @@ columns: 2,
 )
 ],
   caption: [
-Change the mass at the end of the ruler and listen. In slow-motion the difference in frequency can clearly be seen.
+Change the mass at the end of the ruler and listen or record it in slow-motion.
 ],
   kind: "figure",
   supplement: [Figure],
